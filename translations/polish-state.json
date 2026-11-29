@@ -896,18 +896,23 @@
   },
   "completed": [
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
+    "05c3c3319c38ff33440a0429c3dead56399d7d0c181fdc429ceefedbdce8c82d",
     "0eb1ff988e470f17ea888672a997036a0b56c707c0d3f2f58e187cd2efe851ec",
     "1deda41ff129ac5b39aab263d1dc5588db52a847b3a66b8779a0fff4697b180b",
+    "30352bb113a4168a221a3e3a2f97cda17b37d9e4b137bd9ca28be2c03e7ec750",
     "44f44f30afe3c9baed56c44152fa3127b9642682f5aef0849e9ad26e5ae733e7",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "8ab9b2d64795093cae0437591b5981c26bf5bb664b6f7daabe959478f788dde2",
     "94aa4793aa768cfef3f7517c19f46fc5e4df67f225c67b31e9fa5bf9dbcf2614",
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
     "9fb9f51ec4ff4613780e205b2bbecfe9bde3c53544e4313ce18bf35a2c12201b",
+    "9ff2fbff2357a89f4965773af2048c5c1b90bff4cbd2a2eab08a411c188a04d6",
+    "a5c7a0db7220541bb4d0404c95c3b593867f079cc3fcefb11d2631921ba9ee20",
     "b61236280e76a625b9dd2696cf50e5d7842292de4c039a84f4cb7551186f7126",
     "b6dad64e25243c676a82e2067b8d0a93d42139ee424e83d4ef15a16395d43375",
     "bb5f410dd55d0d3cb565e06fdd446bb7e0a29e5f02180979a89c1a07d7399989",
     "c0cb778600af7f7d269563ca998c6d6c7add2a71a4629206a2287dcdb3374e41",
+    "c9e13b719a6546b8f38a199d262124a0b10530f32c5307b472298c23ac8a10eb",
     "cb3cca44d625a8eaa63d40e382b4236fd44aac083dcf75e3fc26677dd7c10bd4",
     "e83bd86697daa189752ba94e8c208620b60716f7a25867b2e3353d07c589bd09",
     "f391d01e2d51f975405b897df35f29dd36dee847646139a7f83544230311d121"
@@ -924,7 +929,6 @@
     "042c450efcb67b6ed3575672c75813142160b981195b1b0205988991e4f79c8c",
     "04fd26224ef0874a9feb0f4b83c900eec47b7fd8c29b35b699889c0fc0e3178c",
     "053113d5c436b96872844f885bdffbf88040e81496a6103be3393c3544f9cf31",
-    "05c3c3319c38ff33440a0429c3dead56399d7d0c181fdc429ceefedbdce8c82d",
     "06446c2a7df2b064ec1f3b90b74d6272882eccae6dd056710a406898b24594ea",
     "06fdfc17739f0ab03516d2ef944117023b2d3201fed879183533ab43494a2f7b",
     "07539db02bfc12b91c6abb3e1677d3ab4b4bd34718aee064911d3d6dba66ad01",
@@ -988,7 +992,6 @@
     "2e93ae20e0c9250b2da38d82db11fdbe6dff6cbde11a91b943a752c9df4fc2a2",
     "2eff033115b456685d98f2136a9e4109ec799ebd335fab8e5993eac4f5807617",
     "2f1201e7fdfff1fab463b159fd695d1fb59cbdf66f00b2b08ef39e3b991b31f3",
-    "30352bb113a4168a221a3e3a2f97cda17b37d9e4b137bd9ca28be2c03e7ec750",
     "30d208d7c03306157aeb58d5d3ddcd871f51f47573599739c9ca61d909f0a5a6",
     "3152dc3b2b7dcbf6ea11325af61905a5e14e6131890d733694828cf1f6f1f341",
     "324641bf37939ec9dcd0ae8650f57a3e8d3f010dc8aa5e2173a0efcbc4e38947",
@@ -1165,7 +1168,6 @@
     "9f242d995641ed71fadcc053f69743e401b3c007d8482c86a19effba8f0636b0",
     "9f6474e886662663d720b1eac3fec3106be1183949f9baeb2e93b2faedb800b7",
     "9f96c120d765b7719c53f4c95343d128a55e9c7d002e45718c2bc5f7a7292bde",
-    "9ff2fbff2357a89f4965773af2048c5c1b90bff4cbd2a2eab08a411c188a04d6",
     "a0f30855699f5a8adb77d22d99490ffb18e6147d31f30eb6ba2ac3ac034b364b",
     "a1faefe801e5c6af9e97d85a271e324eab94b701d615fec9faffc9e81ee85f18",
     "a2ba7b4b7db856512541d59dbeea4e95dac0bdbe75375504cb8c595e13ade410",
@@ -1175,7 +1177,6 @@
     "a4a5b00df1d5f842bd25dde706fa1d5296e0bcd23a02c4d23bf42f61ca3434b7",
     "a5518a7cc3867107c11bc9990ae4f226595d327db8bab22cd483cfab9864487e",
     "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
-    "a5c7a0db7220541bb4d0404c95c3b593867f079cc3fcefb11d2631921ba9ee20",
     "a5cdbc8ad4e6ec89a1411e52202353dbc241d3cd48fb9da35c8a82028424e14d",
     "a62fba85fb9e24773daea2d0688584fbeb92c5041713810d02afab8ab297fec0",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
@@ -1238,7 +1239,6 @@
     "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47",
     "c8baf3dc06f0a0af4d35e6958192e6a5b3fcc7a4bb39c3d950936b19d8c3ba55",
     "c8ceb8a4a82a1b9d57a4dbf6350acc0b57faa9a9c8c9e24cce7245bfd8318ef5",
-    "c9e13b719a6546b8f38a199d262124a0b10530f32c5307b472298c23ac8a10eb",
     "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14",
     "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af",
     "cb9c19f42ed6e081cc992876282d9beef1e38af1894a6921d89934bd8a2d705d",
@@ -1524,6 +1524,17 @@
         "english_terms": "此结构指定我们将使用一个 color attachment，其格式为 swapchain image。然后，我们将该结构包含在 vk::StructureChain 中，从 vk::GraphicsPipelineCreateInfo 结构开始："
       }
     ],
+    "30352bb113a4168a221a3e3a2f97cda17b37d9e4b137bd9ca28be2c03e7ec750": [
+      {
+        "cache_key": "e5cb3a06d5e5d67fb8b2e814b3611c821b880bcf1554867665b1eba2e61f0dff",
+        "reason": "Protected content was omitted, changed, or reordered",
+        "status": "rejected",
+        "english": "Let’s see how this works in practice. We’ll be using the vk::RenderingAttachmentInfo and vk::RenderingInfo structures to specify our attachments and rendering parameters.",
+        "current": "让我们看看这在实践中如何工作。我们将使用 vk::RenderingAttachmentInfo 和 vk::RenderingInfo 结构来指定我们的附件和渲染参数。",
+        "proposed": "让我们看看这在实践中如何运作。我们将使用 vk::RenderingAttachmentInfo 和 vk::RenderingInfo 结构来指定附件和渲染参数。",
+        "english_terms": "让我们看看这在实践中如何工作。我们将使用 vk::RenderingAttachmentInfo 和 vk::RenderingInfo 结构来指定我们的 attachment 和 rendering 参数。"
+      }
+    ],
     "44f44f30afe3c9baed56c44152fa3127b9642682f5aef0849e9ad26e5ae733e7": [
       {
         "cache_key": "7bcf505b4a6473904b1da50dd949a5240e19d02d2f73426de62b686aed5f0cfa",
@@ -1735,6 +1746,28 @@
         "current": "该函数将采用一个以字节码作为参数的缓冲区，并从中创建一个 vk::raii::ShaderModule 。",
         "proposed": "该函数将以包含字节码的缓冲区作为参数，并从中创建一个 vk::raii::ShaderModule 。",
         "english_terms": "该函数将采用一个以字节码作为参数的 buffer，并从中创建一个 vk::raii::ShaderModule 。"
+      }
+    ],
+    "9ff2fbff2357a89f4965773af2048c5c1b90bff4cbd2a2eab08a411c188a04d6": [
+      {
+        "cache_key": "fa92dd01ceff515e6debf4f7e3565ca95d74d036188d51429646ad98a455315d",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The next two parameters specify the swap chains to present images to and the index of the image for each swap chain.\nThis will almost always be single.",
+        "current": "接下来的两个参数指定要呈现图像的交换链以及每个交换链的图像索引。这几乎总是单身。",
+        "proposed": "接下来的两个参数指定要呈现图像的交换链以及每个 交换链 的图像索引。这几乎总是只有一个。",
+        "english_terms": "接下来的两个参数指定要呈现 image 的 swapchain 以及每个 swapchain 的 image 索引。这几乎总是单身。"
+      }
+    ],
+    "a5c7a0db7220541bb4d0404c95c3b593867f079cc3fcefb11d2631921ba9ee20": [
+      {
+        "cache_key": "91bd26c5c3fc199703403a23953529cca26ba352d180aa45df05a2d29045cf3e",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Shader stages: the shader modules that define the functionality of the programmable stages of the graphics pipeline",
+        "current": "着色器阶段：着色器模块定义图形管线的可编程阶段的功能",
+        "proposed": "着色器阶段：着色器模块用于定义图形管线的可编程阶段的功能",
+        "english_terms": "shader stage：shader module 定义 graphics pipeline 的可编程阶段的功能"
       }
     ],
     "b61236280e76a625b9dd2696cf50e5d7842292de4c039a84f4cb7551186f7126": [
@@ -2047,9 +2080,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 16,
-  "pending": 429,
-  "priority_pending": 429,
+  "processed": 21,
+  "pending": 424,
+  "priority_pending": 424,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
