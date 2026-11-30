@@ -897,6 +897,7 @@
   "completed": [
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
     "05c3c3319c38ff33440a0429c3dead56399d7d0c181fdc429ceefedbdce8c82d",
+    "06446c2a7df2b064ec1f3b90b74d6272882eccae6dd056710a406898b24594ea",
     "0eb1ff988e470f17ea888672a997036a0b56c707c0d3f2f58e187cd2efe851ec",
     "1deda41ff129ac5b39aab263d1dc5588db52a847b3a66b8779a0fff4697b180b",
     "30352bb113a4168a221a3e3a2f97cda17b37d9e4b137bd9ca28be2c03e7ec750",
@@ -914,8 +915,12 @@
     "c0cb778600af7f7d269563ca998c6d6c7add2a71a4629206a2287dcdb3374e41",
     "c9e13b719a6546b8f38a199d262124a0b10530f32c5307b472298c23ac8a10eb",
     "cb3cca44d625a8eaa63d40e382b4236fd44aac083dcf75e3fc26677dd7c10bd4",
+    "d01c34e5adb8d773d4696c5ea51e17e8650fbb8e364315810cd8516ce5e771df",
+    "dffab55e2f1f92d827741507b5da4041f8ad1bde0b8f06fb4cbd74e94be152f7",
+    "e0a0015ea49003ec7585bae769eb3ad47dcff57b38bb58c4cb66c568aa420036",
     "e83bd86697daa189752ba94e8c208620b60716f7a25867b2e3353d07c589bd09",
-    "f391d01e2d51f975405b897df35f29dd36dee847646139a7f83544230311d121"
+    "f391d01e2d51f975405b897df35f29dd36dee847646139a7f83544230311d121",
+    "f6915537277815b0b1d24e9962019b13fc7991309a05ff83ffec02980e08386e"
   ],
   "priority": [
     "0024a23a59222910182f1c8a9c5a10718f3690733bff9856b7d20545928737f1",
@@ -929,7 +934,6 @@
     "042c450efcb67b6ed3575672c75813142160b981195b1b0205988991e4f79c8c",
     "04fd26224ef0874a9feb0f4b83c900eec47b7fd8c29b35b699889c0fc0e3178c",
     "053113d5c436b96872844f885bdffbf88040e81496a6103be3393c3544f9cf31",
-    "06446c2a7df2b064ec1f3b90b74d6272882eccae6dd056710a406898b24594ea",
     "06fdfc17739f0ab03516d2ef944117023b2d3201fed879183533ab43494a2f7b",
     "07539db02bfc12b91c6abb3e1677d3ab4b4bd34718aee064911d3d6dba66ad01",
     "075f409a7ac198c3840ec811e775b8435c3318d0c6a96e2354f9fe7e73441db3",
@@ -1251,7 +1255,6 @@
     "cf104ac5287e5c6c1c796886640576d84d2433f15465c9207d72a848ab2823e3",
     "cf3241811fe1981555fb747996811a90cfc567047680f1a9aed1447efe1ddb87",
     "cfaa53c4bb50824f474c28a63d9423387d1b8bc58bd6f9cccbc0bb0afed1ed84",
-    "d01c34e5adb8d773d4696c5ea51e17e8650fbb8e364315810cd8516ce5e771df",
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
     "d12fdb0ee95232b9ef0a089d328337e4b5d56f63b25e58ef037b956e85db714c",
     "d1527f7fafcc2bb324b37d680e6acd277fce30177b764aeebb82dfe0481cbef9",
@@ -1285,9 +1288,7 @@
     "ddd6bd0710b4bbfe98128f68c03245f07b1cc5b246f8b61f9b4edd6b520dff19",
     "de333421d3f82e80ff9df8fc8e1195994b07f54ce6e32445c38e460c47f9a646",
     "de57f308c25dcdddbb1a8329eb8676290ab39e5999551078eaef7892364e5c5a",
-    "dffab55e2f1f92d827741507b5da4041f8ad1bde0b8f06fb4cbd74e94be152f7",
     "e05a0ff51c107140c446c8fd570a4d22889aca3de2d0499805130e7dd2022ab4",
-    "e0a0015ea49003ec7585bae769eb3ad47dcff57b38bb58c4cb66c568aa420036",
     "e0e4f2910659cf7b5054bed3196e4866be9fddd02179246fadefe30389c9e91c",
     "e13d81320e9cb570d073c1b08aa3bfeaeffd79f173acfa3cd424504c8f6b9ac2",
     "e1507153948dc9a744da279e11ffecbca84161e81fe1647029e2a18c54aa1d80",
@@ -1317,7 +1318,6 @@
     "f1bcd0ed0d8e5e0da578ed78479a22181189eab556114eb3ac85854eb30df90c",
     "f20398dd3aecbaecce32268721e76a95f07a4a76cbca1c26a529536b97eca334",
     "f336c58b2a1a398df1cffd2c9d22259d94bc299f3700d85d8b81434d166d616c",
-    "f6915537277815b0b1d24e9962019b13fc7991309a05ff83ffec02980e08386e",
     "f6d307ec5031256d88246e326c45c870d053afee29e834d04ce6013e85a7197e",
     "f6dd50f4383c5228fc0aebcd7f5a73a2bf75981554e9b3339b9c7793ddc760a7",
     "f703e6e13960ba1b8aa854bc04db41f4183648eb5da237a0ef29f989b8984167",
@@ -1487,6 +1487,17 @@
   },
   "failures": {},
   "review_issues": {
+    "06446c2a7df2b064ec1f3b90b74d6272882eccae6dd056710a406898b24594ea": [
+      {
+        "cache_key": "08b81a424064664dd5f77c163c9b49cfb6201315987b314b8170dee98b08703c",
+        "reason": "英文写的是“BGA components”，但这可能是源文笔误；无法确定应改成哪些颜色分量，建议人工核对。",
+        "status": "needs_review",
+        "english": "As you can see, you should use the format where the amount of color channels matches the number of components in the shader data type.\nIt is allowed to use more channels than the number of components in the shader, but they will be silently discarded.\nIf the number of channels is lower than the number of components, then the BGA components will use default values of (0, 0, 1) .\nThe color type ( Sfloat , Uint , Sint ) and bit width should also match the type of the shader input.\nSee the following examples:",
+        "current": "正如您所看到的，您应该使用颜色通道数量与着色器数据类型中的分量数量相匹配的格式。允许使用多于着色器中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与着色器输入的类型匹配。请参阅以下示例：",
+        "proposed": "正如您所看到的，您应该使用颜色通道数量与着色器数据类型中的分量数量相匹配的格式。允许使用多于着色器中分量数量的通道，但多出的通道会被无提示地丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽也应与着色器输入的类型匹配。请参阅以下示例：",
+        "english_terms": "正如您所看到的，您应该使用颜色通道数量与 shader 数据类型中的分量数量相匹配的格式。允许使用多于 shader 中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与 shader 输入的类型匹配。请参阅以下示例："
+      }
+    ],
     "0eb1ff988e470f17ea888672a997036a0b56c707c0d3f2f58e187cd2efe851ec": [
       {
         "cache_key": "87643fb9d23d3d93ed963bbf37f6ed09192a6f425b2e720afd99198003f01793",
@@ -2052,6 +2063,75 @@
         "reason": "Technical assertion, condition, or step order changed"
       }
     ],
+    "d01c34e5adb8d773d4696c5ea51e17e8650fbb8e364315810cd8516ce5e771df": [
+      {
+        "cache_key": "e34c06f3720503c7afbce44dd7843d4689ab002f45c5fa98b51c5e01b86c1beb",
+        "reason": "原译“指定图形和传输队列族”缺少“图形队列族”，无法在 max_edit_chars 限制内补全。",
+        "status": "needs_review",
+        "english": "Change the sharingMode of resources to be vk::SharingMode::eConcurrent and specify both the graphics and transfer queue families",
+        "current": "将资源的sharingMode更改为vk::SharingMode::eConcurrent并指定图形和传输队列族",
+        "proposed": "将资源的 sharingMode 更改为 vk::SharingMode::eConcurrent，并指定图形队列族和传输队列族。",
+        "english_terms": "将资源的sharingMode更改为vk::SharingMode::eConcurrent并指定图形和 transfer queue family"
+      },
+      {
+        "cache_key": "31a478bb716d5fa0037f81060e51cb7fe41bd03be044af2ec3f40f144aa2cdf8",
+        "reason": "原译误将 std::pair 表述为绑定到缓冲区的设备内存；需调整句序才能准确表达返回值是缓冲区和与其绑定的设备内存组成的一对。",
+        "status": "needs_review",
+        "english": "Make sure to add parameters for the buffer size, memory properties and usage so that we can use this function to create many different types of buffers.\nThis function returns both, the generated buffer and the device memory bound to it as a std::pair . As vk::raii -handles can’t be copied, you have to move them out of this function.",
+        "current": "确保添加缓冲区大小、内存属性和使用情况的参数，以便我们可以使用此函数创建许多不同类型的缓冲区。该函数返回生成的缓冲区和作为 std::pair 绑定到它的设备内存。由于 vk::raii-句柄无法复制，因此您必须将它们移出此函数。",
+        "proposed": "确保添加缓冲区大小、内存属性和使用情况的参数，以便我们可以使用此函数创建许多不同类型的缓冲区。该函数以 std::pair 的形式同时返回生成的缓冲区和与其绑定的设备内存。由于 vk::raii 句柄无法复制，因此您必须将它们移出此函数。",
+        "english_terms": "确保添加 buffer 大小、内存属性和使用情况的参数，以便我们可以使用此函数创建许多不同类型的 buffer。该函数返回生成的 buffer 和作为 std::pair 绑定到它的 device memory。由于 vk::raii-句柄无法复制，因此您必须将它们移出此函数。"
+      },
+      {
+        "cache_key": "1bdcffa64b04eead4a2fdd621a19ee97a54f44630af0ad59d97b29747973580f",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "We’re only going to use the command buffer once and wait with returning from the function until the copy operation has finished executing.\nIt’s good practice to tell the driver about our intent using vk::CommandBufferUsageFlagBits::eOneTimeSubmit .",
+        "current": "我们只会使用命令缓冲区一次，并等待从函数返回，直到复制操作完成执行。使用 vk::CommandBufferUsageFlagBits::eOneTimeSubmit 告诉驾驶员我们的意图是一个很好的做法。",
+        "proposed": "我们只会使用 命令缓冲区 一次，并等到复制操作执行完毕后再从函数返回。使用 vk::CommandBufferUsageFlagBits::eOneTimeSubmit 向驱动程序表明我们的意图，是一种很好的做法。",
+        "english_terms": "我们只会使用 command buffer 一次，并等待从函数返回，直到复制操作完成执行。使用 vk::CommandBufferUsageFlagBits::eOneTimeSubmit 告诉驾驶员我们的意图是一个很好的做法。"
+      },
+      {
+        "cache_key": "2bda63d1a2d2dee9eb05cd7874fec0d9b479b77585bb56c5800287075673c5c0",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "It should be noted that in a real world application, you’re not supposed to actually call vk::raii::Device::allocateMemory for every individual buffer.\nThe maximum number of simultaneous memory allocations is limited by the maxMemoryAllocationCount physical device limit, which may be as low as 4096 even on high end hardware like an NVIDIA GTX 1080.\nThe right way to allocate memory for a large number of objects at the same time is to create a custom allocator that splits up a single allocation among many different objects by using the offset parameters that we’ve seen in many functions.",
+        "current": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的缓冲区实际调用 vk::raii::Device::allocateMemory 。同时内存分配的最大数量受到 maxMemoryAllocationCount 物理设备限制的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用我们已经看到的 offset 参数在许多不同的对象之间分割单个分配在许多功能中。",
+        "proposed": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的缓冲区实际调用 vk::raii::Device::allocateMemory。同时内存分配的最大数量受 maxMemoryAllocationCount 限制；这是物理设备的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用 offset 参数，将一次分配拆分给多个对象；这些参数我们已在许多函数中见过。",
+        "english_terms": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的 buffer 实际调用 vk::raii::Device::allocateMemory 。同时 memory allocation 的最大数量受到 maxMemoryAllocationCount physical device 限制的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用我们已经看到的 offset 参数在许多不同的对象之间分割单个分配在许多功能中。"
+      }
+    ],
+    "dffab55e2f1f92d827741507b5da4041f8ad1bde0b8f06fb4cbd74e94be152f7": [
+      {
+        "cache_key": "deb15945e6bee2394c9a88f08a9c60a3d1f88eb0a20bc103d2bfcbbcc5f25809",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The application we have now successfully draws a triangle, but there are some circumstances that it isn’t handling properly yet.\nIt is possible for the window surface to change such that the swap chain is no longer compatible with it.\nOne of the reasons that could cause this to happen is the size of the window changing.\nWe have to catch these events and recreate the swap chain.",
+        "current": "我们现在的应用程序成功绘制了一个三角形，但在某些情况下它还不能正确处理。窗口表面可能会发生变化，导致交换链不再与其兼容。可能导致这种情况发生的原因之一是窗口大小的变化。我们必须捕获这些事件并重新创建交换链。",
+        "proposed": "我们现在的应用程序成功绘制了一个三角形，但它目前还不能妥善处理某些情况。窗口表面可能会发生变化，导致 交换链 不再与其兼容。可能导致这种情况发生的原因之一是窗口大小的变化。我们必须捕获这些事件并重新创建 交换链。",
+        "english_terms": "我们现在的应用程序成功绘制了一个三角形，但在某些情况下它还不能正确处理。window surface 可能会发生变化，导致 swapchain 不再与其兼容。可能导致这种情况发生的原因之一是窗口大小的变化。我们必须捕获这些事件并重新创建 swapchain。"
+      },
+      {
+        "cache_key": "791542f0c8d47afe2951f10d34a4683bae542fadfe86c1745a8edac7211544e5",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "There is a simple fix thankfully.\nDelay resetting the fence until after we know for sure, we will be submitting work with it.\nThus, if we return early, the fence is still signaled and vk::raii::Device::waitForFences wont deadlock the next time we use the same fence object.",
+        "current": "值得庆幸的是，有一个简单的修复方法。延迟重置栅栏，直到我们确定将使用它提交工作之后。因此，如果我们提前返回，栅栏仍处于已发出信号状态，并且下次我们使用相同的栅栏对象时 vk::raii::Device::waitForFences 不会死锁。",
+        "proposed": "值得庆幸的是，有一个简单的修复方法。将 栅栏 的重置推迟到确定会用它提交工作之后。因此，如果我们提前返回，栅栏仍处于已发出信号状态，并且下次我们使用相同的 栅栏 对象时 vk::raii::Device::waitForFences 不会死锁。",
+        "english_terms": "值得庆幸的是，有一个简单的修复方法。延迟重置 fence，直到我们确定将使用它提交工作之后。因此，如果我们提前返回，fence 仍处于已 signaled 状态，并且下次我们使用相同的 fence 对象时 vk::raii::Device::waitForFences 不会 deadlock。"
+      }
+    ],
+    "e0a0015ea49003ec7585bae769eb3ad47dcff57b38bb58c4cb66c568aa420036": [
+      {
+        "cache_key": "1a2488324073d0235230c41271740b25746e33f23afc7350f7135e5e6815d9a3",
+        "reason": "中文将“映射缓冲区内存”写成了“将缓冲存储器映射到……”，结构不通且未准确表达用 mapMemory 将缓冲区内存映射到 CPU 可访问内存。",
+        "status": "needs_review",
+        "english": "It is now time to copy the vertex data to the buffer.\nThis is done by mapping the buffer memory into CPU accessible memory with vk::raii::DeviceMemory::mapMemory .",
+        "current": "现在是时候将顶点数据复制到缓冲区了。这是通过  将缓冲存储器  映射到具有 vk::raii::DeviceMemory::mapMemory 的 CPU 可访问内存中来完成的。",
+        "proposed": "现在是时候将顶点数据复制到缓冲区了。这是通过 vk::raii::DeviceMemory::mapMemory 将缓冲区内存映射到 CPU 可访问的内存中来完成的。",
+        "english_terms": "现在是时候将 vertex 数据复制到 buffer 了。这是通过  将 buffer  映射到具有 vk::raii::DeviceMemory::mapMemory 的 CPU 可访问内存中来完成的。"
+      }
+    ],
     "f391d01e2d51f975405b897df35f29dd36dee847646139a7f83544230311d121": [
       {
         "cache_key": "a4838109fd01a0c84a99efbf024601114d6f1e099296ac9f9e3e292893af03d4",
@@ -2080,9 +2160,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 21,
-  "pending": 424,
-  "priority_pending": 424,
+  "processed": 26,
+  "pending": 419,
+  "priority_pending": 419,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
