@@ -900,7 +900,9 @@
     "06446c2a7df2b064ec1f3b90b74d6272882eccae6dd056710a406898b24594ea",
     "0eb1ff988e470f17ea888672a997036a0b56c707c0d3f2f58e187cd2efe851ec",
     "1deda41ff129ac5b39aab263d1dc5588db52a847b3a66b8779a0fff4697b180b",
+    "2369e13b223d5f25488d1044bc877980d6ca307b52542ac73517a3118e6158c7",
     "30352bb113a4168a221a3e3a2f97cda17b37d9e4b137bd9ca28be2c03e7ec750",
+    "43f3d39d7c3e6c03ce67dffce48afa765e2d67805414bf9c68c1a6c00190ba88",
     "44f44f30afe3c9baed56c44152fa3127b9642682f5aef0849e9ad26e5ae733e7",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "8ab9b2d64795093cae0437591b5981c26bf5bb664b6f7daabe959478f788dde2",
@@ -909,6 +911,7 @@
     "9fb9f51ec4ff4613780e205b2bbecfe9bde3c53544e4313ce18bf35a2c12201b",
     "9ff2fbff2357a89f4965773af2048c5c1b90bff4cbd2a2eab08a411c188a04d6",
     "a5c7a0db7220541bb4d0404c95c3b593867f079cc3fcefb11d2631921ba9ee20",
+    "a7248ff82b351f4c108dd796239442c85f95808981a072995c2fef90bbf35a8b",
     "b61236280e76a625b9dd2696cf50e5d7842292de4c039a84f4cb7551186f7126",
     "b6dad64e25243c676a82e2067b8d0a93d42139ee424e83d4ef15a16395d43375",
     "bb5f410dd55d0d3cb565e06fdd446bb7e0a29e5f02180979a89c1a07d7399989",
@@ -916,6 +919,8 @@
     "c9e13b719a6546b8f38a199d262124a0b10530f32c5307b472298c23ac8a10eb",
     "cb3cca44d625a8eaa63d40e382b4236fd44aac083dcf75e3fc26677dd7c10bd4",
     "d01c34e5adb8d773d4696c5ea51e17e8650fbb8e364315810cd8516ce5e771df",
+    "d829cf30ceb4135c867f68dfa9c9f8574f72c41a26a9032e3e8148f9f76eb557",
+    "ddd6bd0710b4bbfe98128f68c03245f07b1cc5b246f8b61f9b4edd6b520dff19",
     "dffab55e2f1f92d827741507b5da4041f8ad1bde0b8f06fb4cbd74e94be152f7",
     "e0a0015ea49003ec7585bae769eb3ad47dcff57b38bb58c4cb66c568aa420036",
     "e83bd86697daa189752ba94e8c208620b60716f7a25867b2e3353d07c589bd09",
@@ -976,7 +981,6 @@
     "21e495c7083f20cdd66beed2ee24a7424f1475f5a406e8044bb9448e1065bb07",
     "2212e46829f7fc452fb799ac76349f16b754a5eda85cd86c7f36d229d3192bac",
     "2363df42a065124a3e5d8b8582ada0e980143a64886978dc86d3159fa965f2cb",
-    "2369e13b223d5f25488d1044bc877980d6ca307b52542ac73517a3118e6158c7",
     "23b66f1d992e45a975c9328265fc50b5ce15f6d6cddf2e810a1282d0e593a541",
     "2413ace5e1e7906b793723124aaf1381db3052603b67714b9f7c3efbe356daf2",
     "2473c805041e245c92e90f8af4bddcfaf1d82b277c79c994ad413efed1e39578",
@@ -1023,7 +1027,6 @@
     "419a487861c48bf24f80a0e7744d84be4bb1b6eec5c4d4096543e261bf622e5a",
     "427a99f6ceadf4a4dce9abc525a1f5566d843bbc31480180cbf3e9a7f896411f",
     "43d51317ff222cf615fff88feb7ee5c26bbeffbc1c751b6b159e67f87c764dfc",
-    "43f3d39d7c3e6c03ce67dffce48afa765e2d67805414bf9c68c1a6c00190ba88",
     "43f80cc207b85a802c1397d32c06510b42919eec4304f281668c7ec3418376ce",
     "44ccdcadc29e2008dfdfb3aad4b2e4aa0ba0b44b8e963644ee352e283111f85e",
     "44f99e3eb5d718ee7d45d69065a5db5f24e236f1b43f96fd2e092a42e6ef319f",
@@ -1186,7 +1189,6 @@
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
     "a6f65f9b30746ddcc560da748b6045d639855da60657cf9df449b15cfabe8372",
     "a7201bff025dc3c03710441f707b23e235ebbaac5c4ec8dab595c451419b464c",
-    "a7248ff82b351f4c108dd796239442c85f95808981a072995c2fef90bbf35a8b",
     "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d",
     "a7e54d83ddb5b2315d9d4f4faea95ecaccd66cf4bcdb070352c65ac13b1bc968",
     "a817da6da3555a9ea13395361b09d7bc271c38ecb8a51db1163b1647d11f1863",
@@ -1269,7 +1271,6 @@
     "d569da65d79d4639d2602782674b24f386807726e1ad621e1812b346755241c2",
     "d6d292788be569c3c335673cb3ed112717376d072955865d616fe077b38022ec",
     "d7c7aa93d2e427e025f10f5019143eb584e184396c9f9bf883ca8c76d9b2cfc5",
-    "d829cf30ceb4135c867f68dfa9c9f8574f72c41a26a9032e3e8148f9f76eb557",
     "d88511ca63b10ba6fa69094c56a3eb0d19719d0f585bc645fc6d9764c3429bd6",
     "d88a6dce40ab68128c4d21f2e08cb3b4899fa2d465a2565191a8d4f1fea3932c",
     "d89657742b56c8827134f3242c895d7059b6db4156c563c3de0c181ee229e3e7",
@@ -1285,7 +1286,6 @@
     "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848",
     "dd0ea2a78a79da147fdbdb47ef70739580cd4e98587d25a068559b89f58829c2",
     "dd856356f7107b427318b0fd1fd00e35638ee521d400542541fd2d69c3283d6b",
-    "ddd6bd0710b4bbfe98128f68c03245f07b1cc5b246f8b61f9b4edd6b520dff19",
     "de333421d3f82e80ff9df8fc8e1195994b07f54ce6e32445c38e460c47f9a646",
     "de57f308c25dcdddbb1a8329eb8676290ab39e5999551078eaef7892364e5c5a",
     "e05a0ff51c107140c446c8fd570a4d22889aca3de2d0499805130e7dd2022ab4",
@@ -1544,6 +1544,25 @@
         "current": "让我们看看这在实践中如何工作。我们将使用 vk::RenderingAttachmentInfo 和 vk::RenderingInfo 结构来指定我们的附件和渲染参数。",
         "proposed": "让我们看看这在实践中如何运作。我们将使用 vk::RenderingAttachmentInfo 和 vk::RenderingInfo 结构来指定附件和渲染参数。",
         "english_terms": "让我们看看这在实践中如何工作。我们将使用 vk::RenderingAttachmentInfo 和 vk::RenderingInfo 结构来指定我们的 attachment 和 rendering 参数。"
+      }
+    ],
+    "43f3d39d7c3e6c03ce67dffce48afa765e2d67805414bf9c68c1a6c00190ba88": [
+      {
+        "cache_key": "b8b41461ec9330bf0351f0a42d236f855002e42843c14255a7c0d50fa2b99592",
+        "reason": "原译未明确说明 getFeatures2 通过布尔值指示支持的特性，而不是指示请求的特性；句中布尔值的作用关系也不准确。",
+        "status": "needs_review",
+        "english": "The vk::raii::PhysicalDevice::getFeatures2 repurposes the vk::PhysicalDeviceFeatures struct to indicate which features are supported rather than requested by setting the boolean values.",
+        "current": "vk::raii::PhysicalDevice::getFeatures2 重新利用 vk::PhysicalDeviceFeatures 结构来指示支持哪些功能，而不是通过设置布尔值来请求哪些功能。",
+        "proposed": "vk::raii::PhysicalDevice::getFeatures2 会复用 vk::PhysicalDeviceFeatures 结构，通过布尔值指示哪些特性受支持，而不是哪些特性被请求。"
+      },
+      {
+        "cache_key": "3fa97e5d89f51554318964c65e63ad53c8049d2b08dd6785dad44824daa5cc58",
+        "reason": "原译将 enforcing the availability 误译为“强制使用”；英文指的是不强制要求各向异性过滤可用，也可以通过条件设置不使用它。",
+        "status": "needs_review",
+        "english": "Instead of enforcing the availability of anisotropic filtering, it’s also possible to simply not use it by conditional setting:",
+        "current": "也可以通过条件设置不使用它，而不是强制使用各向异性过滤：",
+        "proposed": "也可以通过条件设置来不使用各向异性过滤，而不必强制要求设备支持它：",
+        "english_terms": "也可以通过条件设置不使用它，而不是强制使用 anisotropic filtering："
       }
     ],
     "44f44f30afe3c9baed56c44152fa3127b9642682f5aef0849e9ad26e5ae733e7": [
@@ -2101,6 +2120,70 @@
         "english_terms": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的 buffer 实际调用 vk::raii::Device::allocateMemory 。同时 memory allocation 的最大数量受到 maxMemoryAllocationCount physical device 限制的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用我们已经看到的 offset 参数在许多不同的对象之间分割单个分配在许多功能中。"
       }
     ],
+    "d829cf30ceb4135c867f68dfa9c9f8574f72c41a26a9032e3e8148f9f76eb557": [
+      {
+        "cache_key": "2dbb27a0a920d00a805592d2fc4d66ce7b4756b3d5e2eab5d51ff92a7619c647",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "vk::ImageTiling::eOptimal : Texels are laid out in an implementation-dependent arrangement. This results in a more efficient memory access.",
+        "current": "vk::ImageTiling::eOptimal：纹素以依赖于实现的方式布置。这导致更有效的内存访问。",
+        "proposed": "vk::ImageTiling::eOptimal：纹素以实现相关的方式排列。这使内存访问更高效。",
+        "english_terms": "vk::ImageTiling::eOptimal：texel 以依赖于实现的方式布置。这导致更有效的内存访问。"
+      },
+      {
+        "cache_key": "5c56f16fa1af99a638e86049738b9c510ffab88bed9b8a66be42d70e92c1fca1",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "vk::ImageLayout::eUndefined : Not usable by the GPU and the very first transition will discard the texels.",
+        "current": "vk::ImageLayout::eUndefined：GPU 不可用，并且第一个转换将丢弃纹素。",
+        "proposed": "vk::ImageLayout::eUndefined：GPU 无法使用，并且第一个转换将丢弃纹素。",
+        "english_terms": "vk::ImageLayout::eUndefined：GPU 不可用，并且第一个转换将丢弃 texel。"
+      },
+      {
+        "cache_key": "20134bcacd7933ceebc2b4288dbee152dbf5abb10004f24daeab4b7475e1e3f2",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "vk::ImageLayout::ePreinitialized : Not usable by the GPU, but the first transition will preserve the texels.",
+        "current": "vk::ImageLayout::ePreinitialized：GPU 不可用，但第一次转换将保留纹素。",
+        "proposed": "vk::ImageLayout::ePreinitialized：GPU 无法使用，但第一次转换将保留纹素。",
+        "english_terms": "vk::ImageLayout::ePreinitialized：GPU 不可用，但第一次转换将保留 texel。"
+      },
+      {
+        "cache_key": "a7a05b1e8a995912b09d1261419f84806451fdfe8ee2aaf82a65fb9ce4f30474",
+        "reason": "“映像”与本章其余部分的“图像”用词不一致，且此处“纹理 映像”显示生硬。",
+        "status": "needs_review",
+        "english": "We now have all of the tools we need to finish setting up the texture image, so we’re going back to the createTextureImage function.\nThe last thing we did there was creating the texture image.\nThe next step is to copy the staging buffer to the texture image.\nThis involves two steps:",
+        "current": "我们现在拥有完成设置纹理 映像所需的所有工具，因此我们将回到 createTextureImage 函数。我们做的最后一件事是创建纹理 图像。下一步是将暂存缓冲区复制到纹理 映像。这涉及两个步骤：",
+        "proposed": "我们现在拥有完成设置纹理图像所需的所有工具，因此将回到 createTextureImage 函数。我们最后做的是创建纹理图像。下一步是将暂存缓冲区复制到纹理图像。这涉及两个步骤：",
+        "english_terms": "我们现在拥有完成设置 texture image 所需的所有工具，因此我们将回到 createTextureImage 函数。我们做的最后一件事是创建 texture image。下一步是将 staging buffer 复制到 texture image。这涉及两个步骤："
+      },
+      {
+        "cache_key": "cb8ad3d826e807cca60735b61273d433f1299e25428411964b9270f7b88e3fb4",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Undefined → transfer destination: transfer writes that don’t need to wait on anything",
+        "current": "未定义 → 传输目的地：传输不需要等待任何内容的写入",
+        "proposed": "未定义 → 传输目的地：传输写入不需要等待任何操作"
+      },
+      {
+        "cache_key": "b6ab255cd0b183f6067e64bf955758c63402ca43258dca7140c86586b1a7b05f",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "One thing to note is that command buffer submission results in implicit vk::AccessFlagBits::eHostWrite synchronization at the beginning.\nSince the transitionImageLayout function executes a command buffer with only a single command, you could use this implicit synchronization and set srcAccessMask to 0 if you ever needed a vk::AccessFlagBits::eHostWrite dependency in a layout transition.\nIt’s up to you if you want to be explicit about it or not, but I’m personally not a fan of relying on these OpenGL-like \"hidden\" operations.",
+        "current": "需要注意的一件事是，命令缓冲区提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite 同步。由于 transitionImageLayout 函数仅使用单个命令执行命令缓冲区，因此如果您在布局转换中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式同步并将 srcAccessMask 设置为 0 。如果你想明确或不明确的话，这取决于你，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。",
+        "proposed": "需要注意的一件事是，命令缓冲区 提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite 同步。由于 transitionImageLayout 函数仅使用单个命令执行 命令缓冲区，因此如果您在布局转换中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式 同步 并将 srcAccessMask 设置为 0。是否要明确指定由您决定，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。",
+        "english_terms": "需要注意的一件事是，command buffer 提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite synchronization。由于 transitionImageLayout 函数仅使用单个命令执行 command buffer，因此如果您在 layout transition 中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式 synchronization 并将 srcAccessMask 设置为 0 。如果你想明确或不明确的话，这取决于你，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。"
+      },
+      {
+        "cache_key": "b750a767f75901c6423234811aac79804dfc6742cc1e3fc48af760a1c1cfdc6f",
+        "reason": "“映像”与本章其余部分的“图像”用词不一致。",
+        "status": "needs_review",
+        "english": "The image now contains the texture, but we still need a way to access it from the graphics pipeline.\nWe’ll work on that in the next chapter .",
+        "current": "该映像现在包含纹理，但我们仍然需要一种从图形管线访问它的方法。我们将在下一章中解决这个问题。",
+        "proposed": "该图像现在包含纹理，但我们仍然需要一种从图形管线访问它的方法。我们将在下一章中处理这个问题。",
+        "english_terms": "该 image 现在包含 texture，但我们仍然需要一种从 graphics pipeline 访问它的方法。我们将在下一章中解决这个问题。"
+      }
+    ],
     "dffab55e2f1f92d827741507b5da4041f8ad1bde0b8f06fb4cbd74e94be152f7": [
       {
         "cache_key": "deb15945e6bee2394c9a88f08a9c60a3d1f88eb0a20bc103d2bfcbbcc5f25809",
@@ -2160,9 +2243,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 26,
-  "pending": 419,
-  "priority_pending": 419,
+  "processed": 31,
+  "pending": 414,
+  "priority_pending": 414,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
