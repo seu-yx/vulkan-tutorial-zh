@@ -896,12 +896,17 @@
   },
   "completed": [
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
+    "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
+    "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
+    "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
+    "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
+    "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1"
   ],
   "priority": [
@@ -971,7 +976,6 @@
     "27bd7750523ec22c78f682bed631a33f4d1651d60095b9e678737c3c197250ef",
     "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
-    "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
     "2baac01f0264451fdb23de9fa38876571cae4b24e2162100f47608d4d5f8d3d3",
     "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021",
     "2cf0e2685895ede27852152956e475f7cbd7db3c6f4139714c1516104aef2a5a",
@@ -1055,7 +1059,6 @@
     "5c2d26d09669d3b1c700edeefb4d6b508668d1f01a4ffb28a895fadd61eb24fa",
     "5c50523d627cdb4ba2bcf93cac5b8d31f3f1a5e7a3addf65cab03e40f1c2a7d5",
     "5d0a407592554d9347ecf442f0eeb93f130a3c67c726a3b4fe2a735e4247c357",
-    "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
     "5dc4a193722b3cbf18027e2ac495dc6e4f383b6a7bded04644890ea129cd0d0c",
     "5dc4ce868ac95fe38a6b6c69bea430c6ffc10e4cb13a0d072954faa3f83ec7f2",
     "5ec724231e36ee4b6ca39dedfa50b444a5a954bd9b304d93736ab6c7837aff63",
@@ -1071,7 +1074,6 @@
     "65ce56b6778865aa9a78e6d41e64608ee63411f34a53b932622e2ff8b46e8b60",
     "65d05e68abb015df2fad36da0dcc6ef2e55cc4f83c960333f1b3b910d14d0efb",
     "65e249d7ab14e5e4ff21573fefce68d67afa8eaf21b9d0c6cc10e898c607cf3f",
-    "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "6622350cd98ad647a88525b7066628be5eaa0a80204e4ca08161eb0bd3baaeb6",
     "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
     "66fca29cf39fdb562ae123afe54788bf3278ed2fbc319828462633601ea70fca",
@@ -1166,7 +1168,6 @@
     "9f96c120d765b7719c53f4c95343d128a55e9c7d002e45718c2bc5f7a7292bde",
     "a0f30855699f5a8adb77d22d99490ffb18e6147d31f30eb6ba2ac3ac034b364b",
     "a1faefe801e5c6af9e97d85a271e324eab94b701d615fec9faffc9e81ee85f18",
-    "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a2ba7b4b7db856512541d59dbeea4e95dac0bdbe75375504cb8c595e13ade410",
     "a41f025bb19cdc9094649a337b011f2c89c617e2870165cd1af4daa68be2c604",
     "a43e35c8c2523e57025d6c74b099cf31b792f4c2d35632eed502e0918fcb228c",
@@ -1262,7 +1263,6 @@
     "d44f5ce51f5bc66facf08a41358547ec4781e735b46dc15677385d8b8450a6da",
     "d4ad18403aebdd15bbad1518d91a18211f31ea919841ed0a5bd1b1dc3192c469",
     "d569da65d79d4639d2602782674b24f386807726e1ad621e1812b346755241c2",
-    "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
     "d6d292788be569c3c335673cb3ed112717376d072955865d616fe077b38022ec",
     "d7c7aa93d2e427e025f10f5019143eb584e184396c9f9bf883ca8c76d9b2cfc5",
     "d7e6a146ebb9425a7f7e668e19718d5757ef5c47ee98be3d3b6dda0b90087ef8",
@@ -1487,6 +1487,17 @@
   },
   "failures": {},
   "review_issues": {
+    "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af": [
+      {
+        "cache_key": "8d33322dea51005baf6b677baff211a91e2d9e2803efebe078378b31db1d8a10",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The subresourceRange field describes what the image’s purpose is and which\npart of the image should be accessed. Our images will be used as color targets\nwithout any mipmapping levels or multiple layers.\nNote: you can either list all elements of the subresourceRange , as it’s done\nin the code snippet above, or use designated initializers to just initialize\nthose members that differ from the default values, like this:",
+        "current": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
+        "proposed": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需设置任何 mipmap 级别，也不使用多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
+        "english_terms": "subresourceRange 字段描述了 image 的用途以及应该访问 image 的哪一部分。我们的 image 将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示："
+      }
+    ],
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8": [
       {
         "cache_key": "94d82e911f4174701c0fbb338c9a31a41549a99053a2be9fe0d9ddaf5c520bd9",
@@ -1525,6 +1536,17 @@
         "reason": "Edit exceeds the local correction budget"
       }
     ],
+    "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c": [
+      {
+        "cache_key": "2ba210bd2aa9d0a7f5396d33fcc99ac27639da224378480aeda738211311f358",
+        "reason": "原译文将 createSurface 和 setupDebugMessenger 并列成要添加的函数，且未明确 createSurface 是在实例创建和 setupDebugMessenger 调用之后由 initVulkan 调用；占位符顺序限制下不宜自动调整。",
+        "status": "needs_review",
+        "english": "The glfwCreateWindowSurface function performs exactly this operation with a\ndifferent implementation for each platform. We’ll now integrate it into our\nprogram. Add a function createSurface to be called from initVulkan right\nafter instance creation and setupDebugMessenger .",
+        "current": "glfwCreateWindowSurface 函数正是执行此操作，每个平台都有不同的实现。我们现在将其集成到我们的程序中。添加要在实例创建后立即从 initVulkan 调用的函数 createSurface 和 setupDebugMessenger。",
+        "proposed": "glfwCreateWindowSurface 函数正是执行此操作，每个平台都有不同的实现。我们现在将其集成到程序中。添加 createSurface 函数，并在实例创建和 setupDebugMessenger 调用后立即从 initVulkan 调用它。",
+        "english_terms": "glfwCreateWindowSurface 函数正是执行此操作，每个平台都有不同的实现。我们现在将其集成到我们的程序中。添加要在 instance 创建后立即从 initVulkan 调用的函数 createSurface 和 setupDebugMessenger。"
+      }
+    ],
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8": [
       {
         "cache_key": "b934db6c9f44c2595d3fd056319a01e854a75d27b18fee1b485dceb0ea7d27b8",
@@ -1560,6 +1582,17 @@
         "current": "太好了，这就是我们现在需要找到正确的物理设备的全部！下一步是  创建一个逻辑设备 与之交互。",
         "proposed": "太好了，目前找到合适的物理设备所需的内容就这些了！下一步是创建一个逻辑设备并与之交互。",
         "english_terms": "太好了，这就是我们现在需要找到正确的 physical device 的全部！下一步是  创建一个 logical device 与之交互。"
+      }
+    ],
+    "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76": [
+      {
+        "cache_key": "cd61624f8d45e83ee8386562c7fcc6af6e58a1c28b9ac11edfbb1c545f5281b1",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Over the course of the next few chapters, we’ll be setting up a graphics pipeline\n configured to draw our first triangle. The graphics pipeline is the\nsequence of operations that take the vertices and textures of your meshes all\nthe way to the pixels in the render targets. A simplified overview is displayed\nbelow:",
+        "current": "在接下来的几章中，我们将设置一个用于绘制第一个三角形的图形管线。图形管线是将网格体的顶点和纹理一直带到渲染目标中的像素的操作序列。简化的概述如下所示：",
+        "proposed": "在接下来的几章中，我们将设置一个用于绘制第一个三角形的 图形管线。图形管线 是将网格体的顶点和纹理一路传递到渲染目标中的像素的操作序列。简化的概述如下所示：",
+        "english_terms": "在接下来的几章中，我们将设置一个用于绘制第一个三角形的 graphics pipeline。graphics pipeline 是将网格体的 vertex 和 texture 一直带到 render target 中的像素的操作序列。简化的概述如下所示："
       }
     ],
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905": [
@@ -1669,6 +1702,16 @@
         "reason": "Technical assertion, condition, or step order changed"
       }
     ],
+    "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e": [
+      {
+        "cache_key": "5ab28b9c0031a696c9140bcb8b8ba2918826c6a13e853034d012d4eced2a3256",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Since all the structures in our feature chain are already connected (thanks to vk::StructureChain ), Vulkan will be able to see all the features we want to enable by following the chain of pNext pointers.",
+        "current": "由于我们的功能链中的所有结构都已连接（这要归功于 vk::StructureChain），Vulkan 将能够通过沿着 pNext 指针链查看我们想要启用的所有功能。",
+        "proposed": "由于我们的功能链中的所有结构都已连接（这要归功于 vk::StructureChain），Vulkan 将能够通过沿着 pNext 指针链发现我们想要启用的所有功能。"
+      }
+    ],
     "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25": [
       {
         "cache_key": "e0a84ae609d1f71aaf87e581b0290b3d73473a34c227fd56016d5a3befcf8981",
@@ -1735,6 +1778,70 @@
         "proposed": "或者，您可以将 VK_LAYER_PATH 添加到系统环境变量中，并将其指向 $VULKAN_SDK/share/vulkan/explicit_layer.d。另外，您还需要将 $VULKAN_SDK/lib 路径添加到 LD_LIBRARY_PATH 中。使用终端时，这些设置都会由 setup-env.sh 文件自动完成。"
       }
     ],
+    "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f": [
+      {
+        "cache_key": "972b74f2383a62536e2f0ba7310fdabf1dc0b9f9ffd475c78f88e62045e0fb80",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Let’s start with the basic surface capabilities. These properties are\nstraightforward to query and are returned into a single vk::SurfaceCapabilitiesKHR struct.",
+        "current": "让我们从基本的表面能力开始。这些属性易于查询，并会返回到单个vk::SurfaceCapabilitiesKHR结构中。",
+        "proposed": "让我们从基本的表面能力开始。这些属性易于查询，查询结果会存入单个vk::SurfaceCapabilitiesKHR结构中。",
+        "english_terms": "让我们从基本的 surface capabilities 开始。这些属性易于查询，并会返回到单个vk::SurfaceCapabilitiesKHR结构中。"
+      },
+      {
+        "cache_key": "7196d4545b59026fe1d2a6fda58b18fe58b8eaa5f93c85d5c02ceb60b1200de2",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "There may still be many different modes of varying optimality in the swap\nchain. We’ll now write a couple of functions to find the right settings for the best\npossible swap chain. There are three types of settings to determine:",
+        "current": "交换链中可能仍然存在许多不同最优性的不同模式。我们现在将编写几个函数来找到最佳交换链的正确设置。需要确定三种类型的设置：",
+        "proposed": "交换链中可能仍然存在许多优劣各异的模式。我们现在将编写几个函数来找到最佳 交换链 的正确设置。需要确定三种类型的设置：",
+        "english_terms": "swapchain 中可能仍然存在许多不同最优性的不同模式。我们现在将编写几个函数来找到最佳 swapchain 的正确设置。需要确定三种类型的设置："
+      },
+      {
+        "cache_key": "398f33f5dbd4fe457fdce8b1ad215b622430384f0db728dfc9c2c533b856fb29",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Swap extent",
+        "current": "交换链范围",
+        "proposed": "交换链尺寸"
+      },
+      {
+        "cache_key": "088913091c481a63377e100616da07ca533e9d575a2f7a0a1416e1eeca4ee847",
+        "reason": "此处的“映像”容易被理解为 display image，不适合作为 Vulkan VkImage 的译法；建议使用“图像”。",
+        "status": "needs_review",
+        "english": "vk::SharingMode::eExclusive : An image is owned by one queue family at a time,\nand ownership must be explicitly transferred before using it in another queue\nfamily. This option offers the best performance.",
+        "current": "vk::SharingMode::eExclusive：一个映像一次由一个队列族拥有，并且在另一个队列族中使用它之前必须显式转移所有权。此选项提供最佳性能。",
+        "proposed": "vk::SharingMode::eExclusive：一个图像一次由一个队列族拥有，并且在另一个队列族中使用它之前必须显式转移所有权。此选项提供最佳性能。",
+        "english_terms": "vk::SharingMode::eExclusive：一个 image 一次由一个 queue family 拥有，并且在另一个 queue family 中使用它之前必须显式转移所有权。此选项提供最佳性能。"
+      },
+      {
+        "cache_key": "00d418dc3051b87c7f7588b0266e10dcac7ef835956cda894811966048e2d846",
+        "reason": "此处的“映像”容易被理解为 display image，不适合作为 Vulkan VkImage 的译法；建议使用“图像”。",
+        "status": "needs_review",
+        "english": "vk::SharingMode::eConcurrent : Images can be used across multiple queue\nfamilies without explicit ownership transfers.",
+        "current": "vk::SharingMode::eConcurrent：映像可以跨多个队列族使用，无需显式所有权转移。",
+        "proposed": "vk::SharingMode::eConcurrent：图像可以跨多个队列族使用，无需显式所有权转移。",
+        "english_terms": "vk::SharingMode::eConcurrent：image 可以跨多个 queue family 使用，无需显式所有权转移。"
+      },
+      {
+        "cache_key": "092cc7de27de90284b10278b56a2bab5b3a5f9d9e6ae31d0b5a02636f9d9cd48",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "We can specify that a certain transform should be applied to images in the swap\nchain if it is supported ( supportedTransforms in capabilities ), like a\n90-degree clockwise rotation or horizontal flip. To specify that you do not want\nany transformation, simply specify the current transformation.",
+        "current": "如果支持的话，我们可以指定应将某种变换应用于交换链中的图像（capabilities 中的 supportedTransforms），例如 90 度顺时针旋转或水平翻转。要指定您不需要任何转换，只需指定当前转换即可。",
+        "proposed": "如果支持的话，我们可以指定应将某种变换应用于交换链中的图像（capabilities 中的 supportedTransforms），例如 90 度顺时针旋转或水平翻转。要指定您不希望进行任何变换，只需指定当前变换即可。",
+        "english_terms": "如果支持的话，我们可以指定应将某种变换应用于 swapchain 中的 image（capabilities 中的 supportedTransforms），例如 90 度顺时针旋转或水平翻转。要指定您不需要任何转换，只需指定当前转换即可。"
+      },
+      {
+        "cache_key": "10d282bb5e7401a68ac0ee60deb90dea1e50f1e5a903db1f4a4fdbaee2ec7b89",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The compositeAlpha field specifies if the alpha channel should be used for\nblending with other windows in the window system. You’ll almost always want to\nsimply ignore the alpha channel, hence vk::CompositeAlphaFlagBitsKHR::eOpaque .",
+        "current": "compositeAlpha 字段指定 Alpha 通道是否应用于与窗口系统中的其他窗口混合。您几乎总是想简单地忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。",
+        "proposed": "compositeAlpha 字段指定是否使用 Alpha 通道与窗口系统中的其他窗口进行混合。您几乎总是只需忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。",
+        "english_terms": "compositeAlpha 字段指定 Alpha 通道是否应用于与窗口系统中的其他窗口 blending。您几乎总是想简单地忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。"
+      }
+    ],
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1": [
       {
         "cache_key": "0f5bbeb9e790a0c78125b01f06e9837ba9638482b25b4e73c00ad149016533c2",
@@ -1764,9 +1871,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 8,
-  "pending": 437,
-  "priority_pending": 437,
+  "processed": 13,
+  "pending": 432,
+  "priority_pending": 432,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
