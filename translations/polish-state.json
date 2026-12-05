@@ -896,18 +896,23 @@
   },
   "completed": [
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
+    "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
+    "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
+    "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
-    "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1"
+    "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
+    "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4",
+    "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b"
   ],
   "priority": [
     "0024a23a59222910182f1c8a9c5a10718f3690733bff9856b7d20545928737f1",
@@ -975,7 +980,6 @@
     "26d54878fdd85946dbaf04b103bf57d5d581c4d5f01cc1364dd7688ec28d19c3",
     "27bd7750523ec22c78f682bed631a33f4d1651d60095b9e678737c3c197250ef",
     "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
-    "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2baac01f0264451fdb23de9fa38876571cae4b24e2162100f47608d4d5f8d3d3",
     "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021",
     "2cf0e2685895ede27852152956e475f7cbd7db3c6f4139714c1516104aef2a5a",
@@ -1050,7 +1054,6 @@
     "57f7b9686ad14e1d41a559bb4cc488224c91a7ce053e3c716b94f7f033a4906f",
     "5872ca94b38425b2cf85fa6529132d2e9a8faf15d843facb3d1823cc1ca54649",
     "5876062435b47848815fd7552bd729b2ae3b19a670a8185e79864b5f4b3ed13c",
-    "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "596816c63257d8f8176f53782afeaa3d959f3436726a334edce00a4496270a03",
     "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293",
     "5ab6957bdf2982c0c3812973c729ea3343bdd9601def9f079ddb5252c00c9bb3",
@@ -1136,7 +1139,6 @@
     "8bd3f08e7c90d98f637b219b5cb2b96a1313d0f49563caefc5a6623638790718",
     "8c73aeb49cb0e4ed7c0fd6e86b9992fc550a028278fbe5621b3dc7992c8ed9d7",
     "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940",
-    "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
     "8d19e56eca45bdb612955eb806a4ed01930a9bf4f954b701b5b1c313af3ec9c2",
     "8d789ab46e3507db8de2c7ddd1bf3df6e3944ffc6df76f6436b49350c12b8aff",
     "8dae7be7cb2dd54de110bf268ec5c942b11caef2b4c478dbfb27073fe3d9dc1c",
@@ -1303,7 +1305,6 @@
     "eb25e16039503247ce0d4aa852fe57b7e49760aceed9f55e96f430b01e9fc494",
     "eb2edcbe25a06cc38780b4e4fb1586246bc3bca389bce0ca98da1fb638c82d01",
     "ebc894b1d9eaa86c5bdec2bf8c6e1150bfb0a47b02da0cd495f7ef4f05ad06ad",
-    "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4",
     "ed1fe3ee44cbb15a83bcebad8288b11caa79e58d10eeedbc397d2c1ddccbf160",
     "ef184ce4feecfe54b040948fb1b6cc0187646688880a22660b9772f6a4d4efc2",
     "ef2b6c395efef9c3846d254615ab70cf49b747458db7bbf177ccb5a8b3850229",
@@ -1330,7 +1331,6 @@
     "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
     "fad4e3bfed57ae2e2185a81243c5846976facfb3627c87171ba41382eb6cefe9",
     "fafe9df54e32e698610492546d12de6ddbb2f72382b47f57e8b67bb945e044bf",
-    "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b",
     "fb53540003954ecb4a71f64625c460b19e11666dac9c458f8e4dd86295679808",
     "fbb82e054031c3e861d3eb39ee3e696e2c97b258bbb34e29a72c5bc19b1b7f72",
     "fc2b4de32a40e75a69555857aaf2a97640e548d44c6482f080887606ac8eaf6c",
@@ -1487,6 +1487,25 @@
   },
   "failures": {},
   "review_issues": {
+    "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e": [
+      {
+        "cache_key": "1a5b00a25548edcba30e674b847518d1422eef4d4afea7a568a8e53d737dfae2",
+        "reason": "“采用一个以字节码作为参数的缓冲区”容易误解为字节码是参数；原文是把包含字节码的缓冲区作为参数传入。",
+        "status": "needs_review",
+        "english": "The function will take a buffer with the bytecode as parameter and create a vk::raii::ShaderModule from it.",
+        "current": "该函数将采用一个以字节码作为参数的缓冲区，并从中创建一个 vk::raii::ShaderModule 。",
+        "proposed": "该函数将接收一个包含字节码的缓冲区作为参数，并从中创建一个 vk::raii::ShaderModule。",
+        "english_terms": "该函数将采用一个以字节码作为参数的 buffer，并从中创建一个 vk::raii::ShaderModule 。"
+      },
+      {
+        "cache_key": "a30ee55289a89d908ff3c5076687b357aa80d31d977e5326c9367f1993f1758e",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "That’s all there is describing the programmable stages of the pipeline.\nIn the next chapter, we’ll look at the fixed-function stages.",
+        "current": "这就是描述流水线的可编程阶段的全部内容。在下一章中，我们将讨论固定功能阶段。",
+        "proposed": "以上就是管线可编程阶段的全部内容。在下一章中，我们将讨论固定功能阶段。"
+      }
+    ],
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af": [
       {
         "cache_key": "8d33322dea51005baf6b677baff211a91e2d9e2803efebe078378b31db1d8a10",
@@ -1654,6 +1673,17 @@
         "english": "Note that severity is comparable with == here rather than needing a\nbitwise & . It’s typed as vk::DebugUtilsMessageSeverityFlagBitsEXT , not vk::DebugUtilsMessageSeverityFlagsEXT : the FlagBits suffix marks it as an\nenum whose values are individual bits, and Vulkan invokes the callback once\nper severity bit, so severity always holds exactly one of those bits on any\ngiven call. A Flags value, by contrast, is a plain integer that can hold\nseveral FlagBits combined together, which is when you’d need & to test\nwhether one of them is set.",
         "current": "请注意，此处 severity 与 == 相当，而不需要按位 &。它的类型为 vk::DebugUtilsMessageSeverityFlagBitsEXT，而不是 vk::DebugUtilsMessageSeverityFlagsEXT：FlagBits 后缀将其标记为一个枚举，其值是各个位，并且 Vulkan 对每个严重性位调用一次回调，因此 severity 在任何给定调用中始终准确地保存这些位之一。相比之下，Flags 值是一个普通整数，可以将多个 FlagBits 组合在一起，此时您需要 & 来测试其中一个是否已设置。",
         "proposed": "请注意，此处可以直接用 == 比较严重级别，而不必使用按位运算符 &。该字段的类型是 vk::DebugUtilsMessageSeverityFlagBitsEXT，而不是 vk::DebugUtilsMessageSeverityFlagsEXT：FlagBits 后缀表示它是一个枚举，其各个值分别对应单个位；Vulkan 每个严重性位都会调用一次回调，因此每次调用时 severity 都恰好只包含其中一个位。相比之下，Flags 值是一个普通整数，可以包含多个组合在一起的 FlagBits，此时需要用 & 检查其中某个位是否已设置。"
+      }
+    ],
+    "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811": [
+      {
+        "cache_key": "3c34ebb7ccea6ba93fd2849e04fa29da5e094b11648a9e9ef75f9aab5aa844a5",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The second parameter, for which we’ve passed the nullptr argument, references an optional vk::raii::PipelineCache object.\nA pipeline cache can be used to store and reuse data relevant to pipeline creation across multiple calls to vk::raii::Pipeline constructors and even across program executions if the cache is stored to a file.\nThis makes it possible to significantly speed up pipeline creation at a later time.\nWe’ll get into this in the pipeline cache chapter.",
+        "current": "我们为其传递了 nullptr 参数的第二个参数引用了可选的 vk::raii::PipelineCache 对象。管线缓存可用于存储和重用与管道创建相关的数据，这些数据可在多次调用 vk::raii::Pipeline 构造函数时重用，甚至可跨程序执行重用（如果缓存存储到文件中）。这使得以后可以显着加快管道创建速度。我们将在管线缓存章节中讨论这个问题。",
+        "proposed": "第二个参数（我们为其传递了 nullptr）引用了可选的 vk::raii::PipelineCache 对象。管线缓存可用于存储和重用与管线创建相关的数据，这些数据可在多次调用 vk::raii::Pipeline 构造函数时重用，甚至可跨程序执行重用（如果缓存存储到文件中）。这使得以后可以显著加快管线创建速度。我们将在管线缓存章节中讨论这个问题。",
+        "english_terms": "我们为其传递了 nullptr 参数的第二个参数引用了可选的 vk::raii::PipelineCache 对象。pipeline cache 可用于存储和重用与管道创建相关的数据，这些数据可在多次调用 vk::raii::Pipeline 构造函数时重用，甚至可跨程序执行重用（如果缓存存储到文件中）。这使得以后可以显着加快管道创建速度。我们将在 pipeline cache 章节中讨论这个问题。"
       }
     ],
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b": [
@@ -1868,12 +1898,70 @@
         "current": "如果使用带有最新 MoltenVK sdk 的 macOS，您可能会得到 vk::Result::eErrorIncompatibleDriver，从 vk::raii::createInstance 或 vk::raii::Instance 构造函数抛出。根据入门说明。从 1.3.216 Vulkan SDK 开始，VK_KHR_PORTABILITY_subset 扩展是强制性的。",
         "proposed": "如果在 macOS 上使用最新的 MoltenVK SDK，vk::raii::createInstance 或 vk::raii::Instance 构造函数可能会抛出 vk::Result::eErrorIncompatibleDriver。根据《入门说明》，从 Vulkan SDK 1.3.216 开始，VK_KHR_PORTABILITY_subset 扩展是强制性的。"
       }
+    ],
+    "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4": [
+      {
+        "cache_key": "c15721e8535c3e38b23eced53d4006341837ee162ca72f31b6b19be182b973cb",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The structures you fill in here are not used on their own.\nThey are only descriptions of pipeline state, and they take effect once we pass them to vk::GraphicsPipelineCreateInfo when we create the pipeline at the end of the graphics pipeline basics chapters.\nUntil then it is normal for them to sit unused in createGraphicsPipeline .\nSome of the options mentioned along the way, like alternative topologies or the static viewport, are not used by the tutorial’s code and exist so that you know they are there.\nIf you ever want to see only what to type, compare with the C++ code linked at the end of the chapter.\nDon’t worry if some terms are new; the first time one comes up, such as scissor or rasterizer , it is explained in place.",
+        "current": "您在此处填写的结构不会单独使用。它们只是管线状态的描述，当我们在图形管线基础章节末尾创建管线时，一旦将它们传递给 vk::GraphicsPipelineCreateInfo ，它们就会生效。在此之前，它们在 createGraphicsPipeline 中闲置是正常的。一路上提到的一些选项，例如替代拓扑或静态视口，本教程的代码未使用它们，但提及它们是为了让您知道这些选项的存在。如果您只想查看要输入的内容，请与本章末尾链接的 C++ 代码进行比较。如果某些术语是新的，请不要担心；第一次出现时，例如 裁剪矩形 或 光栅化器，会就地进行解释。",
+        "proposed": "您在此处填写的结构不会单独使用。它们只是管线状态的描述；只有在图形管线基础章节末尾创建管线并将它们传递给 vk::GraphicsPipelineCreateInfo后，才会生效。在此之前，它们在 createGraphicsPipeline 中闲置是正常的。一路上提到的一些选项，例如替代拓扑或静态 视口，本教程的代码未使用它们，但提及它们是为了让您知道这些选项的存在。如果您只想查看要输入的内容，请与本章末尾链接的 C++ 代码进行比较。如果某些术语是新的，请不要担心；第一次出现时，例如 裁剪矩形 或 光栅化器，会就地进行解释。",
+        "english_terms": "您在此处填写的结构不会单独使用。它们只是 pipeline state 的描述，当我们在 graphics pipeline 基础章节末尾创建 pipeline 时，一旦将它们传递给 vk::GraphicsPipelineCreateInfo ，它们就会生效。在此之前，它们在 createGraphicsPipeline 中闲置是正常的。一路上提到的一些选项，例如替代拓扑或静态 viewport，本教程的代码未使用它们，但提及它们是为了让您知道这些选项的存在。如果您只想查看要输入的内容，请与本章末尾链接的 C++ 代码进行比较。如果某些术语是新的，请不要担心；第一次出现时，例如 scissor 或 rasterizer，会就地进行解释。"
+      },
+      {
+        "cache_key": "5cf27608b5fe5c21811b447032ddb2d5ad389e89b2eb66bc85593487c89f3302",
+        "reason": "“从每两个顶点开始的线”表达生硬，未清楚说明每两个顶点构成一条线；在允许的局部修改范围内无法自然修正。",
+        "status": "needs_review",
+        "english": "vk::PrimitiveTopology::eLineList : line from every two vertices without reuse",
+        "current": "vk::PrimitiveTopology::eLineList：从每两个顶点开始的线，不重复使用",
+        "proposed": "vk::PrimitiveTopology::eLineList：每两个顶点构成一条线，顶点不重复使用",
+        "english_terms": "vk::PrimitiveTopology::eLineList：从每两个 vertex 开始的线，不重复使用"
+      },
+      {
+        "cache_key": "bd522e5bf9cf8e7e1f463f96701f8d3c96d3c1238ec4cf4778d546634391667d",
+        "reason": "“per-帧缓冲结构”混用了英文前缀和中文术语，含义不自然；受占位符顺序和局部修改范围限制，无法安全改写。",
+        "status": "needs_review",
+        "english": "This per-framebuffer struct allows you to configure the first way of color blending.\nThe operations that will be performed are best demonstrated using the following pseudocode:",
+        "current": "这个 per-帧缓冲结构允许您配置第一种颜色混合方式。使用以下伪代码可以最好地演示将要执行的操作：",
+        "proposed": "这个为每个帧缓冲配置的结构允许您配置第一种颜色混合方式。使用以下伪代码可以最好地演示将要执行的操作：",
+        "english_terms": "这个 per-framebuffer 结构允许您配置第一种 color blending 方式。使用以下伪代码可以最好地演示将要执行的操作："
+      },
+      {
+        "cache_key": "06e7c8a4658f3a056d7340dc0c3ec40f710e10cc3b5903d6c4b098dc6dbc1115",
+        "reason": "Unexpected identifiers, numbers, or markup",
+        "status": "rejected",
+        "english": "These uniform values need to be specified during pipeline creation by creating a vk::PipelineLayout object.\nEven though we won’t be using them until a future chapter, we are still required to create an empty pipeline layout.",
+        "current": "这些统一值需要在管道创建期间通过创建 vk::PipelineLayout 对象来指定。尽管我们在以后的章节中不会使用它们，但我们仍然需要创建一个空的管线布局。",
+        "proposed": "这些 uniform 值需要在管线创建期间通过创建 vk::PipelineLayout 对象来指定。尽管我们在以后的章节中不会使用它们，但我们仍然需要创建一个空的 管线布局。",
+        "english_terms": "这些统一值需要在管道创建期间通过创建 vk::PipelineLayout 对象来指定。尽管我们在以后的章节中不会使用它们，但我们仍然需要创建一个空的 pipeline layout。"
+      }
+    ],
+    "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b": [
+      {
+        "cache_key": "22a023c15f6b5eeca09e860cfc05c8aa3cf1b986c81e41cf8cc26930260d75dc",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "In previous versions of Vulkan, before we could finish creating the pipeline, we needed to tell Vulkan about the framebuffer attachments that would be used while rendering through a render pass object. However, with the introduction of dynamic rendering in Vulkan 1.3, we can now specify this information directly when creating the graphics pipeline and when recording command buffers.",
+        "current": "在 Vulkan 的早期版本中，在完成管线创建之前，我们需要告知Vulkan有关通过渲染通道对象渲染时将使用的帧缓冲附件。然而，随着Vulkan 1.3中引入动态渲染，我们现在可以在创建图形管线和记录命令缓冲区时直接指定此信息。",
+        "proposed": "在 Vulkan 的早期版本中，在完成管线创建之前，我们需要告知Vulkan，通过渲染通道对象渲染时将使用哪些帧缓冲附件。然而，随着Vulkan 1.3中引入动态渲染，我们现在可以在创建图形管线和记录命令缓冲区时直接指定此信息。",
+        "english_terms": "在 Vulkan 的早期版本中，在完成 pipeline 创建之前，我们需要告知Vulkan有关通过 render pass 对象 rendering 时将使用的 framebuffer attachment。然而，随着Vulkan 1.3中引入 dynamic rendering，我们现在可以在创建 graphics pipeline 和记录 command buffer 时直接指定此信息。"
+      },
+      {
+        "cache_key": "0d0c7df2018e34bdcc65a0c42e053b1d4dbd64108f3d07890ac894e376f8ff2f",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "This structure specifies that we’ll be using one color attachment with the format of our swap chain images. We then include this structure in the vk::StructureChain , starting with the vk::GraphicsPipelineCreateInfo structure:",
+        "current": "此结构指定我们将使用一个颜色附件，其格式为交换链图像。然后，我们将该结构包含在 vk::StructureChain 中，从 vk::GraphicsPipelineCreateInfo 结构开始：",
+        "proposed": "此结构指定我们将使用一个颜色附件，其格式与 交换链图像 的格式相同。然后，我们将该结构包含在 vk::StructureChain 中，从 vk::GraphicsPipelineCreateInfo 结构开始：",
+        "english_terms": "此结构指定我们将使用一个 color attachment，其格式为 swapchain image。然后，我们将该结构包含在 vk::StructureChain 中，从 vk::GraphicsPipelineCreateInfo 结构开始："
+      }
     ]
   },
   "eligible": 445,
-  "processed": 13,
-  "pending": 432,
-  "priority_pending": 432,
+  "processed": 18,
+  "pending": 427,
+  "priority_pending": 427,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
