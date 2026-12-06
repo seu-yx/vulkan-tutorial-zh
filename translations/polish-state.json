@@ -896,8 +896,10 @@
   },
   "completed": [
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
+    "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
+    "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
@@ -906,9 +908,12 @@
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
     "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
+    "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9",
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
+    "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
+    "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
     "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4",
@@ -945,7 +950,6 @@
     "0ef3c28c05e3c8882bf2d5c275a85c469c31c3a623a8d4aed5b9dbdb32c17383",
     "0f267c82a26cf145d1d4d16605b2db5e877b2f510754e712ae4fa2678be4d182",
     "11d8174553066670c7e817ebd1cb540f03ad062e78df4b496ec2955adbed27b8",
-    "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
     "133462bd2c0ac5126777d9a71193ba7b36a615660abc16a788d7349bd2aa039d",
     "1569d91590390d043e4ead64fc7da3088164f8c7996c933929b81e62b4a974c5",
     "16214eb128b449e215ce9e5a5f19b6c2481a745e11382455846c52d63e6d8c90",
@@ -1016,7 +1020,6 @@
     "41895c7fb56b661d9e9f4968f29e3eca776cd5ec0b3720c0b88ceb3fa557a76e",
     "419a487861c48bf24f80a0e7744d84be4bb1b6eec5c4d4096543e261bf622e5a",
     "427a99f6ceadf4a4dce9abc525a1f5566d843bbc31480180cbf3e9a7f896411f",
-    "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "43d51317ff222cf615fff88feb7ee5c26bbeffbc1c751b6b159e67f87c764dfc",
     "43f80cc207b85a802c1397d32c06510b42919eec4304f281668c7ec3418376ce",
     "44ccdcadc29e2008dfdfb3aad4b2e4aa0ba0b44b8e963644ee352e283111f85e",
@@ -1160,7 +1163,6 @@
     "96165c4502fd8859ba464550714d29592fa350fa4f133ef1d72b8f1abdfb6be7",
     "9693303dcea501792abfb0b23dece1ac72601e355549313b78bad8e4f1f22c45",
     "9739a778f86ae545d8de4b216af448272435a26fcea62d543203d39ad90bf594",
-    "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9",
     "98783fee69044b1af85aefa232ac4f8c2da0635b81ab28374ca5ef08b62fb2fe",
     "9a4aac7cff82cbbdba439263bff6bd7639daf147d6ac461baae76df7f47435b4",
     "9aa40b0a59da3e4d03e11959bcdf534d94e1043d6379fab593281929a6b90ad2",
@@ -1174,7 +1176,6 @@
     "a41f025bb19cdc9094649a337b011f2c89c617e2870165cd1af4daa68be2c604",
     "a43e35c8c2523e57025d6c74b099cf31b792f4c2d35632eed502e0918fcb228c",
     "a4685fc8595464d5efbf99805c1e35b215f1a25b7c5a2e757f320614927b10ee",
-    "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a4a5b00df1d5f842bd25dde706fa1d5296e0bcd23a02c4d23bf42f61ca3434b7",
     "a5518a7cc3867107c11bc9990ae4f226595d327db8bab22cd483cfab9864487e",
     "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
@@ -1188,7 +1189,6 @@
     "a817da6da3555a9ea13395361b09d7bc271c38ecb8a51db1163b1647d11f1863",
     "a91ff9a87935b4d10b0c248ba06d6f4151f0b7ca25529a9905c36cf8a0b06433",
     "a99297b13df2fd8fbded0aced0d37cc524a3c6daea90369407ad8db21973b7ac",
-    "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "aac87860514a3fb61879bc6a18e71baed1c17f9be9e42b72cb0feafe716104cf",
     "aace81151052b364f80aa822aa5c3b5fc4ac1766826731e9e4615010cb76eef1",
     "aba866ff73b737085f1c992307409a6c2f7cb9b9509128cc817b119368219e30",
@@ -1487,6 +1487,17 @@
   },
   "failures": {},
   "review_issues": {
+    "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf": [
+      {
+        "cache_key": "04f3a7a6ce87deb4b25df613897578c4213388d23d8b4ab9861db8a4d3233199",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "To learn more about synchronization through examples, have a look at this extensive overview by Khronos.",
+        "current": "要通过示例了解有关同步的更多信息，请查看Khronos的 这个广泛概述 。",
+        "proposed": "要通过示例了解有关同步的更多信息，请查看Khronos的 这个广泛概述 。",
+        "english_terms": "要通过示例了解有关 synchronization 的更多信息，请查看Khronos的 这个广泛概述 。"
+      }
+    ],
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e": [
       {
         "cache_key": "1a5b00a25548edcba30e674b847518d1422eef4d4afea7a568a8e53d737dfae2",
@@ -1515,6 +1526,26 @@
         "current": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
         "proposed": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需设置任何 mipmap 级别，也不使用多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
         "english_terms": "subresourceRange 字段描述了 image 的用途以及应该访问 image 的哪一部分。我们的 image 将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示："
+      }
+    ],
+    "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b": [
+      {
+        "cache_key": "dbdeeb2ea183b871a6a2d265d8e30b1325dd68efd68235c40452d881ebe01fd3",
+        "reason": "显示中的术语“辅助 命令缓冲区”多了空格；应显示为“辅助命令缓冲区”。",
+        "status": "needs_review",
+        "english": "We won’t make use of the secondary command buffer functionality here, but you can imagine that it’s helpful to reuse common operations from primary command buffers.",
+        "current": "我们不会在这里使用辅助 命令缓冲区功能，但您可以想象，重用主命令缓冲区中的常见操作会很有帮助。",
+        "proposed": "我们不会在这里使用辅助命令缓冲区功能，但您可以想象，重用主命令缓冲区中的常见操作会很有帮助。",
+        "english_terms": "我们不会在这里使用 secondary command buffer 功能，但您可以想象，重用 primary command buffer 中的常见操作会很有帮助。"
+      },
+      {
+        "cache_key": "21e7e5e39c686f837020aa7cd5c2404f34cacd9419b6f97d3e3336bf7e000eb1",
+        "reason": "显示中的术语“辅助 命令缓冲区”多了空格；应显示为“辅助命令缓冲区”。",
+        "status": "needs_review",
+        "english": "vk::CommandBufferUsageFlagBits::eRenderPassContinue : This is a secondary command buffer that will be entirely within a single render pass.",
+        "current": "vk::CommandBufferUsageFlagBits::eRenderPassContinue：这是一个辅助 命令缓冲区，将完全位于单个渲染通道内。",
+        "proposed": "vk::CommandBufferUsageFlagBits::eRenderPassContinue：这是一个辅助命令缓冲区，将完全位于单个渲染通道内。",
+        "english_terms": "vk::CommandBufferUsageFlagBits::eRenderPassContinue：这是一个 secondary command buffer，将完全位于单个 render pass 内。"
       }
     ],
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8": [
@@ -1686,6 +1717,33 @@
         "english_terms": "我们为其传递了 nullptr 参数的第二个参数引用了可选的 vk::raii::PipelineCache 对象。pipeline cache 可用于存储和重用与管道创建相关的数据，这些数据可在多次调用 vk::raii::Pipeline 构造函数时重用，甚至可跨程序执行重用（如果缓存存储到文件中）。这使得以后可以显着加快管道创建速度。我们将在 pipeline cache 章节中讨论这个问题。"
       }
     ],
+    "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9": [
+      {
+        "cache_key": "1b6d8367295daba2de9b6eda16baf6cdfcbf51512ca00da3aa735130f4e0663f",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "This is the chapter where everything is going to come together.\nWe’re going to write the drawFrame function that will be called from the main loop to put the triangle on the screen.\nLet’s start by creating the function and call it from mainLoop :",
+        "current": "这是一切都将汇聚于此的章节。我们将编写 drawFrame 函数，该函数将从主循环中调用以将三角形放在屏幕上。让我们首先创建函数并从 mainLoop 调用它：",
+        "proposed": "本章将汇聚一切。我们将编写 drawFrame 函数，该函数将从主循环中调用以将三角形放在屏幕上。让我们首先创建函数并从 mainLoop 调用它："
+      },
+      {
+        "cache_key": "05d306eab3f671251aa83dd22b933c0d3abc1583d7bc2646a48667c511645222",
+        "reason": "English 指的是主要绘图函数，不是主要绘图功能；将“功能”改为“函数”需要超过该块允许的 1 个编辑字符。",
+        "status": "needs_review",
+        "english": "Onto the main drawing function!",
+        "current": "进入主要绘图功能！",
+        "proposed": "进入主要绘图函数！"
+      },
+      {
+        "cache_key": "cef943027a2f0e3bede64ba7d1f33f75509a1f5b8a5bbc7f17de36e8cd383bc8",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "We can now submit the command buffer to the graphics queue using vk::raii::Queue::submit .\nThe function takes an array of vk::SubmitInfo structures as argument for efficiency when the workload is much larger.\nThe last parameter references an optional fence that will be signaled when the command buffers finish execution.\nThis allows us to know when it is safe for the command buffer to be reused, thus we want to give it *drawFence , which is waited on in the next frame.",
+        "current": "现在，我们可以使用 vk::raii::Queue::submit 将命令缓冲区提交到图形队列。当工作负载更大时，为提高效率，该函数接受 vk::SubmitInfo 结构数组作为参数。最后一个参数引用一个可选的栅栏，当命令缓冲区完成执行时将发出信号。这让我们知道什么时候可以安全地重用命令缓冲区，因此我们想将 *drawFence 传给它，它在下一帧中等待。",
+        "proposed": "现在，我们可以使用 vk::raii::Queue::submit 将 命令缓冲区 提交到 图形队列。当工作负载更大时，为提高效率，该函数接受 vk::SubmitInfo 结构数组作为参数。最后一个参数引用一个可选的 栅栏 ，当命令缓冲区完成执行时将发出信号。这让我们知道什么时候可以安全地重用 命令缓冲区，因此我们想将 *drawFence 传给它，并在下一帧等待该栅栏。",
+        "english_terms": "现在，我们可以使用 vk::raii::Queue::submit 将 command buffer 提交到 graphics queue。当工作负载更大时，为提高效率，该函数接受 vk::SubmitInfo 结构数组作为参数。最后一个参数引用一个可选的 fence，当 command buffer 完成执行时将 signaled。这让我们知道什么时候可以安全地重用 command buffer，因此我们想将 *drawFence 传给它，它在下一帧中等待。"
+      }
+    ],
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b": [
       {
         "cache_key": "abb611c3dcf7bc8bfaff665e3cd583a06b228b05573b0ad67a51aead8b8c832b",
@@ -1806,6 +1864,26 @@
         "english": "Alternatively, you could add VK_LAYER_PATH to your system environment\nvariables, and point it to $VULKAN_SDK/share/vulkan/explicit_layer.d Also,\nyou’d want to add to LD_LIBRARY_CONFIG the $VULKAN_SDK/lib path.  This is\nall done for you by the setup-env.sh file when using the terminal.",
         "current": "或者，您可以将 VK_LAYER_PATH 添加到系统环境变量中，并将其指向 $VULKAN_SDK/share/vulkan/explicit_layer.d 另外，您还需要将 $VULKAN_SDK/lib 路径添加到 LD_LIBRARY_CONFIG 中。使用终端时，这一切都是通过 setup-env.sh 文件为您完成的。",
         "proposed": "或者，您可以将 VK_LAYER_PATH 添加到系统环境变量中，并将其指向 $VULKAN_SDK/share/vulkan/explicit_layer.d。另外，您还需要将 $VULKAN_SDK/lib 路径添加到 LD_LIBRARY_PATH 中。使用终端时，这些设置都会由 setup-env.sh 文件自动完成。"
+      }
+    ],
+    "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d": [
+      {
+        "cache_key": "cd2e7c91ec33a4669e05bcdb19db8d06530e94048ca8aee64f2c3cc4075d3c42",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "First, change the vertex shader to no longer include the vertex data in the shader code itself.\nThe vertex shader takes input from a vertex buffer by being declared in a\nstruct in the proper order.",
+        "current": "首先，更改顶点着色器以不再在着色器代码本身中包含顶点数据。顶点着色器通过按正确顺序在结构中声明来从顶点缓冲区获取输入。",
+        "proposed": "首先，更改 顶点着色器 以不再在 着色器 代码本身中包含顶点数据。顶点着色器 从 顶点缓冲区 获取输入，输入变量需按正确顺序声明在结构体中。",
+        "english_terms": "首先，更改 vertex shader 以不再在 shader 代码本身中包含 vertex 数据。vertex shader 通过按正确顺序在结构中声明来从 vertex buffer 获取输入。"
+      },
+      {
+        "cache_key": "08b81a424064664dd5f77c163c9b49cfb6201315987b314b8170dee98b08703c",
+        "reason": "英文原文中的“BGA components”所指分量不明确，且与默认值 (0, 0, 1) 的对应关系需核对。",
+        "status": "needs_review",
+        "english": "As you can see, you should use the format where the amount of color channels matches the number of components in the shader data type.\nIt is allowed to use more channels than the number of components in the shader, but they will be silently discarded.\nIf the number of channels is lower than the number of components, then the BGA components will use default values of (0, 0, 1) .\nThe color type ( Sfloat , Uint , Sint ) and bit width should also match the type of the shader input.\nSee the following examples:",
+        "current": "正如您所看到的，您应该使用颜色通道数量与着色器数据类型中的分量数量相匹配的格式。允许使用多于着色器中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与着色器输入的类型匹配。请参阅以下示例：",
+        "proposed": "正如您所看到的，您应该使用颜色通道数量与着色器数据类型中的分量数量相匹配的格式。允许使用多于着色器中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与着色器输入的类型匹配。请参阅以下示例：",
+        "english_terms": "正如您所看到的，您应该使用颜色通道数量与 shader 数据类型中的分量数量相匹配的格式。允许使用多于 shader 中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与 shader 输入的类型匹配。请参阅以下示例："
       }
     ],
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f": [
@@ -1959,9 +2037,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 18,
-  "pending": 427,
-  "priority_pending": 427,
+  "processed": 23,
+  "pending": 422,
+  "priority_pending": 422,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
