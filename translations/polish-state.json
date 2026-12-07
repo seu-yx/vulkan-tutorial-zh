@@ -897,14 +897,17 @@
   "completed": [
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
+    "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
+    "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
+    "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
     "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
@@ -914,6 +917,7 @@
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
+    "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
     "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4",
@@ -957,7 +961,6 @@
     "189349e1a6cc01bd18b67cd07f9b51ede362ba241874df842361db9965da1b53",
     "1896518720e626cd3b88970c66181235402919bea51739e5194faa50d9f5a407",
     "19da2f3a5fca080d9bba1a09df2acfb16b5427fc409799fee745f3ed3cc77cf2",
-    "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
     "1b31af6d32c50ef83505b29b04d52ef35fc5d8d474fd98562a84abf0de6d198c",
     "1b66a45e1c76708735f5ffa759a33f288901a87edbd3003740987e7b55aa3c72",
     "1b9f190ccc3ab7734db40a5107125f068cf5a68eb8132c5825a0b76ef7311cbe",
@@ -1000,7 +1003,6 @@
     "3277f5eba87557bc0187315553659f438ac74ed7a3723519780ad36d21ce9b86",
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
     "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
-    "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "3605b4a89375530e7d19d93c0f85ef2f81d8e8eb741109e96c73dd1e82ed7e4a",
     "3736ab0a9d55072d3496ee7465b9a306451302d4af77ecf75a25b1d3f1c4335f",
     "37ac3722dc7fa5c0dfd43fab46e449a9d2032583e2971f964d9a888bdd192865",
@@ -1081,7 +1083,6 @@
     "65d05e68abb015df2fad36da0dcc6ef2e55cc4f83c960333f1b3b910d14d0efb",
     "65e249d7ab14e5e4ff21573fefce68d67afa8eaf21b9d0c6cc10e898c607cf3f",
     "6622350cd98ad647a88525b7066628be5eaa0a80204e4ca08161eb0bd3baaeb6",
-    "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
     "66fca29cf39fdb562ae123afe54788bf3278ed2fbc319828462633601ea70fca",
     "672342e30ac010d17692097b9cfec39dbe912218c742730af1eec2cf9d62d0ca",
     "6739d82f44fb7a9db166455b9d8e7d1ffd054504b3e1b412d4741acd9830156c",
@@ -1235,7 +1236,6 @@
     "c1ed23ee96b145e1bec897059a204f1d64e48cac8d488015a9ff5ec9a81f8841",
     "c2c633f0c303e78818c8a037de6d738a8352ab1e9e7c6c8523f77911364d9c2d",
     "c2e865bb6155add16ab76605b12d116b5bd8c7833e73b6eb01ef63e4f12c145b",
-    "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c4a8739e850ef8dab1196ccf8197e93e6555243562907ddc5863d81fb59a1fbf",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
     "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47",
@@ -1485,7 +1485,13 @@
     "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b": "db16a9c8e84e5e0374de79264ca5ca5ffefe6d79fc0964a5435148d08f00bb84",
     "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a": "c2a42ef6e147152c2a279884109797ebb0cf2ebe72673185568d79f01b9abc00"
   },
-  "failures": {},
+  "failures": {
+    "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07": {
+      "attempts": 1,
+      "quarantined": false,
+      "retry_after": "2026-12-07T02:57:10+00:00"
+    }
+  },
   "review_issues": {
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf": [
       {
@@ -1526,6 +1532,35 @@
         "current": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
         "proposed": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需设置任何 mipmap 级别，也不使用多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
         "english_terms": "subresourceRange 字段描述了 image 的用途以及应该访问 image 的哪一部分。我们的 image 将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示："
+      }
+    ],
+    "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068": [
+      {
+        "cache_key": "e34c06f3720503c7afbce44dd7843d4689ab002f45c5fa98b51c5e01b86c1beb",
+        "reason": "译文只写了“图形”，未明确指出需要指定图形队列族；原文要求同时指定图形和传输队列族。",
+        "status": "needs_review",
+        "english": "Change the sharingMode of resources to be vk::SharingMode::eConcurrent and specify both the graphics and transfer queue families",
+        "current": "将资源的sharingMode更改为vk::SharingMode::eConcurrent并指定图形和传输队列族",
+        "proposed": "将资源的 sharingMode 更改为 vk::SharingMode::eConcurrent，并指定图形队列族和传输队列族。",
+        "english_terms": "将资源的sharingMode更改为vk::SharingMode::eConcurrent并指定图形和 transfer queue family"
+      },
+      {
+        "cache_key": "31a478bb716d5fa0037f81060e51cb7fe41bd03be044af2ec3f40f144aa2cdf8",
+        "reason": "“作为 std::pair 绑定到它的设备内存”容易误解为 std::pair 绑定到了设备内存；原文说明函数以 std::pair 返回缓冲区及其绑定的设备内存。",
+        "status": "needs_review",
+        "english": "Make sure to add parameters for the buffer size, memory properties and usage so that we can use this function to create many different types of buffers.\nThis function returns both, the generated buffer and the device memory bound to it as a std::pair . As vk::raii -handles can’t be copied, you have to move them out of this function.",
+        "current": "确保添加缓冲区大小、内存属性和使用情况的参数，以便我们可以使用此函数创建许多不同类型的缓冲区。该函数返回生成的缓冲区和作为 std::pair 绑定到它的设备内存。由于 vk::raii-句柄无法复制，因此您必须将它们移出此函数。",
+        "proposed": "确保添加缓冲区大小、内存属性和使用方式的参数，以便我们可以使用此函数创建许多不同类型的缓冲区。该函数以 std::pair 返回生成的缓冲区及与其绑定的设备内存。由于 vk::raii 句柄无法复制，因此您必须将它们移出此函数。",
+        "english_terms": "确保添加 buffer 大小、内存属性和使用情况的参数，以便我们可以使用此函数创建许多不同类型的 buffer。该函数返回生成的 buffer 和作为 std::pair 绑定到它的 device memory。由于 vk::raii-句柄无法复制，因此您必须将它们移出此函数。"
+      },
+      {
+        "cache_key": "2bda63d1a2d2dee9eb05cd7874fec0d9b479b77585bb56c5800287075673c5c0",
+        "reason": "末句“分割单个分配在许多功能中”语序不通；前句对同时内存分配数量上限的表述也重复且不清晰。",
+        "status": "needs_review",
+        "english": "It should be noted that in a real world application, you’re not supposed to actually call vk::raii::Device::allocateMemory for every individual buffer.\nThe maximum number of simultaneous memory allocations is limited by the maxMemoryAllocationCount physical device limit, which may be as low as 4096 even on high end hardware like an NVIDIA GTX 1080.\nThe right way to allocate memory for a large number of objects at the same time is to create a custom allocator that splits up a single allocation among many different objects by using the offset parameters that we’ve seen in many functions.",
+        "current": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的缓冲区实际调用 vk::raii::Device::allocateMemory 。同时内存分配的最大数量受到 maxMemoryAllocationCount 物理设备限制的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用我们已经看到的 offset 参数在许多不同的对象之间分割单个分配在许多功能中。",
+        "proposed": "应该注意的是，在实际应用程序中，不应为每个缓冲区都调用 vk::raii::Device::allocateMemory。可同时进行的内存分配数量受物理设备限制 maxMemoryAllocationCount 的约束，即使是 NVIDIA GTX 1080 这样的高端硬件，该上限也可能低至 4096。要同时为大量对象分配内存，正确做法是创建自定义分配器，利用我们在许多函数中见过的 offset 参数，将一次内存分配拆分给多个对象。",
+        "english_terms": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的 buffer 实际调用 vk::raii::Device::allocateMemory 。同时 memory allocation 的最大数量受到 maxMemoryAllocationCount physical device 限制的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用我们已经看到的 offset 参数在许多不同的对象之间分割单个分配在许多功能中。"
       }
     ],
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b": [
@@ -1643,6 +1678,26 @@
         "current": "在接下来的几章中，我们将设置一个用于绘制第一个三角形的图形管线。图形管线是将网格体的顶点和纹理一直带到渲染目标中的像素的操作序列。简化的概述如下所示：",
         "proposed": "在接下来的几章中，我们将设置一个用于绘制第一个三角形的 图形管线。图形管线 是将网格体的顶点和纹理一路传递到渲染目标中的像素的操作序列。简化的概述如下所示：",
         "english_terms": "在接下来的几章中，我们将设置一个用于绘制第一个三角形的 graphics pipeline。graphics pipeline 是将网格体的 vertex 和 texture 一直带到 render target 中的像素的操作序列。简化的概述如下所示："
+      }
+    ],
+    "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b": [
+      {
+        "cache_key": "2a50c913c1f08bac22f617b3c9e2587e8de89091c30473e4ac174c9cccd4607c",
+        "reason": "“将 memcpy a UniformBufferObject 复制到”语序不通。占位符次序限制了正文局部调整，建议人工核对并重译。",
+        "status": "needs_review",
+        "english": "We can exactly match the definition in the shader using data types in GLM.\nThe data in the matrices is binary compatible with the way the shader expects it, so we can later just memcpy a UniformBufferObject to a vk::raii::Buffer .",
+        "current": "我们可以使用 GLM 中的数据类型完全匹配着色器中的定义。矩阵中的数据与着色器期望的方式二进制兼容，因此我们稍后可以将 memcpy a UniformBufferObject 复制到 vk::raii::Buffer。",
+        "proposed": "我们可以使用 GLM 中的数据类型精确匹配着色器中的定义。矩阵中的数据与着色器期望的格式二进制兼容，因此稍后可以将 UniformBufferObject 通过 memcpy 复制到 vk::raii::Buffer 中。",
+        "english_terms": "我们可以使用 GLM 中的数据类型完全匹配 shader 中的定义。矩阵中的数据与 shader 期望的方式二进制兼容，因此我们稍后可以将 memcpy a UniformBufferObject 复制到 vk::raii::Buffer。"
+      },
+      {
+        "cache_key": "0f22eda90d29771a6b89dd3677dd1b27d4f165ea0a5445fbc6bfa61624851539",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The updateUniformBuffer function will start out with some logic to calculate the time in seconds since rendering has started with floating point accuracy.",
+        "current": "updateUniformBuffer 函数将从一些逻辑开始，计算自渲染开始以来以浮点精度表示的时间（以秒为单位）。",
+        "proposed": "updateUniformBuffer 函数将首先执行一些逻辑，计算自渲染开始以来以浮点精度表示的时间（以秒为单位）。",
+        "english_terms": "updateUniformBuffer 函数将从一些逻辑开始，计算自 rendering 开始以来以浮点精度表示的时间（以秒为单位）。"
       }
     ],
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905": [
@@ -2037,9 +2092,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 23,
-  "pending": 422,
-  "priority_pending": 422,
+  "processed": 27,
+  "pending": 418,
+  "priority_pending": 418,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
