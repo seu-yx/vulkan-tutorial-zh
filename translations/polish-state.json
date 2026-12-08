@@ -898,8 +898,10 @@
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
+    "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397",
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
+    "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
@@ -918,9 +920,12 @@
     "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
+    "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
+    "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
     "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4",
+    "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
     "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b"
   ],
   "priority": [
@@ -974,7 +979,6 @@
     "20c93899a412f8af6b2d6d2169aef301afaa595451860d9c43bb34147a783529",
     "216b31cc224b3e0076af49b9354f650af7d23cd8613c8d42e976107cbcd15bc0",
     "21e495c7083f20cdd66beed2ee24a7424f1475f5a406e8044bb9448e1065bb07",
-    "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397",
     "2212e46829f7fc452fb799ac76349f16b754a5eda85cd86c7f36d229d3192bac",
     "2363df42a065124a3e5d8b8582ada0e980143a64886978dc86d3159fa965f2cb",
     "23b66f1d992e45a975c9328265fc50b5ce15f6d6cddf2e810a1282d0e593a541",
@@ -1001,7 +1005,6 @@
     "324641bf37939ec9dcd0ae8650f57a3e8d3f010dc8aa5e2173a0efcbc4e38947",
     "3275020d49b95f5751f97d887cb7653c9d27cfe0da26de8ba4629782d244eea0",
     "3277f5eba87557bc0187315553659f438ac74ed7a3723519780ad36d21ce9b86",
-    "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
     "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "3605b4a89375530e7d19d93c0f85ef2f81d8e8eb741109e96c73dd1e82ed7e4a",
     "3736ab0a9d55072d3496ee7465b9a306451302d4af77ecf75a25b1d3f1c4335f",
@@ -1260,7 +1263,6 @@
     "d2a7d535433a9a6bdd0e508205e3cd4c3f5d563873405d0dd232d83b04a604e7",
     "d334b32eb684db02265603a584a85d189b73b567581b54bb32360abd75917d2f",
     "d3d7fed2a73907e8b4cca61e808dd15ce9618bab07a602b723a58bf71f798c24",
-    "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc",
     "d4061b17c49ff44d01af294321cf11097c93dc8c196e206a8cf1ccb8fbb7c3c5",
     "d44f5ce51f5bc66facf08a41358547ec4781e735b46dc15677385d8b8450a6da",
     "d4ad18403aebdd15bbad1518d91a18211f31ea919841ed0a5bd1b1dc3192c469",
@@ -1291,7 +1293,6 @@
     "e1535115c5388a0031228b1464226263c1027914abbab32191b2a6d3845fa722",
     "e227923ba4f88f0f149d533d74dbfd8f2b7777389153b18127d32b367344cd44",
     "e25317c3fcf1359596ff1fe422b112dfd34863e94d0e5793319f48689908ca00",
-    "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
     "e385ac2e0dbe765a4d412780d41213b3c7119a8bfe38ae128dcdab43e4cec067",
     "e3d31fb1fbe5a268fd7f3f37ae4c453ed9d231aaaf7f7bc867cab0f705473cfd",
     "e4d0e2bd50869f28bccace8543681a10729ab13813e5cacf1bfb716d41f50037",
@@ -1328,7 +1329,6 @@
     "f9b3f3d7eb911bc2f65b4c86f41caff85e5f7b7966a39cc6f4b8304f43f663fb",
     "fa05dd596f86fa3132161fee83972b7f349ec6c5cd84700015a83517c64de47a",
     "fa16cf45189aca93819ca282fa666a609b9f129b2d1e5333dc230e2cb6cd0291",
-    "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
     "fad4e3bfed57ae2e2185a81243c5846976facfb3627c87171ba41382eb6cefe9",
     "fafe9df54e32e698610492546d12de6ddbb2f72382b47f57e8b67bb945e044bf",
     "fb53540003954ecb4a71f64625c460b19e11666dac9c458f8e4dd86295679808",
@@ -1485,13 +1485,7 @@
     "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b": "db16a9c8e84e5e0374de79264ca5ca5ffefe6d79fc0964a5435148d08f00bb84",
     "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a": "c2a42ef6e147152c2a279884109797ebb0cf2ebe72673185568d79f01b9abc00"
   },
-  "failures": {
-    "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07": {
-      "attempts": 1,
-      "quarantined": false,
-      "retry_after": "2026-12-07T02:57:10+00:00"
-    }
-  },
+  "failures": {},
   "review_issues": {
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf": [
       {
@@ -1502,6 +1496,77 @@
         "current": "要通过示例了解有关同步的更多信息，请查看Khronos的 这个广泛概述 。",
         "proposed": "要通过示例了解有关同步的更多信息，请查看Khronos的 这个广泛概述 。",
         "english_terms": "要通过示例了解有关 synchronization 的更多信息，请查看Khronos的 这个广泛概述 。"
+      }
+    ],
+    "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397": [
+      {
+        "cache_key": "b3c34abcc5a7a18d5e313b811355d415b7309b85ee81fff866ca664cc43aa1f9",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The header only defines the prototypes of the functions by default.\nOne code file needs to include the header with the STB_IMAGE_IMPLEMENTATION definition to include the function bodies, otherwise we’ll get linking errors.",
+        "current": "默认情况下，头文件仅定义函数的原型。一个代码文件需要包含带有 STB_IMAGE_IMPLEMENTATION 定义的头文件才能包含函数体，否则我们将收到链接错误。",
+        "proposed": "默认情况下，头文件仅定义函数的原型。一个代码文件需要包含带有 STB_IMAGE_IMPLEMENTATION 定义的头文件，以包含函数体，否则会出现链接错误。"
+      },
+      {
+        "cache_key": "2dbb27a0a920d00a805592d2fc4d66ce7b4756b3d5e2eab5d51ff92a7619c647",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "vk::ImageTiling::eOptimal : Texels are laid out in an implementation-dependent arrangement. This results in a more efficient memory access.",
+        "current": "vk::ImageTiling::eOptimal：纹素以依赖于实现的方式布置。这导致更有效的内存访问。",
+        "proposed": "vk::ImageTiling::eOptimal：纹素以依赖于实现的方式布置，从而提高内存访问效率。",
+        "english_terms": "vk::ImageTiling::eOptimal：texel 以依赖于实现的方式布置。这导致更有效的内存访问。"
+      },
+      {
+        "cache_key": "8db39927fb8f22da700e20d87d0707e6e9fc7e4703d7044864cfb1e5c0ab5115",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Thus, we will be using vk::ImageTiling::eOptimal for efficient access from the shader.",
+        "current": "因此，我们将使用 vk::ImageTiling::eOptimal 从着色器进行有效访问。",
+        "proposed": "因此，我们将使用 vk::ImageTiling::eOptimal 以便从 着色器 高效访问。",
+        "english_terms": "因此，我们将使用 vk::ImageTiling::eOptimal 从 shader 进行有效访问。"
+      },
+      {
+        "cache_key": "5c56f16fa1af99a638e86049738b9c510ffab88bed9b8a66be42d70e92c1fca1",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "vk::ImageLayout::eUndefined : Not usable by the GPU and the very first transition will discard the texels.",
+        "current": "vk::ImageLayout::eUndefined：GPU 不可用，并且第一个转换将丢弃纹素。",
+        "proposed": "vk::ImageLayout::eUndefined：GPU 无法使用该布局，并且第一个转换将丢弃纹素。",
+        "english_terms": "vk::ImageLayout::eUndefined：GPU 不可用，并且第一个转换将丢弃 texel。"
+      },
+      {
+        "cache_key": "20134bcacd7933ceebc2b4288dbee152dbf5abb10004f24daeab4b7475e1e3f2",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "vk::ImageLayout::ePreinitialized : Not usable by the GPU, but the first transition will preserve the texels.",
+        "current": "vk::ImageLayout::ePreinitialized：GPU 不可用，但第一次转换将保留纹素。",
+        "proposed": "vk::ImageLayout::ePreinitialized：GPU 无法使用，但第一次转换将保留纹素。",
+        "english_terms": "vk::ImageLayout::ePreinitialized：GPU 不可用，但第一次转换将保留 texel。"
+      },
+      {
+        "cache_key": "a0dbddb4a0d0efad6fd8d06b9bd724c089ab97f7569fc61a25eb0548a1fb0ab6",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The third parameter is either {} or vk::DependencyFlagBits::eByRegion .\nThe latter turns the barrier into a per-region condition.\nThat means that the implementation is allowed to already begin reading from the parts of a resource that were written so far, for example.",
+        "current": "第三个参数是 {} 或 vk::DependencyFlagBits::eByRegion。后者将屏障转变为针对每个区域生效的条件。例如，这意味着允许实现已经开始读取到目前为止已写入的资源部分。",
+        "proposed": "第三个参数是 {} 或 vk::DependencyFlagBits::eByRegion。后者将屏障转变为针对每个区域生效的条件。例如，这意味着实现可以开始读取资源中已写入的部分。"
+      },
+      {
+        "cache_key": "cb8ad3d826e807cca60735b61273d433f1299e25428411964b9270f7b88e3fb4",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Undefined → transfer destination: transfer writes that don’t need to wait on anything",
+        "current": "未定义 → 传输目的地：传输不需要等待任何内容的写入",
+        "proposed": "未定义 → 传输目的地：传输写入不需要等待任何操作"
+      },
+      {
+        "cache_key": "b6ab255cd0b183f6067e64bf955758c63402ca43258dca7140c86586b1a7b05f",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "One thing to note is that command buffer submission results in implicit vk::AccessFlagBits::eHostWrite synchronization at the beginning.\nSince the transitionImageLayout function executes a command buffer with only a single command, you could use this implicit synchronization and set srcAccessMask to 0 if you ever needed a vk::AccessFlagBits::eHostWrite dependency in a layout transition.\nIt’s up to you if you want to be explicit about it or not, but I’m personally not a fan of relying on these OpenGL-like \"hidden\" operations.",
+        "current": "需要注意的一件事是，命令缓冲区提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite 同步。由于 transitionImageLayout 函数仅使用单个命令执行命令缓冲区，因此如果您在布局转换中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式同步并将 srcAccessMask 设置为 0 。如果你想明确或不明确的话，这取决于你，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。",
+        "proposed": "需要注意的一件事是，命令缓冲区 提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite 同步 。由于 transitionImageLayout 函数仅使用单个命令执行 命令缓冲区，因此如果您在布局转换中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式 同步 并将 srcAccessMask 设置为 0 。如果您想明确指定，可以这样做；不明确指定也由您决定，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。",
+        "english_terms": "需要注意的一件事是，command buffer 提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite synchronization。由于 transitionImageLayout 函数仅使用单个命令执行 command buffer，因此如果您在 layout transition 中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式 synchronization 并将 srcAccessMask 设置为 0 。如果你想明确或不明确的话，这取决于你，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。"
       }
     ],
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e": [
@@ -1532,6 +1597,17 @@
         "current": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
         "proposed": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需设置任何 mipmap 级别，也不使用多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
         "english_terms": "subresourceRange 字段描述了 image 的用途以及应该访问 image 的哪一部分。我们的 image 将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示："
+      }
+    ],
+    "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480": [
+      {
+        "cache_key": "927457e72e92c821d48ffa0c88629259c878a38d15250f48cf2b342ba77f53e6",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "We’ve seen before, with the swap chain images and the framebuffer, that images are accessed through image views rather than directly.\nWe will also need to create such an image view for the texture image.",
+        "current": "我们之前已经看到，对于交换链图像和帧缓冲，图像是通过图像视图而不是直接访问的。我们还需要为纹理图像创建这样的图像视图。",
+        "proposed": "我们之前已经看到，交换链图像和帧缓冲中的图像是通过图像视图而不是直接访问的。我们还需要为纹理图像创建这样的图像视图。",
+        "english_terms": "我们之前已经看到，对于 swapchain image 和 framebuffer，image 是通过 image view 而不是直接访问的。我们还需要为 texture image 创建这样的 image view。"
       }
     ],
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068": [
@@ -1941,6 +2017,35 @@
         "english_terms": "正如您所看到的，您应该使用颜色通道数量与 shader 数据类型中的分量数量相匹配的格式。允许使用多于 shader 中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与 shader 输入的类型匹配。请参阅以下示例："
       }
     ],
+    "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc": [
+      {
+        "cache_key": "5ebfab49cfec083f13361b4b5458cf5f594bc95b153b7faa2bbda89e2f9a03f0",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "It’s worth noting that Vulkan provides flexibility in how textures are accessed in shaders through different descriptor types. While we’ll be using a combined image sampler in this tutorial, Vulkan also supports separate descriptors for samplers ( vk::DescriptorType::eSampler ) and sampled images ( vk::DescriptorType::eSampledImage ). Using separate descriptors allows you to reuse the same sampler with multiple images or access the same image with different sampling parameters. This can be more efficient in scenarios where you have many textures that use identical sampling configurations. However, the combined image sampler is often more convenient and can offer better performance on some hardware due to optimized cache usage.",
+        "current": "值得注意的是，Vulkan 为如何通过不同的描述符类型在着色器中访问纹理提供了灵活性。虽然我们将在本教程中使用  组合图像 采样器，但 Vulkan 还支持采样器 (vk::DescriptorType::eSampler) 和采样图像 (vk::DescriptorType::eSampledImage) 的单独描述符。使用单独的描述符允许您对多个图像重复使用相同的采样器或使用不同的采样参数访问同一图像。在您有许多使用相同采样配置的纹理的情况下，这可能会更有效。但是，组合图像采样器通常更方便，并且由于优化了缓存使用，可以在某些硬件上提供更好的性能。",
+        "proposed": "值得注意的是，Vulkan 为如何通过不同的描述符类型在着色器中访问纹理提供了灵活性。虽然我们将在本教程中使用  组合图像 采样器，但 Vulkan 还支持采样器 (vk::DescriptorType::eSampler) 和采样图像 (vk::DescriptorType::eSampledImage) 的单独描述符。使用单独的描述符允许您对多个图像重复使用相同的 采样器 或使用不同的采样参数访问同一图像。如果您有许多使用相同采样配置的纹理，这种方式可能更高效。但是，组合图像 采样器 通常更方便，并且由于优化了缓存使用，可以在某些硬件上提供更好的性能。",
+        "english_terms": "值得注意的是，Vulkan 为如何通过不同的 descriptor 类型在 shader 中访问 texture 提供了灵活性。虽然我们将在本教程中使用  combined image sampler，但 Vulkan 还支持采样器 (vk::DescriptorType::eSampler) 和 sampled image (vk::DescriptorType::eSampledImage) 的单独 descriptor。使用单独的 descriptor 允许您对多个 image 重复使用相同的 sampler 或使用不同的采样参数访问同一 image。在您有许多使用相同采样配置的 texture 的情况下，这可能会更有效。但是，组合图像 sampler 通常更方便，并且由于优化了缓存使用，可以在某些硬件上提供更好的性能。"
+      },
+      {
+        "cache_key": "b7c7aa47e87bf09db63fe9e0380b56fd51d69ecce3825360011b5a6e5e45d62d",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The resources for a combined image sampler structure must be specified in a vk::DescriptorImageInfo struct, just like the buffer resource for a uniform buffer descriptor is specified in a vk::DescriptorBufferInfo struct.\nThis is where the objects from the previous chapter come together.",
+        "current": "组合图像 采样器结构的资源必须在 vk::DescriptorImageInfo 结构中指定，就像统一缓冲区 描述符的缓冲区资源在 vk::DescriptorBufferInfo 结构中指定一样。这是上一章中的对象聚集在一起的地方。",
+        "proposed": "组合图像 采样器 结构的资源必须在 vk::DescriptorImageInfo 结构中指定，就像 统一缓冲区 描述符的缓冲区资源在 vk::DescriptorBufferInfo 结构中指定一样。上一章中的对象在此汇集。",
+        "english_terms": "combined image sampler 结构的资源必须在 vk::DescriptorImageInfo 结构中指定，就像 uniform buffer descriptor 的 buffer 资源在 vk::DescriptorBufferInfo 结构中指定一样。这是上一章中的对象聚集在一起的地方。"
+      },
+      {
+        "cache_key": "7e02d06f049c28a15e08c9b89834b800ee2178e3982df2d0dff1b28f14e6339b",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The green channel represents the horizontal coordinates and the red channel the vertical coordinates.\nThe black and yellow corners confirm that the texture coordinates are correctly interpolated from 0, 0 to 1, 1 across the square.\nVisualizing data using colors is the shader programming equivalent of printf debugging, for lack of a better option!",
+        "current": "绿色通道代表水平坐标，红色通道代表垂直坐标。黑色和黄色角落确认纹理坐标已在正方形上从 0, 0 正确插值到 1, 1。使用颜色可视化数据相当于 printf 调试的着色器编程，因为缺乏更好的选择！",
+        "proposed": "绿色通道代表水平坐标，红色通道代表垂直坐标。黑色和黄色角落确认 纹理坐标已在正方形上从 0, 0 正确插值到 1, 1。使用颜色可视化数据，相当于printf调试，是着色器编程中缺乏更好选择时的做法！",
+        "english_terms": "绿色通道代表水平坐标，红色通道代表垂直坐标。黑色和黄色角落确认 texture coordinate 已在正方形上从 0, 0 正确插值到 1, 1。使用颜色可视化数据相当于 printf 调试的 shader 编程，因为缺乏更好的选择！"
+      }
+    ],
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f": [
       {
         "cache_key": "972b74f2383a62536e2f0ba7310fdabf1dc0b9f9ffd475c78f88e62045e0fb80",
@@ -2003,6 +2108,17 @@
         "current": "compositeAlpha 字段指定 Alpha 通道是否应用于与窗口系统中的其他窗口混合。您几乎总是想简单地忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。",
         "proposed": "compositeAlpha 字段指定是否使用 Alpha 通道与窗口系统中的其他窗口进行混合。您几乎总是只需忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。",
         "english_terms": "compositeAlpha 字段指定 Alpha 通道是否应用于与窗口系统中的其他窗口 blending。您几乎总是想简单地忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。"
+      }
+    ],
+    "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07": [
+      {
+        "cache_key": "1a2488324073d0235230c41271740b25746e33f23afc7350f7135e5e6815d9a3",
+        "reason": "现有译文的“将 缓存存储器”导致句子结构和术语明显损坏，且受保护内容无法修改，不能在字符限制内安全修正。",
+        "status": "needs_review",
+        "english": "It is now time to copy the vertex data to the buffer.\nThis is done by mapping the buffer memory into CPU accessible memory with vk::raii::DeviceMemory::mapMemory .",
+        "current": "现在是时候将顶点数据复制到缓冲区了。这是通过  将缓冲存储器  映射到具有 vk::raii::DeviceMemory::mapMemory 的 CPU 可访问内存中来完成的。",
+        "proposed": "现在是时候将顶点数据复制到缓冲区了。我们通过 vk::raii::DeviceMemory::mapMemory 将缓冲区内存映射到 CPU 可访问的内存中来完成这一步。",
+        "english_terms": "现在是时候将 vertex 数据复制到 buffer 了。这是通过  将 buffer  映射到具有 vk::raii::DeviceMemory::mapMemory 的 CPU 可访问内存中来完成的。"
       }
     ],
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1": [
@@ -2070,6 +2186,43 @@
         "english_terms": "这些统一值需要在管道创建期间通过创建 vk::PipelineLayout 对象来指定。尽管我们在以后的章节中不会使用它们，但我们仍然需要创建一个空的 pipeline layout。"
       }
     ],
+    "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b": [
+      {
+        "cache_key": "e6aa809d7f1892231e4379422d1ae31bfecf2ce888444091e71253792192e21e",
+        "reason": "“具有支持用作深度附件的深度组件的格式”修饰关系不清，未能准确表达该格式包含深度组件且支持用作深度附件。",
+        "status": "needs_review",
+        "english": "We’ll use this function now to create a findDepthFormat helper function to select a format with a depth component that supports usage as depth attachment:",
+        "current": "我们现在将使用此函数创建一个 findDepthFormat 辅助函数来选择具有支持用作深度附件的深度组件的格式：",
+        "proposed": "我们现在将使用此函数创建辅助函数 findDepthFormat，以选择一种包含深度组件且支持用作深度附件的格式：",
+        "english_terms": "我们现在将使用此函数创建一个 findDepthFormat 辅助函数来选择具有支持用作 depth attachment 的深度组件的格式："
+      },
+      {
+        "cache_key": "64b0ecbb060778bed0585e610b4f236571c7ca46824d11f42868ba75c08daf93",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Update all calls to this function to use the right aspect:",
+        "current": "更新对此函数的所有调用以使用正确的方面：",
+        "proposed": "更新对此函数的所有调用以使用正确的图像分量："
+      },
+      {
+        "cache_key": "de95d379823d606c43aac26ae645680cbdf992940d452fe66957b6fd5ef77aa7",
+        "reason": "现有句式“为图像分量的 transition_image_layout 函数”关系不通，且需调整语序才能清楚表达新增参数的用途。",
+        "status": "needs_review",
+        "english": "As we now deal with an additional image type (depth), first add a new argument to the transition_image_layout function for the image aspect:",
+        "current": "当我们现在处理额外的图像类型（深度）时，首先为图像分量的 transition_image_layout 函数添加一个新参数：",
+        "proposed": "由于现在要处理一种额外的图像类型（深度），首先为 transition_image_layout 函数添加一个用于指定图像分量的新参数：",
+        "english_terms": "当我们现在处理额外的 image 类型（深度）时，首先为 image aspect 的 transition_image_layout 函数添加一个新参数："
+      },
+      {
+        "cache_key": "9fdc4e6c6a3ca2aef3194a0adf340b1e3ff29c312824e0c5a8aa718c21d609ff",
+        "reason": "“调整对……函数调用的所有其他调用”重复且不通顺，需重组句子才能准确表达更新其他函数调用。",
+        "status": "needs_review",
+        "english": "Also make sure you adjust all other calls to the transition_image_layout function call to pass the correct image aspect:",
+        "current": "还要确保调整对 transition_image_layout 函数调用的所有其他调用以传递正确的图像分量：",
+        "proposed": "还要确保修改所有其他对 transition_image_layout 函数的调用，以传递正确的图像分量：",
+        "english_terms": "还要确保调整对 transition_image_layout 函数调用的所有其他调用以传递正确的 image aspect："
+      }
+    ],
     "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b": [
       {
         "cache_key": "22a023c15f6b5eeca09e860cfc05c8aa3cf1b986c81e41cf8cc26930260d75dc",
@@ -2092,9 +2245,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 27,
-  "pending": 418,
-  "priority_pending": 418,
+  "processed": 32,
+  "pending": 413,
+  "priority_pending": 413,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
