@@ -896,6 +896,7 @@
   },
   "completed": [
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
+    "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
     "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397",
@@ -905,6 +906,7 @@
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
+    "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
@@ -919,12 +921,15 @@
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
+    "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
     "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
+    "eae35ab71280a2be504bfe0ac5cf975b29130ff09d27455b5555d0eddee496a9",
     "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4",
+    "f4d99b2d84ccc884c9079138f5eb4dbf643aaaa07b9573f3bb3c81acd50cf1a0",
     "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
     "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b"
   ],
@@ -947,7 +952,6 @@
     "07ebbfebcd4c7441b9dc0ecac9ad019a73ac8fbff6d02f96e0d472b7dc303deb",
     "086f537277459dc036638d6223eeab8ca5d2dc01e095417d22a5397384a99c71",
     "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993",
-    "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7",
     "0bad3bc82855e80dd597f4223bc16e50f1d9834721f2ca46f9e8f5169b0fad72",
     "0bb0d619d51c0123c101f4e6fc930cb1c2fcaf775e1d619c67efc1ef45e57445",
     "0c2a5d6c411d25ccc4e8dba4f548eeae7f2a72942e2b136b3f790b1c416d2d9c",
@@ -1055,7 +1059,6 @@
     "52d4f2178c2d73e5c94f200ff372874409c30c751fe8b06d36c4438b26adcda9",
     "52db9d047d007d70c6bedc6147fb491973107268be1bcd0b091e9760a6805a53",
     "537e7bb6792e39a2c1943fc3a4574ca2011ebf6306b61077591cf338a9224c18",
-    "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d",
     "5634dc1320e8008f871144590ab972192c082f933a0280d55d39b1caa3367f39",
     "56b7af2650b235394fef8f4f7aee1de680bd3857a90ed5b5cbc4a40d3399e68d",
     "56fb844b7dbbea191193565af8507f5870efc48d26d5abbd9856441b3423fa8c",
@@ -1206,7 +1209,6 @@
     "afec6b6b0faf53d2981c6cb997e8861e4b88b22d4271d5f71833e57598c842a2",
     "b00374256ff12a22a0908f4095c1c0470f942432f2dcaaa0e9ec3910b5c003fb",
     "b0416a8d0974a548933fd3466a2bf538940dfdc6490fc774a9da0d32f3ca7632",
-    "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
     "b1779af75c95d5a0e6c2c657ecb48875fbb38ae401cce7315bb5b163009a958e",
     "b1a023bb9f3ee67d3af8fc03d8a5e1ecb481ae22823aec07a93bf3b50fec40d6",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
@@ -1302,7 +1304,6 @@
     "e8e60973c59b499cd6ea24fa8b060893e6e3a0444732770637b7cfd6ecf68849",
     "eabd9fdb23125219d58ec9972098aecdf4c787c689a6093f0abcb7ccf488adc6",
     "eadada7ac2bb7a860bd1209f16d02525756c3d41dcf03eb3882942478dc9f912",
-    "eae35ab71280a2be504bfe0ac5cf975b29130ff09d27455b5555d0eddee496a9",
     "eb25e16039503247ce0d4aa852fe57b7e49760aceed9f55e96f430b01e9fc494",
     "eb2edcbe25a06cc38780b4e4fb1586246bc3bca389bce0ca98da1fb638c82d01",
     "ebc894b1d9eaa86c5bdec2bf8c6e1150bfb0a47b02da0cd495f7ef4f05ad06ad",
@@ -1317,7 +1318,6 @@
     "f1bcd0ed0d8e5e0da578ed78479a22181189eab556114eb3ac85854eb30df90c",
     "f20398dd3aecbaecce32268721e76a95f07a4a76cbca1c26a529536b97eca334",
     "f336c58b2a1a398df1cffd2c9d22259d94bc299f3700d85d8b81434d166d616c",
-    "f4d99b2d84ccc884c9079138f5eb4dbf643aaaa07b9573f3bb3c81acd50cf1a0",
     "f5a40da79c78a610c784fe11c7cf46d0c4877e1ade44ec79a4709e095129b968",
     "f6d307ec5031256d88246e326c45c870d053afee29e834d04ce6013e85a7197e",
     "f6dd50f4383c5228fc0aebcd7f5a73a2bf75981554e9b3339b9c7793ddc760a7",
@@ -1487,6 +1487,24 @@
   },
   "failures": {},
   "review_issues": {
+    "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7": [
+      {
+        "cache_key": "69b37a55f7fde4ed16de5810c8706abc8eaddd9f080e5f45c5be78fbb06c6546",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Search for your extension of interest",
+        "current": "搜索您感兴趣的延伸",
+        "proposed": "搜索您感兴趣的扩展"
+      },
+      {
+        "cache_key": "1fb29f275ff0ece34337009ef81913e6867ddf9279a09609a1e37ef3e963bc9d",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "These settings can be applied system-wide or for the current session",
+        "current": "这些设置可以应用于系统范围或当前会话",
+        "proposed": "这些设置可以应用于整个系统或当前会话"
+      }
+    ],
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf": [
       {
         "cache_key": "04f3a7a6ce87deb4b25df613897578c4213388d23d8b4ab9861db8a4d3233199",
@@ -1695,6 +1713,80 @@
       {
         "cache_key": "e405d823adeda78ad92dcabdbbe3e5f7985fc92b46107dfc35c5d06813952543",
         "reason": "Edit exceeds the local correction budget"
+      }
+    ],
+    "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d": [
+      {
+        "cache_key": "42a5d940a2d61978b8719afc2fc06190d2e599e2779b2bd9526fbb504c9562d6",
+        "reason": "受保护术语“纹理 映射”中多余空格导致术语显示不自然。",
+        "status": "needs_review",
+        "english": "In this tutorial, we have already learned about different buffer types like vertex and index buffers for passing primitives and uniform buffers for passing data to a shader.\nAnd we also used images to do texture mapping.\nBut up until now, we always wrote data using the CPU and only did reads on the GPU.",
+        "current": "在本教程中，我们已经了解了不同的缓冲区类型，例如用于传递基元的顶点缓冲区和索引缓冲区以及用于将数据传递到着色器的统一缓冲区。我们还使用图像进行纹理 映射。但到目前为止，我们总是使用 CPU 写入数据，只在 GPU 上读取数据。",
+        "proposed": "在本教程中，我们已经了解了不同的缓冲区类型，例如用于传递基元的顶点缓冲区和索引缓冲区以及用于将数据传递到着色器的统一缓冲区。我们还使用图像进行纹理映射。但到目前为止，我们总是使用 CPU 写入数据，只在 GPU 上读取数据。",
+        "english_terms": "在本教程中，我们已经了解了不同的 buffer 类型，例如用于传递 primitive 的 vertex 缓冲区和 index buffer 以及用于将数据传递到 shader 的 uniform buffer。我们还使用 image 进行 texture mapping。但到目前为止，我们总是使用 CPU 写入数据，只在 GPU 上读取数据。"
+      },
+      {
+        "cache_key": "7b3132d818364a3ba0affc6699cffcf1b69da38ee95c60d5061fb11b537fc02f",
+        "reason": "受保护术语“映像”在此处误译了 image，应为“图像”。",
+        "status": "needs_review",
+        "english": "A storage image allows you to read from and write to an image.\nTypical use cases are applying image effects to textures, doing post-processing (which in turn is very similar) or generating mip-maps.",
+        "current": "存储图像允许您读取和写入映像。典型的用例是将图像效果应用于纹理、进行后处理（这又非常相似）或生成 mip-map。",
+        "proposed": "存储图像允许您读取和写入图像。典型的用例是将图像效果应用于纹理、进行后处理（这又非常相似）或生成 mip-map。",
+        "english_terms": "storage image 允许您读取和写入 image。典型的用例是将 image 效果应用于 texture、进行后处理（这又非常相似）或生成 mip-map。"
+      },
+      {
+        "cache_key": "0d1886bb681438e272753d8cc6292a649259308312943e02e88e96d99f451131",
+        "reason": "“Compute”在此处是普通术语而非专名，保留英文使句子不自然。",
+        "status": "needs_review",
+        "english": "In the graphics samples, we have used different pipeline stages to load shaders and access descriptors.\nCompute shaders are accessed in a similar way by using the vk::ShaderStageFlagBits::eCompute pipeline.\nSo loading a compute shader is just the same as loading a vertex shader, but with a different shader stage.\nWe’ll talk about this in detail in the next paragraphs.\nCompute also introduces a new binding point type for descriptors and pipelines named vk::PipelineBindPoint::eCompute that we’ll have to use later on.",
+        "current": "在图形示例中，我们使用不同的管线阶段来加载着色器和访问描述符。使用 vk::ShaderStageFlagBits::eCompute 管线以类似的方式访问计算着色器。因此，加载计算着色器与加载顶点着色器相同，但具有不同的着色器阶段。我们将在接下来的段落中详细讨论这一点。Compute 还为描述符和管线引入了一个新的绑定点类型，名为 vk::PipelineBindPoint::eCompute ，我们稍后将不得不使用它。",
+        "proposed": "在图形示例中，我们使用不同的管线阶段来加载着色器和访问描述符。使用 vk::ShaderStageFlagBits::eCompute 管线以类似的方式访问计算着色器。因此，加载计算着色器与加载顶点着色器相同，但具有不同的着色器阶段。我们将在接下来的段落中详细讨论这一点。计算还为描述符和管线引入了一个新的绑定点类型，名为 vk::PipelineBindPoint::eCompute，我们稍后将不得不使用它。",
+        "english_terms": "在图形示例中，我们使用不同的 pipeline stage 来加载 shader 和访问 descriptor。使用 vk::ShaderStageFlagBits::eCompute pipeline 以类似的方式访问 compute shader。因此，加载 compute shader 与加载 vertex shader 相同，但具有不同的 shader stage。我们将在接下来的段落中详细讨论这一点。Compute 还为 descriptor 和 pipeline 引入了一个新的绑定点类型，名为 vk::PipelineBindPoint::eCompute ，我们稍后将不得不使用它。"
+      },
+      {
+        "cache_key": "b9be35b90c8adc37ac9c7f45d71764a41a1f8d59ec844a18ed7b7f2faeea75d9",
+        "reason": "受保护术语“计算着色器 调用”中多余空格导致术语显示不自然。",
+        "status": "needs_review",
+        "english": "The compMain function then reads from the last frame’s SSBO and writes the\nupdated particle position to the SSBO for the current frame.\nSimilar to other shader types, compute shaders have their own set of builtin input variables.\nOur passed in ThreadId is a variable that uniquely identifies the current\ncompute shader invocation\nacross the current dispatch.  It gains that capability by the SV_DispatchThreadID annotation.\nWe use this to index into our particle array.",
+        "current": "然后，compMain 函数从最后一帧的 SSBO 中读取数据，并将更新后的粒子位置写入当前帧的 SSBO。与其他着色器类型类似，计算着色器有自己的一组内置输入变量。我们传入的 ThreadId 是一个变量，它唯一标识当前调度中的当前计算着色器 调用。它通过 SV_DispatchThreadID 注释获得该功能。我们用它来索引我们的粒子数组。",
+        "proposed": "然后，compMain 函数从最后一帧的 SSBO 中读取数据，并将更新后的粒子位置写入当前帧的 SSBO。与其他着色器类型类似，计算着色器有自己的一组内置输入变量。我们传入的 ThreadId 是一个变量，它唯一标识当前调度中的当前计算着色器调用。它通过 SV_DispatchThreadID 注释获得该功能。我们用它来索引我们的粒子数组。",
+        "english_terms": "然后，compMain 函数从最后一帧的 SSBO 中读取数据，并将更新后的粒子位置写入当前帧的 SSBO。与其他 shader 类型类似，compute shader 有自己的一组内置输入变量。我们传入的 ThreadId 是一个变量，它唯一标识当前调度中的当前 compute shader invocation。它通过 SV_DispatchThreadID 注释获得该功能。我们用它来索引我们的粒子数组。"
+      },
+      {
+        "cache_key": "4c68ec86951e7cb2d157691ba60fb2558daed1b7fb4d6744a8c428d5b4f5cff3",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Now it’s time to actually tell the GPU to do some compute.\nThis is done by calling computeCommandBuffers[frameIndex]→dispatch inside a command buffer.\nWhile not perfectly true, a dispatch is for compute as a draw call like commandBuffers[frameIndex]→draw is for graphics.\nThis dispatches a given number of compute work items in at max.\nthree dimensions.",
+        "current": "现在是时候真正告诉 GPU 进行一些计算了。这是通过在命令缓冲区中调用 computeCommandBuffers[frameIndex]→dispatch 来完成的。虽然不完全正确，但调度用于计算，就像 commandBuffers[frameIndex]→draw 等绘制调用用于图形一样。这最多会调度给定数量的计算工作项。三个维度。",
+        "proposed": "现在是时候真正告诉 GPU 进行一些计算了。这是通过在 命令缓冲区 中调用 computeCommandBuffers[frameIndex]→dispatch 来完成的。虽然不完全准确，但调度之于计算，就如同 commandBuffers[frameIndex]→draw 这样的绘制调用之于图形。该命令最多可在三个维度上调度指定数量的计算工作项。",
+        "english_terms": "现在是时候真正告诉 GPU 进行一些计算了。这是通过在 command buffer 中调用 computeCommandBuffers[frameIndex]→dispatch 来完成的。虽然不完全正确，但调度用于计算，就像 commandBuffers[frameIndex]→draw 等绘制调用用于图形一样。这最多会调度给定数量的计算工作项。三个维度。"
+      },
+      {
+        "cache_key": "279a9fcde75a4932e1dad1956369ca532eb96caf7b21c7ed0c70b3a587cc2a48",
+        "reason": "Unexpected identifiers, numbers, or markup",
+        "status": "rejected",
+        "english": "The computeCommandBuffers[frameIndex]→dispatch will dispatch PARTICLE_COUNT / 256 local work groups in the x dimension.\nAs our particle array is linear, we leave the other two dimensions at one, resulting in a one-dimensional dispatch.\nBut why do we divide the number of particles (in our array) by 256?\nThat’s because in the previous paragraph, we defined that every compute shader in a work group will do 256 invocations.\nSo if we were to have 4096 particles, we would dispatch 16 work groups, with each work group running 256 compute shader invocations.\nGetting the two numbers right usually takes some tinkering and profiling, depending on your workload and the hardware you’re running on.\nIf your particle size is dynamic and can’t always be divided by e.g.,\n256, you can always use gl_GlobalInvocationID at the start of your compute shader and return from it if the global invocation index is greater than the number of your particles.",
+        "current": "computeCommandBuffers[frameIndex]→dispatch将在x维度调度PARTICLE_COUNT / 256本地工作组。由于我们的粒子数组是线性的，因此我们将其他两个维度保留为一维，从而产生一维调度。但为什么我们要将（阵列中的）粒子数除以 256？这是因为在上一段中，我们定义工作组中的每个计算着色器将执行 256 次调用。因此，如果我们有 4096 个粒子，我们将调度 16 个工作组，每个工作组运行 256 次计算着色器 调用。获得正确的两个数字通常需要一些修改和分析，具体取决于您的工作负载和运行的硬件。如果您的粒子大小是动态的并且不能总是除以例如 256，则您始终可以在计算着色器的开头使用 gl_GlobalInvocationID 并从其返回（如果全局调用索引大于粒子数）。",
+        "proposed": "computeCommandBuffers[frameIndex]→dispatch将在x维度调度PARTICLE_COUNT / 256本地工作组。由于我们的粒子数组是线性的，因此我们将其他两个维度设为 1，从而产生一维调度。但为什么我们要将（阵列中的）粒子数除以 256？这是因为在上一段中，我们定义工作组中的每个 计算着色器 将执行 256 次调用。因此，如果我们有 4096 个粒子，我们将调度 16 个工作组，每个工作组运行 256 次 计算着色器 调用。获得正确的两个数字通常需要一些修改和分析，具体取决于您的工作负载和运行的硬件。如果您的粒子数量是动态的并且不能总是除以例如 256，则您始终可以在 计算着色器 的开头使用 gl_GlobalInvocationID 并从其返回（如果全局调用索引大于粒子数）。",
+        "english_terms": "computeCommandBuffers[frameIndex]→dispatch将在x维度调度PARTICLE_COUNT / 256本地 workgroup。由于我们的粒子数组是线性的，因此我们将其他两个维度保留为一维，从而产生一维调度。但为什么我们要将（阵列中的）粒子数除以 256？这是因为在上一段中，我们定义 workgroup 中的每个 compute shader 将执行 256 次调用。因此，如果我们有 4096 个粒子，我们将调度 16 个 workgroup，每个 workgroup 运行 256 次 compute shader invocation。获得正确的两个数字通常需要一些修改和分析，具体取决于您的工作负载和运行的硬件。如果您的粒子大小是动态的并且不能总是除以例如 256，则您始终可以在 compute shader 的开头使用 gl_GlobalInvocationID 并从其返回（如果全局调用索引大于粒子数）。"
+      },
+      {
+        "cache_key": "6266ec06c54f64f430c8e8c3aed795d8afdafe0404cc8d7acf029bfc279c0bec",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Similar to the sample in the semaphore chapter , this setup will immediately run the\n compute shader as we haven’t specified any wait semaphores.\nNote that we’re using scoping braces above to ensure that the RAII temporary\n variables we use get a chance to clean themselves up between the compute and\n  the graphics stage.\nThis is fine, as we are waiting for the compute command buffer of the current frame to finish execution before the compute submission with the device→waitForFences command.",
+        "current": "与 信号量章节  中的示例类似，此设置将立即运行计算着色器，因为我们没有指定任何等待信号量。请注意，我们使用上面的范围大括号来确保我们使用的 RAII 临时变量有机会在计算和图形阶段之间进行自我清理。这很好，因为我们正在等待当前帧的计算命令缓冲区完成执行，然后才能使用 device→waitForFences 命令提交计算。",
+        "proposed": "与 信号量 章节  中的示例类似，此设置将立即运行 计算着色器，因为我们没有指定任何等待信号量。请注意，我们使用上面的范围大括号来确保我们使用的 RAII 临时变量有机会在计算和图形阶段之间进行自我清理。这很好，因为在计算提交前，我们会等待当前帧的计算 命令缓冲区 完成执行，使用 device→waitForFences 命令。",
+        "english_terms": "与 semaphore 章节  中的示例类似，此设置将立即运行 compute shader，因为我们没有指定任何等待 semaphore。请注意，我们使用上面的范围大括号来确保我们使用的 RAII 临时变量有机会在计算和图形阶段之间进行自我清理。这很好，因为我们正在等待当前帧的计算 command buffer 完成执行，然后才能使用 device→waitForFences 命令提交计算。"
+      },
+      {
+        "cache_key": "203067e65cb47d54dec7bad027cb94c68e8f8a315d22f30b39db69a6c2dd803c",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Timeline semaphores are particularly useful in scenarios with multiple dependent operations, like our compute-then-graphics workflow, or when you need to synchronize between the host and device. They provide a more powerful and flexible synchronization mechanism that can simplify your code while enabling more complex synchronization patterns.",
+        "current": "时间线信号量在具有多个相关操作的场景中特别有用，例如我们的计算然后图形工作流程，或者当您需要在主机和设备之间同步时。它们提供了更强大、更灵活的同步机制，可以简化代码，同时启用更复杂的同步模式。",
+        "proposed": "时间线信号量在具有多个相关操作的场景中特别有用，例如我们先计算后图形的工作流程，或者当您需要在主机和设备之间同步时。它们提供了更强大、更灵活的 同步 机制，可以简化代码，同时启用更复杂的 同步 模式。",
+        "english_terms": "timeline semaphore 在具有多个相关操作的场景中特别有用，例如我们的计算然后图形工作流程，或者当您需要在 host 和设备之间同步时。它们提供了更强大、更灵活的 synchronization 机制，可以简化代码，同时启用更复杂的 synchronization 模式。"
       }
     ],
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c": [
@@ -2017,6 +2109,34 @@
         "english_terms": "正如您所看到的，您应该使用颜色通道数量与 shader 数据类型中的分量数量相匹配的格式。允许使用多于 shader 中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与 shader 输入的类型匹配。请参阅以下示例："
       }
     ],
+    "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969": [
+      {
+        "cache_key": "4336890e4993480ee4a33f056d9694cfbd7df7d28faf883873f53948d63bfe24",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Back in the combined image sampler chapter , we multiplied the sampled texture color by the interpolated per-vertex color to demonstrate that both were being combined:",
+        "current": "回到  组合图像 采样器章节 ，我们将采样的纹理颜色乘以插值的每顶点颜色，以证明两者正在组合：",
+        "proposed": "回到  组合图像 采样器 章节 ，我们将采样的 纹理 颜色乘以插值的每个顶点颜色，以证明两者正在组合：",
+        "english_terms": "回到  combined image sampler 章节 ，我们将采样的 texture 颜色乘以插值的每 vertex 颜色，以证明两者正在组合："
+      },
+      {
+        "cache_key": "7760ec18618545eec82718146ae955a0da8c8886ed1952a8c037c0f323379f6a",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "As the model rotates you may notice that the rear (backside of the walls) looks a bit funny.\nThis is normal and is simply because the model is not really designed to be viewed from that side.",
+        "current": "当模型旋转时，您可能会注意到后面（墙壁的背面）看起来有点怪异。这是正常现象，只是因为该模型并不是真正设计用于从该侧面查看的。",
+        "proposed": "当模型旋转时，您可能会注意到后面（墙壁的背面）看起来有点怪异。这是正常现象，只是因为该模型并不是为从该侧面观看而设计的。"
+      },
+      {
+        "cache_key": "db19c3c81df14871d635121048abe91a43416c5d180062d24c8db0f35b91079d",
+        "reason": "“inserted”占位内容作为英文分词嵌入中文条件句，导致表达不自然；此处需要将“新插入”译出。",
+        "status": "needs_review",
+        "english": "Every time we read a vertex from the OBJ file, we insert the { vertex, index } pair, where the index is the current size of the vertices array.\nOnly if the vertex is actually inserted , the index value is set as well. Otherwise the index for the vertex is in the map is not changed.\nAnd if the vertex is inserted , we store it in the vertices .\nIn any case, the index of that vertex in the vertices vector is added to the indices vector.",
+        "current": "每次从 OBJ 文件中读取顶点时，我们都会插入 { vertex, index } 键值对，其中索引是 vertices 数组的当前大小。仅当顶点确实是 inserted 时，才会设置索引值；否则，映射中该vertex的索引不会更改。如果顶点是 inserted，我们会将其存储在 vertices 中。在任何情况下，该vertices向量中该顶点的索引都会添加到 indices 向量中。",
+        "proposed": "每次从 OBJ 文件中读取顶点时，我们都会插入 { vertex, index } 键值对，其中 index 是 vertices 数组的当前大小。仅当顶点是新插入的时，才会设置索引值；否则，映射中该顶点的索引不会更改。如果顶点是新插入的，我们会将其存储在 vertices 中。在任何情况下，vertices 向量中该顶点的索引都会添加到 indices 向量中。",
+        "english_terms": "每次从 OBJ 文件中读取 vertex 时，我们都会插入 { vertex, index } 键值对，其中索引是 vertices 数组的当前大小。仅当 vertex 确实是 inserted 时，才会设置索引值；否则，映射中该vertex的索引不会更改。如果 vertex 是 inserted，我们会将其存储在 vertices 中。在任何情况下，该vertices向量中该 vertex 的索引都会添加到 indices 向量中。"
+      }
+    ],
     "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc": [
       {
         "cache_key": "5ebfab49cfec083f13361b4b5458cf5f594bc95b153b7faa2bbda89e2f9a03f0",
@@ -2186,6 +2306,25 @@
         "english_terms": "这些统一值需要在管道创建期间通过创建 vk::PipelineLayout 对象来指定。尽管我们在以后的章节中不会使用它们，但我们仍然需要创建一个空的 pipeline layout。"
       }
     ],
+    "f4d99b2d84ccc884c9079138f5eb4dbf643aaaa07b9573f3bb3c81acd50cf1a0": [
+      {
+        "cache_key": "7fe16fb3b397a754eaed146a1734a3f843d6b093158b249f2ea190f471cc4cd0",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The sample operation is also affected by lod :",
+        "current": "示例操作也受lod影响：",
+        "proposed": "采样操作也受lod影响："
+      },
+      {
+        "cache_key": "539f8538f2491e6b2481c971bfb8d688c3723f15f7670ba80be4e7e8d48b25f8",
+        "reason": "reader.on 将“渲染”显示为英文“rendering”，与中文显示不一致。",
+        "status": "needs_review",
+        "english": "Our program can now load and render 3D models.\nIn this chapter, we will add one more feature, mipmap generation.\nMipmaps are widely used in games and rendering software, and Vulkan gives us complete control over how they are created.",
+        "current": "我们的程序已经可以加载并渲染 3D 模型了。本章将再增加一项功能：生成多级渐远纹理。多级渐远纹理广泛用于游戏和渲染软件，Vulkan 则允许我们完全控制它们的生成方式。",
+        "proposed": "我们的程序已经可以加载并渲染 3D 模型了。本章将再增加一项功能：生成 mipmap。mipmap 广泛用于游戏和渲染软件，Vulkan 则允许我们完全控制它们的生成方式。",
+        "english_terms": "我们的程序已经可以加载并 rendering 3D 模型了。本章将再增加一项功能：生成 mipmap。mipmap 广泛用于游戏和渲染软件，Vulkan 则允许我们完全控制它们的生成方式。"
+      }
+    ],
     "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b": [
       {
         "cache_key": "e6aa809d7f1892231e4379422d1ae31bfecf2ce888444091e71253792192e21e",
@@ -2245,9 +2384,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 32,
-  "pending": 413,
-  "priority_pending": 413,
+  "processed": 37,
+  "pending": 408,
+  "priority_pending": 408,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
