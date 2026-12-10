@@ -903,17 +903,20 @@
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
+    "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
+    "5dc4a193722b3cbf18027e2ac495dc6e4f383b6a7bded04644890ea129cd0d0c",
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
+    "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940",
     "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9",
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
@@ -922,9 +925,11 @@
     "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
+    "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
+    "d7e6a146ebb9425a7f7e668e19718d5757ef5c47ee98be3d3b6dda0b90087ef8",
     "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
     "eae35ab71280a2be504bfe0ac5cf975b29130ff09d27455b5555d0eddee496a9",
@@ -1009,7 +1014,6 @@
     "324641bf37939ec9dcd0ae8650f57a3e8d3f010dc8aa5e2173a0efcbc4e38947",
     "3275020d49b95f5751f97d887cb7653c9d27cfe0da26de8ba4629782d244eea0",
     "3277f5eba87557bc0187315553659f438ac74ed7a3723519780ad36d21ce9b86",
-    "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "3605b4a89375530e7d19d93c0f85ef2f81d8e8eb741109e96c73dd1e82ed7e4a",
     "3736ab0a9d55072d3496ee7465b9a306451302d4af77ecf75a25b1d3f1c4335f",
     "37ac3722dc7fa5c0dfd43fab46e449a9d2032583e2971f964d9a888bdd192865",
@@ -1073,7 +1077,6 @@
     "5c2d26d09669d3b1c700edeefb4d6b508668d1f01a4ffb28a895fadd61eb24fa",
     "5c50523d627cdb4ba2bcf93cac5b8d31f3f1a5e7a3addf65cab03e40f1c2a7d5",
     "5d0a407592554d9347ecf442f0eeb93f130a3c67c726a3b4fe2a735e4247c357",
-    "5dc4a193722b3cbf18027e2ac495dc6e4f383b6a7bded04644890ea129cd0d0c",
     "5dc4ce868ac95fe38a6b6c69bea430c6ffc10e4cb13a0d072954faa3f83ec7f2",
     "5ec724231e36ee4b6ca39dedfa50b444a5a954bd9b304d93736ab6c7837aff63",
     "604493421608ca33211c1f6f88009837472e9592a7d5cbf503f2a55db030be05",
@@ -1148,7 +1151,6 @@
     "8a0d23d8ca21432068699c3bc953bcd92577b8839cd2780ec5eba91c1845b1eb",
     "8bd3f08e7c90d98f637b219b5cb2b96a1313d0f49563caefc5a6623638790718",
     "8c73aeb49cb0e4ed7c0fd6e86b9992fc550a028278fbe5621b3dc7992c8ed9d7",
-    "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940",
     "8d19e56eca45bdb612955eb806a4ed01930a9bf4f954b701b5b1c313af3ec9c2",
     "8d789ab46e3507db8de2c7ddd1bf3df6e3944ffc6df76f6436b49350c12b8aff",
     "8dae7be7cb2dd54de110bf268ec5c942b11caef2b4c478dbfb27073fe3d9dc1c",
@@ -1230,7 +1232,6 @@
     "ba5c03ef8cfb052e6e05ca3aed8c8edc88ae5392428e50fd3c4ab10f49f91275",
     "bcb4579dc45f5f7fcc3155a425d8967d5b57a43c4e36a5ec2d540511d54004bd",
     "bccc26c74368369bc330caec2b5ade5d7372968b360b6ccc648ce57511ff887e",
-    "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
     "bd6bb7d0b39eef87bccab6c9e9b6142abeaf124198701da5b4ea422f69d3f358",
     "bdfe13517973030f18cd942db00ee53c2489f6bd28333b976b44ae61d913cd80",
     "be946f2bc997a2716cde294a8ea9702ab6c575ce0ab001a0bdb121c6ef4cc857",
@@ -1271,7 +1272,6 @@
     "d569da65d79d4639d2602782674b24f386807726e1ad621e1812b346755241c2",
     "d6d292788be569c3c335673cb3ed112717376d072955865d616fe077b38022ec",
     "d7c7aa93d2e427e025f10f5019143eb584e184396c9f9bf883ca8c76d9b2cfc5",
-    "d7e6a146ebb9425a7f7e668e19718d5757ef5c47ee98be3d3b6dda0b90087ef8",
     "d88511ca63b10ba6fa69094c56a3eb0d19719d0f585bc645fc6d9764c3429bd6",
     "d88a6dce40ab68128c4d21f2e08cb3b4899fa2d465a2565191a8d4f1fea3932c",
     "d89657742b56c8827134f3242c895d7059b6db4156c563c3de0c181ee229e3e7",
@@ -1628,6 +1628,65 @@
         "english_terms": "我们之前已经看到，对于 swapchain image 和 framebuffer，image 是通过 image view 而不是直接访问的。我们还需要为 texture image 创建这样的 image view。"
       }
     ],
+    "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae": [
+      {
+        "cache_key": "d6eefad3d0b9f963f136c7c7a4b15da2600df57e59d7e964341760f7c0458dcf",
+        "reason": "“特征检测”不准确地表达 feature detection；“功能检测”更符合本章术语，但超出此块允许的修改字符数。",
+        "status": "needs_review",
+        "english": "Reduce boilerplate code for feature detection",
+        "current": "减少特征检测的样板代码",
+        "proposed": "减少功能检测的样板代码"
+      },
+      {
+        "cache_key": "64c83c93c628d57a4d5d77f6b3f9a6b4a2c491b071887b6b1d9998805bfb95c7",
+        "reason": "protected 字段“最佳实践简介”与英文 Best Practices Profile 不符，且不能在正文中修改该字段。",
+        "status": "needs_review",
+        "english": "Best Practices Profile : Implements recommended practices for Vulkan development",
+        "current": "最佳实践简介：实施 Vulkan 开发的推荐实践",
+        "proposed": "最佳实践配置文件：实施 Vulkan 开发的推荐实践"
+      },
+      {
+        "cache_key": "8a418403825ba3ccae52fd241b3306947e0b1fa9cd4743631bab35e8e7c09b30",
+        "reason": "句末语序不通；将“配置文件”移至“可以”之前才能准确表达英文，但所需调整超出允许的修改字符数。",
+        "status": "needs_review",
+        "english": "Let’s compare the two approaches to understand just how much code and complexity profiles can eliminate:",
+        "current": "让我们比较这两种方法，以了解可以消除多少代码和复杂性配置文件：",
+        "proposed": "让我们比较这两种方法，以了解配置文件可以消除多少代码和复杂性："
+      },
+      {
+        "cache_key": "4750afced2340dab7eb1a93e6e1e6fd1eafd1b692b14e0ff19d182e28d4356f4",
+        "reason": "“特征检测”不准确地表达 feature detection；改为“功能检测”超出此块允许的修改字符数。",
+        "status": "needs_review",
+        "english": "Manual Feature Detection (Previous Chapter)",
+        "current": "手动特征检测（上一章）",
+        "proposed": "手动功能检测（上一章）"
+      },
+      {
+        "cache_key": "49a27bc58c0270f7e3571af5326321b83c89cf044e4362a2d85d3dc96e5255c0",
+        "reason": "protected 字段“每个我们想要有条件使用的功能”语序生硬，且带来的空格使句子显示不自然；受保护字段无法在正文中调整。",
+        "status": "needs_review",
+        "english": "We had to repeat this pattern for every feature we wanted to use conditionally (timeline semaphores, synchronization2, etc.), resulting in complex, branching code that’s challenging to maintain.",
+        "current": "我们必须对  每个我们想要有条件使用的功能  重复此模式（时间线信号量、同步2等），从而导致复杂的分支代码难以维护。",
+        "proposed": "我们必须为每项需要有条件使用的功能重复此模式（时间线信号量、同步2等），从而导致复杂且难以维护的分支代码。",
+        "english_terms": "我们必须对  每个我们想要有条件使用的功能  重复此模式（timeline semaphore、同步2等），从而导致复杂的分支代码难以维护。"
+      },
+      {
+        "cache_key": "411e5caf0e487bda159b11d45c265229b958501d3f326eaff6e863c0006b0332",
+        "reason": "“多重特征检测检查”表达重复，且“特征检测”对 feature detection 的翻译不准确；修正超出此块允许的修改字符数。",
+        "status": "needs_review",
+        "english": "Multiple feature detection checks",
+        "current": "多重特征检测检查",
+        "proposed": "多次功能检测"
+      },
+      {
+        "cache_key": "c0a304ae528ff530682a84b4437a82b76241fb353308d27590167c3b523f442e",
+        "reason": "“这导致代码如下”未能引出后续描述代码特征的列表；修正所需字符数超出限制。",
+        "status": "needs_review",
+        "english": "This results in code that is:",
+        "current": "这导致代码如下：",
+        "proposed": "因此，代码将会："
+      }
+    ],
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068": [
       {
         "cache_key": "e34c06f3720503c7afbce44dd7843d4689ab002f45c5fa98b51c5e01b86c1beb",
@@ -1800,6 +1859,33 @@
         "english_terms": "glfwCreateWindowSurface 函数正是执行此操作，每个平台都有不同的实现。我们现在将其集成到我们的程序中。添加要在 instance 创建后立即从 initVulkan 调用的函数 createSurface 和 setupDebugMessenger。"
       }
     ],
+    "5dc4a193722b3cbf18027e2ac495dc6e4f383b6a7bded04644890ea129cd0d0c": [
+      {
+        "cache_key": "72fc0fc56c4ac12ff69bfb2eda530775d7603eae959c7bacffae1bed78df38bf",
+        "reason": "术语中保留了英文 storage，未译为中文；English 为 Mipmap storage。",
+        "status": "needs_review",
+        "english": "Mipmap storage : Efficiently stores complete mipmap chains",
+        "current": " 多级渐远纹理 storage：高效存储完整的多级渐远纹理链",
+        "proposed": "多级渐远纹理存储：高效存储完整的多级渐远纹理链",
+        "english_terms": " mipmap storage：高效存储完整的 mipmap 链"
+      },
+      {
+        "cache_key": "205182e176fcb6d81a7c881dea2e78e6c36da95cf060c6b650f1753ae01cbc11",
+        "reason": "English 中的“headery only”疑似“header-only”拼写错误，现有译文对应术语也不明确，需核对原文。",
+        "status": "needs_review",
+        "english": "For loading glTF models (instead of obj) we’ll be using the open source headery only C++ tiny glTF library .",
+        "current": "为了加载glTF模型（而不是obj），我们将使用开源的headery only C++ 小型 glTF 库 。",
+        "proposed": "为了加载 glTF 模型（而不是 obj），我们将使用开源的仅头文件 C++ tiny glTF 库。"
+      },
+      {
+        "cache_key": "2edf44a026a6b3f7245f0fab4675cd5873e0734d2fa8e08c3b8281fbbea46824",
+        "reason": "“负载测试”通常指 load testing，与后文“用于查看 KTX 文件”的用途不符；此处应核对工具名称的译法。",
+        "status": "needs_review",
+        "english": "KTX Load Test : Part of KTX-Software, for viewing KTX files",
+        "current": "KTX 负载测试：KTX 软件的一部分，用于查看 KTX 文件",
+        "proposed": "KTX 加载测试：KTX-Software 的一部分，用于查看 KTX 文件"
+      }
+    ],
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8": [
       {
         "cache_key": "b934db6c9f44c2595d3fd056319a01e854a75d27b18fee1b485dceb0ea7d27b8",
@@ -1927,6 +2013,42 @@
         "english": "Note that severity is comparable with == here rather than needing a\nbitwise & . It’s typed as vk::DebugUtilsMessageSeverityFlagBitsEXT , not vk::DebugUtilsMessageSeverityFlagsEXT : the FlagBits suffix marks it as an\nenum whose values are individual bits, and Vulkan invokes the callback once\nper severity bit, so severity always holds exactly one of those bits on any\ngiven call. A Flags value, by contrast, is a plain integer that can hold\nseveral FlagBits combined together, which is when you’d need & to test\nwhether one of them is set.",
         "current": "请注意，此处 severity 与 == 相当，而不需要按位 &。它的类型为 vk::DebugUtilsMessageSeverityFlagBitsEXT，而不是 vk::DebugUtilsMessageSeverityFlagsEXT：FlagBits 后缀将其标记为一个枚举，其值是各个位，并且 Vulkan 对每个严重性位调用一次回调，因此 severity 在任何给定调用中始终准确地保存这些位之一。相比之下，Flags 值是一个普通整数，可以将多个 FlagBits 组合在一起，此时您需要 & 来测试其中一个是否已设置。",
         "proposed": "请注意，此处可以直接用 == 比较严重级别，而不必使用按位运算符 &。该字段的类型是 vk::DebugUtilsMessageSeverityFlagBitsEXT，而不是 vk::DebugUtilsMessageSeverityFlagsEXT：FlagBits 后缀表示它是一个枚举，其各个值分别对应单个位；Vulkan 每个严重性位都会调用一次回调，因此每次调用时 severity 都恰好只包含其中一个位。相比之下，Flags 值是一个普通整数，可以包含多个组合在一起的 FlagBits，此时需要用 & 检查其中某个位是否已设置。"
+      }
+    ],
+    "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940": [
+      {
+        "cache_key": "c91fcaacf6293e50738c2b285278a297d813890fc387b80aa0d7b72ae9b939bf",
+        "reason": "“为每个对象重复”容易理解成重复执行，未清楚表达资源需要为各对象分别复制。",
+        "status": "needs_review",
+        "english": "When rendering multiple objects, we need to consider which resources should be:\n1. Shared across all objects - to minimize memory usage and state changes\n2. Duplicated for each object - to allow for independent positioning and appearance",
+        "current": "在渲染多个对象时，我们需要考虑哪些资源应该是： 1. 在所有对象之间共享 - 最大限度地减少内存使用和状态更改 2. 为每个对象重复 - 允许独立定位和外观",
+        "proposed": "在渲染多个对象时，我们需要考虑哪些资源应该在所有对象之间共享，以最大限度地减少内存使用和状态更改，哪些资源应该为每个对象分别复制，以允许独立定位和外观。",
+        "english_terms": "在 rendering 多个对象时，我们需要考虑哪些资源应该是： 1. 在所有对象之间共享 - 最大限度地减少内存使用和状态更改 2. 为每个对象重复 - 允许独立定位和外观"
+      },
+      {
+        "cache_key": "a2b57aa92ee22a8be4318c0b3317375925be271690e107ff44a30a5a3a6c549a",
+        "reason": "“从 initVulkan() 调用此方法”句式生硬，建议调整语序以清楚表达调用者及调用时机。",
+        "status": "needs_review",
+        "english": "This method is called from initVulkan() after loading the model but before creating uniform buffers.",
+        "current": "在加载模型之后但在创建统一缓冲区之前从 initVulkan() 调用此方法。",
+        "proposed": "此方法在加载模型之后、创建统一缓冲区之前由 initVulkan() 调用。",
+        "english_terms": "在加载模型之后但在创建 uniform buffer 之前从 initVulkan() 调用此方法。"
+      },
+      {
+        "cache_key": "f2b598ca33c918d783ed435f0a1e533b1e617e6f135d795ec897436ea93a06bd",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "mainLoop already calls device.waitIdle() after the render loop exits and before cleanup runs, so it’s safe to unmap and release these resources here - the GPU is\nguaranteed to be done using them.",
+        "current": "在渲染循环退出之后和 cleanup 运行之前，mainLoop 已经调用了 device.waitIdle()，因此在这里取消映射和释放这些资源是安全的 - GPU 保证使用它们来完成。",
+        "proposed": "在渲染循环退出之后和 cleanup 运行之前，mainLoop 已经调用了 device.waitIdle()，因此在这里取消映射和释放这些资源是安全的 - GPU 保证已完成对它们的使用。"
+      },
+      {
+        "cache_key": "f85b21d47d5a9ddbcabfd53b317be788238a9348c2ccd5aa1835385ba7b0f9dd",
+        "reason": "“使用实例”未准确表达 instancing（实例化）。",
+        "status": "needs_review",
+        "english": "Use instancing for many identical objects (not covered in this tutorial).",
+        "current": "对许多相同的对象使用实例（本教程未介绍）。",
+        "proposed": "对大量相同的对象使用实例化（本教程未介绍）。"
       }
     ],
     "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811": [
@@ -2135,6 +2257,43 @@
         "current": "每次从 OBJ 文件中读取顶点时，我们都会插入 { vertex, index } 键值对，其中索引是 vertices 数组的当前大小。仅当顶点确实是 inserted 时，才会设置索引值；否则，映射中该vertex的索引不会更改。如果顶点是 inserted，我们会将其存储在 vertices 中。在任何情况下，该vertices向量中该顶点的索引都会添加到 indices 向量中。",
         "proposed": "每次从 OBJ 文件中读取顶点时，我们都会插入 { vertex, index } 键值对，其中 index 是 vertices 数组的当前大小。仅当顶点是新插入的时，才会设置索引值；否则，映射中该顶点的索引不会更改。如果顶点是新插入的，我们会将其存储在 vertices 中。在任何情况下，vertices 向量中该顶点的索引都会添加到 indices 向量中。",
         "english_terms": "每次从 OBJ 文件中读取 vertex 时，我们都会插入 { vertex, index } 键值对，其中索引是 vertices 数组的当前大小。仅当 vertex 确实是 inserted 时，才会设置索引值；否则，映射中该vertex的索引不会更改。如果 vertex 是 inserted，我们会将其存储在 vertices 中。在任何情况下，该vertices向量中该 vertex 的索引都会添加到 indices 向量中。"
+      }
+    ],
+    "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64": [
+      {
+        "cache_key": "88c014b94a0614069756b6570318b7b23f273e03d8387bfe1c757a3b51882956",
+        "reason": "英文为 primary command buffer；受保护文本显示为“主 命令缓冲区”，其中空格使词组显示不自然，无法修改受保护内容。",
+        "status": "needs_review",
+        "english": "Secondary command buffers can be recorded in parallel and then executed by a primary command buffer:",
+        "current": "辅助命令缓冲区可以并行记录，然后由主 命令缓冲区执行：",
+        "proposed": "辅助命令缓冲区可以并行记录，然后由主命令缓冲区执行：",
+        "english_terms": "secondary command buffer 可以并行记录，然后由 primary command buffer 执行："
+      },
+      {
+        "cache_key": "b1bc33c4fddf0ee7d60c08920128dafffd05ddea179a192b978f9d56835ae42f",
+        "reason": "“证明线程开销的合理性”不自然地直译了 justify the threading overhead；在允许的修改字符数内无法清楚表达原意。",
+        "status": "needs_review",
+        "english": "Work Granularity : Ensure each thread has enough work to justify the threading overhead.",
+        "current": "工作粒度：确保每个线程有足够的工作来证明线程开销的合理性。",
+        "proposed": "工作粒度：确保每个线程承担的工作量足以证明采用多线程是值得的。"
+      },
+      {
+        "cache_key": "cce2f2205448df5fea3f4ea506bb9b7d2205da49f3420f6a4d9febefadbf511a",
+        "reason": "英文标题 Command Pool Per Thread 表示每个线程使用命令池；受保护文本显示为“命令池每个线程”，语序不自然，无法修改受保护内容。",
+        "status": "needs_review",
+        "english": "Command Pool Per Thread : Each thread should have its own command pool to avoid synchronization overhead.",
+        "current": "命令池每个线程：每个线程应该有自己的命令池以避免同步开销。",
+        "proposed": "每个线程使用独立命令池：每个线程应该有自己的命令池以避免同步开销。",
+        "english_terms": "command pool 每个线程：每个线程应该有自己的 command pool 以避免 synchronization 开销。"
+      },
+      {
+        "cache_key": "12802b2ba30b43c64ab71815ac414972b09250067969dbfbb282eedc25f2a13c",
+        "reason": "正文中占位符两侧的空格导致中文词组之间出现多余空格，无法在允许的修改字符数内全部清理。",
+        "status": "needs_review",
+        "english": "Validation Layers : Enable Vulkan validation layers to catch synchronization issues.",
+        "current": "验证层：启用 Vulkan 验证层来捕获同步问题。",
+        "proposed": "验证层：启用 Vulkan 验证层来捕获同步问题。",
+        "english_terms": "validation layer：启用 Vulkan validation layer 来捕获 synchronization 问题。"
       }
     ],
     "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc": [
@@ -2384,9 +2543,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 37,
-  "pending": 408,
-  "priority_pending": 408,
+  "processed": 42,
+  "pending": 403,
+  "priority_pending": 403,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
