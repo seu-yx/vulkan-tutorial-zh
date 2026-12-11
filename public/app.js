@@ -427,6 +427,7 @@
   }
   async function loadPage(id, options = {}) {
     const token = ++state.request;
+    window.VulkanKnowledgeNotes?.show();
     const pageInfo = state.catalog.pages.find(page => page.id === id);
     if (!pageInfo) { showError('没有找到这个章节', '该章节可能已更名或被上游移除，请从左侧目录选择章节。'); return; }
     setMenu(false); setSearchOpen(false); $('#article-content').setAttribute('aria-busy', 'true'); $('#article-content').classList.add('is-loading');
@@ -438,6 +439,7 @@
       rebaseContent(template.content); $('#article-content').replaceChildren(template.content);
       $('#article-content').setAttribute('aria-busy', 'false'); $('#article-content').classList.remove('is-loading');
       prepareContent(); updatePageHeading(); renderNavigation(); updatePageLinks(); buildToc();
+      window.VulkanKnowledgeNotes?.show(id);
       if (options.push) history.pushState({ page: id }, '', `${pageHref(id)}${options.hash || ''}`);
       if (options.scroll !== false) window.scrollTo({ top: 0, behavior: 'instant' });
       const hash = location.hash.slice(1); if (hash) { let decoded = hash; try { decoded = decodeURIComponent(hash); } catch {} requestAnimationFrame(() => document.getElementById(decoded)?.scrollIntoView()); }

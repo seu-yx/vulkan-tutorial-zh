@@ -1,0 +1,1342 @@
+{
+  "sources": {
+    "guide": {
+      "title": "Khronos Vulkan Guide",
+      "url": "https://docs.vulkan.org/guide/latest/"
+    },
+    "loader": {
+      "title": "Vulkan Loader 架构",
+      "url": "https://github.com/KhronosGroup/Vulkan-Loader/blob/main/docs/LoaderInterfaceArchitecture.md"
+    },
+    "validation": {
+      "title": "Vulkan Validation Overview",
+      "url": "https://docs.vulkan.org/guide/latest/validation_overview.html"
+    },
+    "devices": {
+      "title": "Vulkan 规范：设备与队列",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/devsandqueues.html"
+    },
+    "wsi": {
+      "title": "Vulkan 规范：窗口系统集成",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/VK_KHR_surface/wsi.html"
+    },
+    "resources": {
+      "title": "Vulkan 规范：资源与图像视图",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/resources.html"
+    },
+    "pipelines": {
+      "title": "Vulkan 规范：管线",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/pipelines.html"
+    },
+    "shaders": {
+      "title": "Vulkan 规范：着色器",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/shaders.html"
+    },
+    "prims": {
+      "title": "Vulkan 规范：顶点后处理",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/vertexpostproc.html"
+    },
+    "renderpass": {
+      "title": "Vulkan 规范：渲染过程与动态渲染",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/renderpass.html"
+    },
+    "cmd": {
+      "title": "Vulkan 规范：命令缓冲区",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/cmdbuffers.html"
+    },
+    "swapReuse": {
+      "title": "Vulkan Guide：呈现信号量复用",
+      "url": "https://docs.vulkan.org/guide/latest/swapchain_semaphore_reuse.html"
+    },
+    "vertex": {
+      "title": "Vulkan 规范：顶点输入",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/fxvertex.html"
+    },
+    "memory": {
+      "title": "Vulkan 规范：内存分配和映射",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/memory.html"
+    },
+    "descriptors": {
+      "title": "Vulkan 规范：描述符集",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/descriptorsets.html"
+    },
+    "samplers": {
+      "title": "Vulkan 规范：采样器",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/samplers.html"
+    },
+    "fragops": {
+      "title": "Vulkan 规范：片元操作",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/fragops.html"
+    },
+    "compute": {
+      "title": "Vulkan Guide：计算着色器",
+      "url": "https://docs.vulkan.org/guide/latest/compute_shaders.html"
+    },
+    "profiles": {
+      "title": "Khronos Vulkan Profiles",
+      "url": "https://github.com/KhronosGroup/Vulkan-Profiles"
+    },
+    "layoutTransitions": {
+      "title": "Vulkan Samples：图像布局转换",
+      "url": "https://docs.vulkan.org/samples/latest/samples/performance/layout_transitions/README.html"
+    },
+    "ktx": {
+      "title": "Khronos KTX 2.0 规范",
+      "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html"
+    },
+    "threading": {
+      "title": "Vulkan Guide：多线程",
+      "url": "https://docs.vulkan.org/guide/latest/threading.html"
+    },
+    "ray": {
+      "title": "Vulkan Guide：光线追踪",
+      "url": "https://docs.vulkan.org/guide/latest/extensions/ray_tracing.html"
+    },
+    "syncGuide": {
+      "title": "Vulkan Guide：同步",
+      "url": "https://docs.vulkan.org/guide/latest/synchronization.html"
+    },
+    "syncExamples": {
+      "title": "Vulkan Guide：同步示例",
+      "url": "https://docs.vulkan.org/guide/latest/synchronization_examples.html"
+    },
+    "syncSpec": {
+      "title": "Vulkan 规范：同步和缓存控制",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/synchronization.html"
+    },
+    "memoryModel": {
+      "title": "Vulkan 规范：内存模型",
+      "url": "https://docs.vulkan.org/spec/latest/appendices/memorymodel.html"
+    },
+    "subgroups": {
+      "title": "Vulkan Guide：子组",
+      "url": "https://docs.vulkan.org/guide/latest/subgroups.html"
+    },
+    "clspv": {
+      "title": "clspv 编译器文档",
+      "url": "https://github.com/google/clspv"
+    },
+    "coop": {
+      "title": "Vulkan 扩展：协作矩阵",
+      "url": "https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_cooperative_matrix.html"
+    },
+    "gltf": {
+      "title": "Khronos glTF 2.0 规范",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+    },
+    "limits": {
+      "title": "Vulkan 规范：设备限制",
+      "url": "https://docs.vulkan.org/spec/latest/chapters/limits.html"
+    },
+    "openxr": {
+      "title": "Khronos OpenXR 规范",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html"
+    },
+    "fragRate": {
+      "title": "Vulkan 扩展：片元着色率",
+      "url": "https://docs.vulkan.org/refpages/latest/refpages/source/VK_KHR_fragment_shading_rate.html"
+    }
+  },
+  "notes": {
+    "00_Introduction": {
+      "title": "从隐式状态到显式依赖",
+      "paragraphs": [
+        "在状态机式图形 API 中，驱动常需要在绘制时从一连串修改中推断状态与资源用途。Vulkan 通过管线、资源创建参数和同步命令把这些信息交给应用管理，让引擎提前确定许多决策。",
+        "追踪同一张交换链图像：它由呈现系统提供，经图形管线写入，再交还呈现系统。对象创建、命令录制和同步分别描述这条路径上的不同约束。"
+      ],
+      "source": "guide"
+    },
+    "01_Overview": {
+      "title": "一帧经过哪些执行端",
+      "paragraphs": [
+        "CPU 准备状态、录制和提交，GPU 可以重叠执行多个阶段，窗口系统还要独立调度呈现。命令缓冲区、队列和交换链分别负责这些执行端之间的交接。",
+        "梳理一帧时，给每种资源标出谁先写、谁后读、何时可以回收。相同的调用顺序若缺少交接依赖，仍可能偶发出错。"
+      ],
+      "source": "syncGuide"
+    },
+    "02_Build_and_development_environment": {
+      "title": "SDK、Loader 与驱动各管什么",
+      "paragraphs": [
+        "SDK 提供头文件、验证层和调试工具；Loader 负责发现驱动并分发调用；驱动实现设备操作。编译成功只说明工具链满足要求，应用仍需查询运行设备的版本和特性。",
+        "排查启动失败时，可以先用 vulkaninfo 检查驱动与验证层是否可见，再检查编译器和链接设置。"
+      ],
+      "source": "loader"
+    },
+    "03_Drawing_a_triangle/00_Setup/00_Base_code": {
+      "title": "窗口事件循环与 GPU 提交",
+      "paragraphs": [
+        "即使 GPU 还在处理上一帧，CPU 也可能先收到窗口缩放或关闭事件。把主循环中的事件处理和提交逻辑分开，后续就能在图像仍被使用时安全安排重建。",
+        "C++ RAII 能组织析构顺序，资源最后一次 GPU 使用的结束时间则由同步确定。"
+      ],
+      "source": "wsi"
+    },
+    "03_Drawing_a_triangle/00_Setup/01_Instance": {
+      "title": "为什么先创建 Instance",
+      "paragraphs": [
+        "同一进程可能看见多家驱动，还可能启用验证层。Instance 将入口、实例扩展和层放进共同上下文，随后才枚举物理设备。",
+        "把跨设备入口与设备功能拆开，应用可以先启用窗口系统接口和调试设施，再决定由哪台 GPU 服务当前窗口。"
+      ],
+      "source": "loader"
+    },
+    "03_Drawing_a_triangle/00_Setup/02_Validation_layers": {
+      "title": "把检查放在可选层",
+      "paragraphs": [
+        "验证层拦截调用，跟踪应用声明的状态与对象关系，因此能给出与规范条款对应的 VUID。开发构建可以启用细粒度检查，发布构建则能控制其开销。",
+        "看到生命周期错误时，沿提交记录找对象最后一次使用；排查并发访问时可另外启用同步验证。"
+      ],
+      "source": "validation"
+    },
+    "03_Drawing_a_triangle/00_Setup/03_Physical_devices_and_queue_families": {
+      "title": "队列族是能力边界",
+      "paragraphs": [
+        "图形、计算和传输能力可能以不同方式组合；特定窗口的呈现能力还要结合 surface 查询。队列族描述能提交哪些操作，两个队列句柄仍可能共用下层硬件。",
+        "选择独立传输队列时要衡量重叠机会和同步开销。若独占资源跨队列族使用，通常还须处理所有权转移。"
+      ],
+      "source": "devices"
+    },
+    "03_Drawing_a_triangle/00_Setup/04_Logical_device_and_queues": {
+      "title": "为什么查询与启用分开",
+      "paragraphs": [
+        "物理设备描述可用能力，逻辑设备记录实际启用的能力和请求的队列。应用可以为不同设备选定可运行的路径，实现也能在创建设备时检查组合。",
+        "功能无法使用时，依次核对实际 API 版本、扩展启用状态和 feature 位。仅拿到函数入口还不能推断 feature 已开启。"
+      ],
+      "source": "devices"
+    },
+    "03_Drawing_a_triangle/01_Presentation/00_Window_surface": {
+      "title": "Surface 怎样接到窗口系统",
+      "paragraphs": [
+        "桌面合成器和原生窗口通过平台协议接收图像。Surface 把呈现目标表示成 Vulkan 对象，驱动才能针对该窗口报告格式、尺寸与队列支持。",
+        "渲染到离屏图像与向窗口呈现有不同约束。先创建 surface 再选设备，可以在初始化时发现两者的呈现能力不兼容。"
+      ],
+      "source": "wsi"
+    },
+    "03_Drawing_a_triangle/01_Presentation/01_Swap_chain": {
+      "title": "图像如何在呈现与渲染间轮转",
+      "paragraphs": [
+        "显示端还在使用一张图像时，GPU 可以写另一张。FIFO 按顺序呈现，MAILBOX 可以用较新的图像替换等待中的图像，实际可用模式由 surface 报告。",
+        "测量延迟时可分别统计取得图像的等待与绘制耗时。增加图像数量可能缓解等待，也可能让更多帧排队。"
+      ],
+      "source": "wsi"
+    },
+    "03_Drawing_a_triangle/01_Presentation/02_Image_views": {
+      "title": "Image 与 ImageView 为何分开",
+      "paragraphs": [
+        "一张图像可以包含多个 mip 层、数组层或 aspect。图像视图给消费者一个约定的范围和解释方式，让同一存储能为多个着色或渲染阶段服务。",
+        "创建深度图像视图时应选对 aspect，做纹理视图时检查准备用于采样的 mip 范围和创建时的格式兼容条件。"
+      ],
+      "source": "resources"
+    },
+    "03_Drawing_a_triangle/02_Graphics_pipeline_basics/00_Introduction": {
+      "title": "哪些状态适合提前确定",
+      "paragraphs": [
+        "拓扑、混合和着色器接口会一起影响图形工作。图形管线让实现提前知道许多状态，而命令中的动态状态能承载常变的值。",
+        "例如窗口尺寸变化时动态 viewport 能减少管线变体。选择动态状态时，可以按变化频率和设备支持取舍。"
+      ],
+      "source": "pipelines"
+    },
+    "03_Drawing_a_triangle/02_Graphics_pipeline_basics/01_Shader_modules": {
+      "title": "从 SPIR-V 到 GPU 指令",
+      "paragraphs": [
+        "Slang 等语言编译成 SPIR-V 后，驱动还要针对设备生成可执行形式，分配寄存器和安排指令。SPIR-V 让着色器跨实现表达统一的资源接口和操作语义。",
+        "排查绑定时，从入口点使用的 set、binding 和资源类型反推 CPU 端 pipeline layout 应提供什么。"
+      ],
+      "source": "shaders"
+    },
+    "03_Drawing_a_triangle/02_Graphics_pipeline_basics/02_Fixed_functions": {
+      "title": "固定功能替着色器处理了什么",
+      "paragraphs": [
+        "光栅化、覆盖率、深度测试和颜色混合都有大量相同的规则，GPU 可以为这些常用规则准备专门路径。固定功能状态表达规则，shader 专注于可编程计算。",
+        "三角形消失时，在看 shader 之前先核对 winding、剔除、viewport 和 scissor，这四项会直接影响屏幕覆盖范围。"
+      ],
+      "source": "prims"
+    },
+    "03_Drawing_a_triangle/02_Graphics_pipeline_basics/03_Dynamic_rendering": {
+      "title": "创建管线时为何仍要声明附件格式",
+      "paragraphs": [
+        "动态渲染允许应用在录制时提供具体的图像视图。管线创建仍要知道兼容的颜色、深度和模板格式等状态，因为输出的写入和混合规则依赖附件表示。",
+        "换另一张同格式的交换链图像时通常可复用管线。重建后颜色格式变化，则要重新核对管线兼容条件。"
+      ],
+      "source": "renderpass"
+    },
+    "03_Drawing_a_triangle/02_Graphics_pipeline_basics/04_Conclusion": {
+      "title": "何时需要另一条管线",
+      "paragraphs": [
+        "管线组合了着色器接口和固定功能状态。资源地址、具体视图和动态参数可以后绑，引擎通常按必须静态的状态与渲染用途建立管线缓存键。",
+        "排查不兼容时，把 pipeline layout、附件格式和动态状态分别检查。它们决定资源接口、写入目标和录制命令的不同约束。"
+      ],
+      "source": "pipelines"
+    },
+    "03_Drawing_a_triangle/03_Drawing/00_Dynamic_rendering": {
+      "title": "为什么要声明 LOAD、CLEAR 和 STORE",
+      "paragraphs": [
+        "加载和保存操作分别说明是否需要附件旧值、是否需要将新结果留给后续工作。一些 tile-based GPU 可据此减少外部内存读写。",
+        "清空新一帧通常指定 CLEAR。若随后要采样渲染结果，应保留数据并建立同步，按后续用途转换相关图像布局。"
+      ],
+      "source": "renderpass"
+    },
+    "03_Drawing_a_triangle/03_Drawing/01_Command_buffers": {
+      "title": "录制、提交和复用是三个时刻",
+      "paragraphs": [
+        "CPU 先录制命令，实现可以在提交后异步消费。把命令缓冲区和提供分配空间的命令池分开，便于批量复用，也便于按线程组织录制。",
+        "仍有命令在途时，不能重置其命令池。并行录制常给各线程独立的池，然后集中安排提交顺序。"
+      ],
+      "source": "cmd"
+    },
+    "03_Drawing_a_triangle/03_Drawing/02_Rendering_and_presentation": {
+      "title": "Fence 和 Semaphore 分别保护哪条依赖",
+      "paragraphs": [
+        "渲染要等图像可用，呈现要等渲染写完。信号量可表达提交与呈现之间的依赖，fence 则让 CPU 得知关联队列工作已结束。",
+        "渲染 fence 完成时，呈现仍可能在消费它等待的信号量。按交换链图像索引保存呈现等待信号量，并在图像再次取得且相应等待满足后复用，可对应呈现生命周期。"
+      ],
+      "source": "swapReuse"
+    },
+    "03_Drawing_a_triangle/03_Drawing/03_Frames_in_flight": {
+      "title": "帧槽和交换链图像是两套编号",
+      "paragraphs": [
+        "CPU 录制下一帧时 GPU 可以处理上一帧。命令缓冲区与每帧 uniform 数据通常绑定帧槽，须等关联 GPU 工作结束再复用。",
+        "帧槽由应用轮转，图像索引由取得操作返回。分别追踪两种索引，才能等待每类资源真正依赖的完成条件。"
+      ],
+      "source": "swapReuse"
+    },
+    "03_Drawing_a_triangle/04_Swap_chain_recreation": {
+      "title": "窗口变化会使哪些条件失效",
+      "paragraphs": [
+        "交换链图像受窗口系统约束。重建时重新查询 surface 能力，检查尺寸相关的视图和附件，以及 viewport、scissor、颜色或深度格式。",
+        "等待设备空闲能简化示例。若要减少停顿，可以按 GPU 最后一次使用和呈现完成分别追踪旧资源的回收。"
+      ],
+      "source": "wsi"
+    },
+    "04_Vertex_buffers/00_Vertex_input_description": {
+      "title": "绑定描述步长，属性描述解释方式",
+      "paragraphs": [
+        "同一顶点可由一条交错记录或多条数据流提供。Binding 定义数据流与步进方式，attribute 定义着色器位置从哪个绑定的哪个偏移读，以及如何解释字节。",
+        "只用位置的深度 pass 与需要完整材质属性的 pass 可能适合不同布局，可以用两种数据布局的实测结果比较。"
+      ],
+      "source": "vertex"
+    },
+    "04_Vertex_buffers/01_Vertex_buffer_creation": {
+      "title": "Buffer 和 Memory 为何分开",
+      "paragraphs": [
+        "缓冲区描述大小与用途，内存类型描述存储位置和主机可访问性。需求查询给出适用类型与对齐，应用便可从一大块分配中切出多个资源的空间。",
+        "CPU 映射非 coherent 内存时，要根据读写方向 flush 或 invalidate 对齐后的范围，并保证 CPU 与 GPU 的访问顺序。"
+      ],
+      "source": "memory"
+    },
+    "04_Vertex_buffers/02_Staging_buffer": {
+      "title": "为什么先写 staging 再复制",
+      "paragraphs": [
+        "许多独显上，CPU 易于写入的内存和 GPU 高频读取最适合的内存不同。暂存缓冲区让 CPU 批量准备数据，再用设备复制写入最终内存。",
+        "统一内存设备上可能存在同时具有 HOST_VISIBLE 和 DEVICE_LOCAL 的类型。查询并实测再决定是否复制，复制后还须同步首次顶点读取。"
+      ],
+      "source": "memory"
+    },
+    "04_Vertex_buffers/03_Index_buffer": {
+      "title": "索引复用的是整条顶点记录",
+      "paragraphs": [
+        "多个三角形共用顶点时，索引能减少几何输入数据，并给实现复用顶点着色结果的机会。16 位索引还可在数值范围允许时节省带宽。",
+        "位置相同但 UV 或法线不同的角仍要分别建索引。只按 position 去重会破坏纹理接缝或硬边。"
+      ],
+      "source": "vertex"
+    },
+    "05_Uniform_buffers/00_Descriptor_set_layout_and_buffer": {
+      "title": "描述符约定接口，缓冲区提供字节",
+      "paragraphs": [
+        "Descriptor set layout 约定 shader 通过哪些 binding 访问哪些资源，uniform buffer 提供实际字节。布局不变时，应用可以在不同帧换用不同的缓冲区或范围。",
+        "检查 CPU 结构体偏移、矩阵布局与 shader 是否匹配。用一块缓冲区容纳多帧数据时，应考虑描述符偏移对齐和数据复用时机。"
+      ],
+      "source": "descriptors"
+    },
+    "05_Uniform_buffers/01_Descriptor_pool_and_sets": {
+      "title": "为什么描述符集从池中分配",
+      "paragraphs": [
+        "应用常按帧或材质分配很多 descriptor set。池让应用声明按类型计算的预算，并集中复用分配。",
+        "普通 descriptor set 仍被 GPU 使用时，更新和释放需遵守限制。每帧独立的 set 和池能用该帧的完成条件控制复用。"
+      ],
+      "source": "descriptors"
+    },
+    "06_Texture_mapping/00_Images": {
+      "title": "Tiling、Layout 和同步解决什么",
+      "paragraphs": [
+        "Optimal tiling 允许实现选择适合设备的图像存储方式；图像 layout 表达 Vulkan 侧的访问约定，具体存储由实现决定。",
+        "从 staging 上传后，要把复制写入接到采样读取，并对实际使用的子资源转换布局。只改 CPU 变量不会建立 GPU 依赖。"
+      ],
+      "source": "resources"
+    },
+    "06_Texture_mapping/01_Image_view_and_sampler": {
+      "title": "采样策略为何独立于图像",
+      "paragraphs": [
+        "图像视图说明读纹理的哪一部分，sampler 决定过滤、坐标越界和 LOD 行为。同一采样器可服务多张纹理，同一纹理也能使用不同过滤方式。",
+        "像素画常用最近点，斜视地面时可能从各向异性过滤受益。启用前应查询特性与上限。"
+      ],
+      "source": "samplers"
+    },
+    "06_Texture_mapping/02_Combined_image_sampler": {
+      "title": "组合描述符如何对应一次采样",
+      "paragraphs": [
+        "`VK_DESCRIPTOR_TYPE_COMBINED_IMAGE_SAMPLER` 同时携带图像视图和采样器，便于将两者作为材质的一个绑定单元。如果图像和采样器需要独立索引，可考虑分别绑定。",
+        "描述符中的 image layout 必须与访问时的实际布局一致。写描述符提供资源引用，转换布局仍要由同步命令完成。"
+      ],
+      "source": "descriptors"
+    },
+    "07_Depth_buffering": {
+      "title": "深度测试怎样节省片元工作",
+      "paragraphs": [
+        "深度比较能剔除被遮挡的样本。条件允许时，实现可在片元着色前做部分判断；写自定义深度、丢弃或 shader 副作用会影响实现选择。",
+        "比较方向、清除值和投影约定需要配套。常规深度一般从 1 清除并比较更小；反向深度要相应更改投影和比较方向。"
+      ],
+      "source": "fragops"
+    },
+    "08_Loading_models": {
+      "title": "文件索引和 GPU 顶点身份",
+      "paragraphs": [
+        "文件可能让位置、法线、UV 分别索引，普通 GPU 索引绘制则用一个索引选择整条属性记录。导入时要按参与绘制的属性组合建立唯一顶点。",
+        "模型接缝异常时分别显示法线和 UV，再检查顶点格式与步长，可以定位是资产转换错误还是输入解释错误。"
+      ],
+      "source": "vertex"
+    },
+    "09_Generating_Mipmaps": {
+      "title": "远处采样为什么需要更小的图",
+      "paragraphs": [
+        "一个屏幕像素可能覆盖许多 texel。只在最高分辨率取少量样本容易闪烁；预滤波 mip 层能减少混叠，也可能改善缓存局部性。",
+        "逐级 blit 时上一级作为读取源，下一级作为目标，要分别管理子资源依赖并查询格式过滤能力。法线贴图还要考虑向量平均和重归一化。"
+      ],
+      "source": "samplers"
+    },
+    "10_Multisampling": {
+      "title": "覆盖率、着色频率与 Resolve",
+      "paragraphs": [
+        "MSAA 在每像素保留多个覆盖样本，让边缘能呈现部分覆盖。片元着色频率可以低于样本数，样本着色和部分着色器输入会改变它。",
+        "多样本颜色通常要 resolve 成单样本图像。提高样本数会增加附件存储和带宽压力，可比较边缘质量和 GPU 时间。"
+      ],
+      "source": "fragops"
+    },
+    "11_Compute_Shader": {
+      "title": "Dispatch 的调度与屏障的边界",
+      "paragraphs": [
+        "`vkCmdDispatch` 提供工作组数量，局部尺寸由着色器确定。组内用共享内存和工作组屏障协作，不同工作组可由设备自主调度。",
+        "全局分阶段算法通常拆成多个 dispatch，用依赖连接前阶段写与后阶段读。粒子数据改作顶点输入时，消费者是实际顶点输入阶段。"
+      ],
+      "source": "compute"
+    },
+    "12_Ecosystem_Utilities_and_Compatibility": {
+      "title": "跨设备兼容性从能力集合开始",
+      "paragraphs": [
+        "Loader、验证层和内存分配器分别解决驱动发现、规范检查和应用侧资源管理。Vulkan 查询接口用版本、feature、limit 和格式支持描述设备差异。",
+        "按功能记录最低要求和可降级路径，能让同一套代码在较弱设备上有可解释的行为。"
+      ],
+      "source": "guide"
+    },
+    "13_Vulkan_Profiles": {
+      "title": "用能力基线约束应用与设备",
+      "paragraphs": [
+        "Profile 把版本、扩展、特性、属性和格式要求组织成可查询的约定，引擎和工具便能针对同一份目标能力检查设备。",
+        "匹配 profile 后仍要为实际代码路径启用所需 feature。目标不匹配时，可转入较低能力路径或给出具体的缺项。"
+      ],
+      "source": "profiles"
+    },
+    "14_Android": {
+      "title": "移动端为什么关注外部内存往返",
+      "paragraphs": [
+        "部分移动 GPU 按 tile 执行光栅化，把局部颜色和深度保留在片上，可降低内存带宽和功耗。附件的 load/store、跨 pass 读写及分辨率会影响收益。",
+        "旋转和后台恢复会变更 surface 的生命周期。测量优化时也要观察温度和持续频率，避免把首帧速度当成长时间表现。"
+      ],
+      "source": "layoutTransitions"
+    },
+    "15_GLTF_KTX2_Migration": {
+      "title": "容器、传输编码与 GPU 格式",
+      "paragraphs": [
+        "glTF 描述场景、材质和资源引用；KTX2 可携带 mip、格式信息和交付编码。使用可转码纹理时，需要根据目标设备支持选择实际 GPU 压缩格式。",
+        "块压缩可降低显存和采样带宽，但要保留颜色语义。基色纹理与法线、粗糙度等数据纹理通常需要不同的色彩解释。"
+      ],
+      "source": "ktx"
+    },
+    "16_Multiple_Objects": {
+      "title": "按更新频率组织 GPU 数据接口",
+      "paragraphs": [
+        "视图参数通常每帧变化，材质跨多个对象复用，模型变换按对象变化。将生命周期不同的数据拆到合适的绑定能减少重复更新。",
+        "对象较多时可以比较动态偏移、索引缓冲区数据和分批绑定。收益由对象数量、CPU 提交开销和 GPU 访问方式共同决定。"
+      ],
+      "source": "descriptors"
+    },
+    "17_Multithreading": {
+      "title": "应用决定哪些 CPU 工作能并行",
+      "paragraphs": [
+        "命令池和其他对象的外部同步由应用负责。每个录制线程独立使用池和临时资源，可减少争用，并把有顺序要求的提交留给少数线程。",
+        "CPU 录制并行和 GPU 阶段重叠有各自约束。分别用 CPU 与 GPU 时间线检查收益。"
+      ],
+      "source": "threading"
+    },
+    "18_Ray_tracing": {
+      "title": "为什么把加速结构分成两级",
+      "paragraphs": [
+        "BLAS 描述可求交几何，TLAS 组织实例与变换。这样多个实例可共用底层结构，移动物体时也能单独处理实例层。",
+        "更新和重建的成本、遍历表现与 scratch 需求不同。构建写入必须对后续查询或追踪可见，加速结构内存要保留到最后一次访问结束。"
+      ],
+      "source": "ray"
+    },
+    "90_FAQ": {
+      "title": "卡住时先找故障所在的边界",
+      "paragraphs": [
+        "初始化失败先检查环境与能力；黑屏时看管线状态、附件与绑定；偶发问题优先看在途工作和生命周期。三类问题可以从不同证据开始排查。",
+        "记录首个 VUID，并在帧捕获中找对应的 draw 与附件视图。一次改变一个变量，能更容易把症状对应到具体契约。"
+      ],
+      "source": "validation"
+    },
+    "conclusion": {
+      "title": "从顺序示例过渡到资源依赖图",
+      "paragraphs": [
+        "单个三角形可以用简单的提交顺序组织。增加阴影和后处理后，列出各资源的读写者，便可从真实依赖推导管线屏障和跨队列同步。",
+        "可尝试先把三角形画到离屏图像，再用第二个 pass 采样它，练习附件、描述符和生产者到消费者的交接。"
+      ],
+      "source": "syncExamples"
+    },
+    "AI_Assisted_Vulkan": {
+      "title": "用可复现证据约束代码助手",
+      "paragraphs": [
+        "把目标 API 版本、feature 链和一条完整 VUID 连同最小复现交给助手，可以减少它根据函数名猜测的空间。",
+        "用验证层、编译器和帧捕获核对建议。着色阶段、资源寿命和提交顺序应能从实际记录还原。"
+      ],
+      "source": "validation"
+    },
+    "AI_Assisted_Vulkan/02_environment_setup": {
+      "title": "编辑器、构建和运行环境是三层",
+      "paragraphs": [
+        "IDE 找到 Vulkan 头文件，只证明编辑器知道声明；构建还要找到正确的库，运行时则由 loader 发现目标驱动。",
+        "三者分别记录版本。跨平台工作区最常见的问题之一，是助手从一套 SDK 生成建议，程序却在另一套驱动和 feature 集上运行。"
+      ],
+      "source": "loader"
+    },
+    "AI_Assisted_Vulkan/03_model_selection_specialization": {
+      "title": "上下文为什么需要版本信息",
+      "paragraphs": [
+        "训练得到的知识可能早于设备所用的规范和 SDK。给助手提供启用功能、目标设备限制及对应规范段落，比要求它泛泛地生成最新写法更容易核验。",
+        "测量本地模型时，权重、上下文缓存和临时工作区都会占内存。应比较任务的正确率与持续用量，避免只看模型参数数量。"
+      ],
+      "source": "guide"
+    },
+    "AI_Assisted_Vulkan/04_multimodal_ai": {
+      "title": "一帧截图无法还原资源状态",
+      "paragraphs": [
+        "截图可以暴露通道交换、几何翻转、残影等症状。底层原因还可能在图像格式、矩阵或前一帧覆盖中，像素本身通常不足以区分。",
+        "同一帧同时保留目标 draw、资源绑定和验证消息，才能确认猜测落在哪次访问上。"
+      ],
+      "source": "validation"
+    },
+    "AI_Assisted_Vulkan/05_workflow": {
+      "title": "把 Vulkan 改动拆成可隔离的假设",
+      "paragraphs": [
+        "一次改布局、同步和渲染算法，画面变化往往无法归因。先约定输出与必要特性，再一块一块实现，可以用更小的捕获确认推理。",
+        "把资源最后一次使用、缓冲区偏移或图像格式写进检查条件，将验证消息与画面差异分别记录。"
+      ],
+      "source": "guide"
+    },
+    "AI_Assisted_Vulkan/06_debugging": {
+      "title": "VUID 是入口，真正的修复在调用链",
+      "paragraphs": [
+        "首个 VUID 常比后续连锁报错更接近原因。沿它指向的规范条款追溯资源创建、写入和使用，有助于确认是 feature、范围还是生命周期问题。",
+        "同步问题常跨多个提交。修正后应重新捕获能触发问题的帧，并验证不同帧槽也走相同的有效路径。"
+      ],
+      "source": "validation"
+    },
+    "AI_Assisted_Vulkan/07_advanced_mcp": {
+      "title": "让外部工具提供可追溯的规范依据",
+      "paragraphs": [
+        "规范、设备能力和帧捕获回答不同问题。工具检索应带上版本、命令名和 VUID，便于维护者精确定位规范条文。",
+        "自动化检查适合记录输入、编译结果和验证输出。可复现的记录便于判断建议修改实际影响的是哪条规则。"
+      ],
+      "source": "guide"
+    },
+    "AI_Assisted_Vulkan/08_deployment": {
+      "title": "目标驱动会改变验证边界",
+      "paragraphs": [
+        "桌面 CI 上可用的 feature、格式和内存属性，在手机或嵌入设备上可能不同。启动时查询能力，并据此选择管线和资源路径。",
+        "将软件验证与真实设备测试结合。对持续运行的移动负载，需观察热限制和高峰帧耗时。"
+      ],
+      "source": "devices"
+    },
+    "Advanced_Vulkan_Compute": {
+      "title": "为什么计算性能取决于调度和数据",
+      "paragraphs": [
+        "GPU 通常依靠许多在途线程掩盖内存等待。工作组大小、寄存器压力、共享内存与访存地址都会改变同一计算式的运行成本。",
+        "优化先比较单位时间处理量和内存带宽，再决定是改算法、数据布局还是派发形状。"
+      ],
+      "source": "compute"
+    },
+    "Advanced_Vulkan_Compute/02_Compute_Architecture": {
+      "title": "工作组大小会改变驻留和延迟隐藏",
+      "paragraphs": [
+        "每个工作组会消耗共享内存、寄存器和调度资源。局部尺寸增大后，可同时驻留的工作组有时会变少。",
+        "用固定输入比较数种合法尺寸，通过 GPU 时间与计数器观察数据。占用率高只是可能隐藏延迟的条件之一。"
+      ],
+      "source": "compute"
+    },
+    "Advanced_Vulkan_Compute/03_Memory_Models": {
+      "title": "执行范围与内存范围需要一起看",
+      "paragraphs": [
+        "并行调用可以通过原子操作或屏障交换信息，但作用域决定哪些调用参与，内存语义决定哪些访问得到排序和可见性。",
+        "生产者写 payload 再发布标志的例子中，要明确发布和消费所在作用域，普通变量轮询不能替代同步。"
+      ],
+      "source": "memoryModel"
+    },
+    "Advanced_Vulkan_Compute/04_Subgroup_Operations": {
+      "title": "子组通信的收益来自局部执行",
+      "paragraphs": [
+        "子组操作允许一批着色器调用直接交换值，某些实现能用寄存器交换完成，省去绕行工作组共享内存。",
+        "查询功能和大小，归约时考虑哪些 invocation 活跃。固定假设 32 或 64 可能让算法在其他设备出错。"
+      ],
+      "source": "subgroups"
+    },
+    "Advanced_Vulkan_Compute/05_OpenCL_on_Vulkan": {
+      "title": "编译能转换程序，运行时仍要映射模型",
+      "paragraphs": [
+        "OpenCL 内核转换成 Vulkan 可用的 SPIR-V 后，还需要把参数、缓冲区和派发映射到描述符与计算管线。",
+        "源语言所支持的原子、地址空间和设备能力可能存在差异。迁移先验证内核功能和精度，再看目标设备性能。"
+      ],
+      "source": "clspv"
+    },
+    "Advanced_Vulkan_Compute/06_Advanced_Data_Structures": {
+      "title": "GPU 数据结构依赖访问分布",
+      "paragraphs": [
+        "相邻调用访问相邻内存时通常更易利用缓存和访存合并。指针追逐和热点原子会带来随机流量或竞争。",
+        "可以比较线性节点数组、分区分配和设备地址方案。使用 device address 后仍要追踪分配寿命、对齐及跨 dispatch 依赖。"
+      ],
+      "source": "memory"
+    },
+    "Advanced_Vulkan_Compute/07_GPU_Driven_Pipelines": {
+      "title": "GPU 写出的参数怎样成为命令输入",
+      "paragraphs": [
+        "间接绘制或派发从缓冲区读取参数，前面的计算就能在设备上完成剔除、计数和工作分配，减少 CPU 读回。",
+        "写入方通常是 compute shader，读取方是间接命令阶段。同步和 usage 要覆盖这两个实际用途。"
+      ],
+      "source": "syncExamples"
+    },
+    "Advanced_Vulkan_Compute/08_Asynchronous_Compute": {
+      "title": "多队列有机会重叠，也会争抢资源",
+      "paragraphs": [
+        "图形和计算可在多队列中独立提交，设备可能共享着色资源、缓存或带宽。排队、等待与较大的访存流量会吞掉重叠收益。",
+        "将每个依赖标到 GPU 时间线，比较单队列和多队列的整帧耗时，再决定是否保留独立工作。"
+      ],
+      "source": "syncGuide"
+    },
+    "Advanced_Vulkan_Compute/09_Specialized_Math": {
+      "title": "协作矩阵把一个操作分给多个调用",
+      "paragraphs": [
+        "矩阵操作可由多个调用合作完成，实现在支持时能利用设备专用的数学路径。支持的形状、精度和作用域要从设备查询。",
+        "混合精度需要单独验证输入误差与累加误差。先拿可靠的高精度结果做基准，再比较吞吐和额外的布局转换。"
+      ],
+      "source": "coop"
+    },
+    "Advanced_Vulkan_Compute/10_Performance_Optimization": {
+      "title": "先分清吞吐受限与等待受限",
+      "paragraphs": [
+        "连续访存、不规则分支和依赖链会用不同方式压低吞吐。缩短一段算术代码，可能完全改变不了访存等待。",
+        "改变一个因素再测量，例如只调整工作组维度或访问布局。结合活动线程比例、带宽以及真实耗时判断。"
+      ],
+      "source": "compute"
+    },
+    "Advanced_Vulkan_Compute/11_Diagnostics_and_Refinement": {
+      "title": "给计算优化建立数值基线",
+      "paragraphs": [
+        "工作组边界、缓冲区范围和跨派发同步往往只在部分输入尺寸上出错。加入不能被局部尺寸整除的小样本有助于发现这些条件。",
+        "保留 CPU 参考输出和 GPU 输入快照，每次优化都重新比较误差与耗时。"
+      ],
+      "source": "validation"
+    },
+    "Advanced_Vulkan_Compute/12_Mobile_and_Embedded_Compute": {
+      "title": "持续性能由带宽和热预算共同决定",
+      "paragraphs": [
+        "移动和嵌入式 GPU 可能与 CPU 共享 DRAM，频率还会随温度下降。一次短跑的最快内核不一定能维持每帧吞吐。",
+        "用真实分辨率跑足够时长，观察延迟分布与功耗。再比较合并 dispatch 或减少中间张量的收益。"
+      ],
+      "source": "compute"
+    },
+    "Advanced_glTF": {
+      "title": "从资产的层次关系接到 GPU 数据流",
+      "paragraphs": [
+        "glTF 节点树、蒙皮和变形目标描述对象如何组合。运行时把需求整理成批次、顶点数据和每帧更新的缓冲区。",
+        "先核对资产的坐标和索引约定，再检查转换后的 GPU 缓冲区，能避免把导入问题误判成 Vulkan 同步错误。"
+      ],
+      "source": "gltf"
+    },
+    "Advanced_glTF/Debugging_Visual_Auditing": {
+      "title": "把动画问题变成可见的数值",
+      "paragraphs": [
+        "关节轴、权重热图和顶点法线能让问题定位到节点、姿势或数据解码。关键是让诊断视图与正常渲染共享同一帧输入。",
+        "冻结时间后分别比较 CPU 与 GPU 结果，检查绑定姿势、权重总和及索引是否越界。"
+      ],
+      "source": "gltf"
+    },
+    "Advanced_glTF/Morph_Targets_Facial_Animation": {
+      "title": "形变目标为什么常用增量",
+      "paragraphs": [
+        "用相对基础网格的属性增量可以叠加多个表情。每帧根据权重读不同目标时，内存带宽可能比乘加更贵。",
+        "为常见面部场景比较稀疏数据、只处理有效权重和重新安排缓冲区布局的成本。"
+      ],
+      "source": "gltf"
+    },
+    "Advanced_glTF/Physics_Integration": {
+      "title": "渲染关节和物理刚体为何分开",
+      "paragraphs": [
+        "关节提供蒙皮变换，物理刚体则需要质心、碰撞体与约束。两种表示的原点和更新时刻可能不同。",
+        "切换 ragdoll 时要交接变换与速度，并在一致的时间点上传渲染姿势，避免动画和物理各自写同一个骨骼。"
+      ],
+      "source": "gltf"
+    },
+    "Advanced_glTF/Procedural_Animation_IK": {
+      "title": "IK 求解的是约束与姿势之间的折中",
+      "paragraphs": [
+        "足部接地和视线朝向约束的是末端目标，但有多套关节姿势可以满足目标。限制转角、迭代次数和权重能控制解的稳定性。",
+        "把目标转换到求解所用的坐标空间，输出本地关节姿势，再按节点层次合成全局矩阵。"
+      ],
+      "source": "gltf"
+    },
+    "Advanced_glTF/Scene_Graph_Hierarchy": {
+      "title": "为什么节点要保留局部变换",
+      "paragraphs": [
+        "局部变换允许父节点移动时整体带动子树，重复使用的模型还可以被不同节点引用。世界变换由父子顺序求得。",
+        "和物理同步时先约定每个对象由谁更新。将世界姿势写回场景图前，要转换到正确的父节点空间。"
+      ],
+      "source": "gltf"
+    },
+    "Advanced_glTF/Skeletal_Compute_Skinning": {
+      "title": "蒙皮输出可以被多个渲染阶段消费",
+      "paragraphs": [
+        "顶点着色器里蒙皮能避免写临时顶点，计算蒙皮则可让阴影、主渲染或其他管线复用一份结果。",
+        "采用计算方案时，目标缓冲区需同时支持写入和后续读取，还要把 shader 写同步到实际的消费阶段。"
+      ],
+      "source": "syncExamples"
+    },
+    "Advanced_glTF/Tooling_Production_Pipeline": {
+      "title": "资产验证应覆盖语法和画面约定",
+      "paragraphs": [
+        "通过格式检查可以发现访问器越界、非法索引和缺失依赖。轴向、贴图通道和动画质量还需要有代表性的实物预览。",
+        "保留导出设置和小型参考场景，便于判断导出器升级后是数据变了，还是渲染路径变了。"
+      ],
+      "source": "gltf"
+    },
+    "Building_a_Simple_Engine": {
+      "title": "为什么引擎要集中追踪资源寿命",
+      "paragraphs": [
+        "交换链图像、设备内存和场景资产各有不同的生命周期。把“CPU 已经不需要”与“GPU 已经使用完”分别表示，引擎才能延迟回收在途资源。",
+        "可以给上传与渲染提交都分配完成标记，再按资源最后一次使用决定销毁时刻。"
+      ],
+      "source": "syncGuide"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics": {
+      "title": "如何比较渲染方案的 GPU 成本",
+      "paragraphs": [
+        "前向、延迟和局部读取在附件带宽、着色次数与灯光筛选上各有成本。计数器与捕获可以揭示时间主要花在外部内存、片元着色还是 CPU 提交。",
+        "把每个 pass 的输入输出写出来。容易被重复写回和读取的附件，是比较动态渲染局部读取与普通跨 pass 路径的起点。"
+      ],
+      "source": "layoutTransitions"
+    },
+    "Building_a_Simple_Engine/Appendix": {
+      "title": "引擎常量也要反映设备契约",
+      "paragraphs": [
+        "把对齐、数组容量和格式能力集中管理，能让代码显式区分算法常量与运行时查询值。",
+        "例如缓冲区每对象步长需要满足动态偏移的设备对齐，它可能比 CPU 结构体的自然大小大很多。"
+      ],
+      "source": "limits"
+    },
+    "Building_a_Simple_Engine/Camera_Transformations": {
+      "title": "坐标约定在哪里影响裁剪",
+      "paragraphs": [
+        "视图矩阵从世界转入相机空间，投影矩阵生成裁剪坐标，随后透视除法和 viewport 把结果映射到附件。Vulkan 默认裁剪深度范围与一些教程使用的数学约定不同。",
+        "若模型似乎倒置或被剔除，先确认投影的 Y 方向和管线的 frontFace，再检查深度清除值与比较方向。"
+      ],
+      "source": "prims"
+    },
+    "Building_a_Simple_Engine/Courses/Opacity_Micromaps": {
+      "title": "在遍历阶段提前分类透明度",
+      "paragraphs": [
+        "传统 alpha 测试需要在候选交点采样纹理或执行着色器。Opacity micromap 为三角形的细分区域预先记录透明度分类，硬件在支持时可提前处理已知区域。",
+        "未知分类仍可能触发原来的判断。应比较构建成本、额外内存和减少的候选着色，特别注意易变化的材质。"
+      ],
+      "source": "ray"
+    },
+    "Building_a_Simple_Engine/Engine_Architecture": {
+      "title": "组件系统和资源管理为何分层",
+      "paragraphs": [
+        "场景组件以对象为中心表达行为，GPU 工作更适合按 pass、材质和队列组织。渲染系统把前者聚合成后者，资源管理器负责共享与延迟释放。",
+        "不要由单个组件析构触发立即销毁仍在途的资源。可先移除它的逻辑引用，再按最近提交的完成值回收。"
+      ],
+      "source": "cmd"
+    },
+    "Building_a_Simple_Engine/GUI": {
+      "title": "界面部件怎样成为普通图形工作",
+      "paragraphs": [
+        "立即模式 GUI 每帧在 CPU 收集顶点、索引和裁剪矩形。Vulkan 后端通常用专门的混合状态，按绘制批次设置 scissor 并绑定纹理。",
+        "界面常接在主场景后。若要叠加到已有画面，应保留相应颜色内容并处理前一次写入到本次附件访问的依赖。"
+      ],
+      "source": "descriptors"
+    },
+    "Building_a_Simple_Engine/Lighting_Materials": {
+      "title": "光照、材质和颜色编码的边界",
+      "paragraphs": [
+        "光照通常在线性空间计算。sRGB 基色纹理读取时可经格式转换，粗糙度和金属度等参数则应保持数据值。",
+        "场景显得过亮时，检查导入、采样、着色和输出各处是否做了额外转换。用灰阶和标准材质更容易复现。"
+      ],
+      "source": "gltf"
+    },
+    "Building_a_Simple_Engine/Loading_Models": {
+      "title": "场景格式怎样映射为可提交的批次",
+      "paragraphs": [
+        "节点提供实例变换，primitive 提供几何属性与材质。GPU 可以在多 draw 之间共用几何数据，不同实例只更换变换或对象索引。",
+        "建立对象、材质和网格的独立编号后，可选择按材质排序或通过设备数组索引选择资源，再测量性能。"
+      ],
+      "source": "gltf"
+    },
+    "Building_a_Simple_Engine/Mobile_Development": {
+      "title": "Tile 中保留附件有何收益",
+      "paragraphs": [
+        "一部分移动 GPU 可以在片上处理某块屏幕区域的多个片元与附件。省去不必要的加载和写回通常比单纯减少几条 shader 指令更有价值。",
+        "检查颜色或深度结果是否被真正消费，再选择 load/store 操作。测试时分别记录带宽、帧时间和持续温度。"
+      ],
+      "source": "layoutTransitions"
+    },
+    "Building_a_Simple_Engine/Subsystems": {
+      "title": "音频、物理与呈现为何有不同时间步",
+      "paragraphs": [
+        "音频和物理各有时序要求，呈现又受显示刷新与 GPU 调度影响。用独立的固定或按需求更新节奏，可以避免一次长帧把所有模拟输入一并拖延。",
+        "渲染可在两个已完成物理状态间插值。若跨 CPU 和 GPU 交接计算结果，应明确追踪缓冲区归属和完成条件。"
+      ],
+      "source": "syncGuide"
+    },
+    "Building_a_Simple_Engine/Tooling": {
+      "title": "GPU 调试需要同时保存资源和时间线",
+      "paragraphs": [
+        "帧调试器擅长查看 draw 和附件，性能追踪擅长定位阻塞，验证层用来核对规范契约。每种工具揭示的证据范围不同。",
+        "持续集成可固定场景、版本和图像参照，真实设备测试再补充性能与排队行为。"
+      ],
+      "source": "validation"
+    },
+    "ML_Inference": {
+      "title": "推理可视为设备上的数据流图",
+      "paragraphs": [
+        "一次推理由权重、输入和一组计算组成，可按张量的生产和消费关系安排 dispatch。许多模型的主要成本来自搬运中间张量。",
+        "在端到端时间中分开计量上传、计算、等待和读回。对图形已有 GPU 数据的应用，省掉一次往返可能比缩短单一算子更重要。"
+      ],
+      "source": "compute"
+    },
+    "ML_Inference/Advanced_Topics": {
+      "title": "量化必须连同精度和内存成本评估",
+      "paragraphs": [
+        "低精度可减少权重和激活的带宽，并利用设备支持的专用运算。解量化、填充和布局转换会增加开销。",
+        "按目标硬件查询可用矩阵组合，并比较端到端时间、输出误差和峰值内存。"
+      ],
+      "source": "coop"
+    },
+    "ML_Inference/Building_the_Inference_Engine": {
+      "title": "图和缓冲区生命周期能一起规划",
+      "paragraphs": [
+        "解析模型后，张量的生产者和最后消费者可以用于规划缓冲区复用。重量参数与临时激活也可分配在适合各自访问方式的位置。",
+        "复用中间空间时，确保前次读写已由适当依赖结束，并核对对齐、类型与张量 stride。"
+      ],
+      "source": "memory"
+    },
+    "ML_Inference/Debugging_and_Performance": {
+      "title": "数值正确性和 GPU 性能要分别量化",
+      "paragraphs": [
+        "调度、边界或内存错误有时只影响张量的一部分，输出看似合理仍可能出现误差。CPU 参考结果可以给每个算子提供对照。",
+        "固定种子和小输入，逐层比较数值；随后用时间戳分别测量派发、复制和等待。"
+      ],
+      "source": "compute"
+    },
+    "ML_Inference/Desktop_Applications": {
+      "title": "在同一设备上让渲染和推理交接",
+      "paragraphs": [
+        "相机或渲染器产生的图像，可以直接供计算预处理或推理读取，前提是格式、内存与所有权满足双方约定。",
+        "把相机帧、计算结果和展示帧各自入队。实时应用要控制旧结果留在队列中的时间，端到端延迟往往比单次推理时间更重要。"
+      ],
+      "source": "syncExamples"
+    },
+    "ML_Inference/Embedded_Applications": {
+      "title": "减少数据往返与控制持续负载",
+      "paragraphs": [
+        "嵌入式系统的内存、功耗和温度预算紧。导入设备原生相机缓冲区有机会避免复制，但双方须满足外部内存及同步条件。",
+        "验证整条采集、处理、显示路径的延迟与带宽，记录热稳定后能维持的吞吐。"
+      ],
+      "source": "memory"
+    },
+    "ML_Inference/ML_Inference_Pipeline": {
+      "title": "张量布局为何影响普通数学运算",
+      "paragraphs": [
+        "卷积和矩阵乘法处理邻近数据时，张量的 stride 决定 GPU 线程是否能以接近的地址访问内存。维度含义相同也可以有不同存储布局。",
+        "模型转换时记录 dtype、维度顺序和归一化方式，再以已知输入检验推理结果。"
+      ],
+      "source": "compute"
+    },
+    "ML_Inference/Third_Party_Libraries": {
+      "title": "互操作要同时考虑格式与所有权",
+      "paragraphs": [
+        "两个库使用同一个物理 GPU 时，仍可能有不同的内存上下文和同步规则。只有双方明确支持的接口和句柄类型才能用来交接资源。",
+        "核对对端是否接管释放、从哪个队列开始访问、完成信号由谁提供。将互操作失败作为单独的测试情形。"
+      ],
+      "source": "memory"
+    },
+    "ML_Inference/Vulkan_Compute_for_ML": {
+      "title": "从算子边界决定派发与依赖",
+      "paragraphs": [
+        "逐元素算子可按元素并行，矩阵操作常需要重复利用输入块。选择计算着色器和工作组时，要同时考虑访存和算术量。",
+        "若两个算子分开派发且共享张量，写后读需要依赖。若融合成一个着色器，仍要对任务划分与组内通信做正确性检查。"
+      ],
+      "source": "syncExamples"
+    },
+    "Synchronization": {
+      "title": "同步描述的是谁等谁、什么数据可见",
+      "paragraphs": [
+        "命令的录制顺序或提交顺序不能单独表达所有内存依赖。Vulkan 用执行范围及访问范围描述生产者和消费者，并定义写入何时可用、对谁可见。",
+        "从一对真实访问开始选掩码，再考虑优化。颜色附件写到采样读、计算写到间接读各需要不同阶段。"
+      ],
+      "source": "syncSpec"
+    },
+    "Synchronization/Anatomy_of_a_Dependency": {
+      "title": "执行先后和可见性解决两类问题",
+      "paragraphs": [
+        "执行依赖限制指定范围的先后；内存依赖还让有关写入对指定访问可见。即使先写方已经停止执行，消费者仍需正确的可见性保证。",
+        "写后读通常两项都需要。读后写如果只需要防止改写还在读取的数据，执行依赖就可能足够。"
+      ],
+      "source": "syncSpec"
+    },
+    "Synchronization/Async_Compute_Overlap": {
+      "title": "异步收益来自实际空闲资源",
+      "paragraphs": [
+        "计算和图形共享的执行单元或带宽越多，重叠时越可能互相拖慢。将工作送往另一队列只表达独立调度的机会。",
+        "用单队列作对照，对比时间线上的真正重叠和最终帧时间。避免把等待挪到其他队列后误判成加速。"
+      ],
+      "source": "syncGuide"
+    },
+    "Synchronization/Dynamic_Rendering_Sync": {
+      "title": "附件读取要表达真实的生产者",
+      "paragraphs": [
+        "动态渲染省去预先创建的 render pass 对象，附件的布局和使用间依赖仍由应用描述。局部读取还有对应的布局、特性和屏障条件。",
+        "先区分当前渲染内的局部读取和后续 pass 的普通采样，再选相应的 attachment 和 dependency 参数。"
+      ],
+      "source": "renderpass"
+    },
+    "Synchronization/Frame_in_Flight": {
+      "title": "一帧的完成值可作为资源回收边界",
+      "paragraphs": [
+        "命令池、每帧 descriptor set 和上传切片通常可以绑定帧槽一起回收。交换链的呈现与图形提交完成时刻可能不同。",
+        "在资源上记录最后使用的提交或图像，并在其真实完成条件变为已完成时复用对应内存。"
+      ],
+      "source": "swapReuse"
+    },
+    "Synchronization/Host_Image_Copies_Memory_Sync": {
+      "title": "主机可访问不代表可随时访问",
+      "paragraphs": [
+        "映射内存可能需要 flush 或 invalidate，保证合适的缓存可见性；同步还要防止 CPU 写与 GPU 读取同时发生。",
+        "使用主机图像复制时，先确认格式与图像布局要求，并在设备与主机访问间建立规范要求的顺序。"
+      ],
+      "source": "memory"
+    },
+    "Synchronization/Pipeline_Barriers_Transitions": {
+      "title": "图像屏障为什么要指定子资源",
+      "paragraphs": [
+        "一张图像可能同时有正在生成的 mip、已经可采样的 mip 和多个数组层。图像屏障可对实际发生依赖的子资源描述访问、layout 和队列族。",
+        "跨队列族移动独占资源时，核对 release、acquire 及连接它们的提交依赖，三者与图像范围应相符。"
+      ],
+      "source": "syncExamples"
+    },
+    "Synchronization/Profiling_Optimization": {
+      "title": "屏障效率取决于阻塞范围",
+      "paragraphs": [
+        "过宽的阶段或资源范围可能暂停本可独立工作的命令。先保证同步正确，再分析生产者写在哪儿、读取最早出现在哪儿。",
+        "可将同一点的若干屏障一起提交，前提是保留原有依赖范围。用时间线对比优化前后有无减少等待。"
+      ],
+      "source": "syncExamples"
+    },
+    "Synchronization/Synchronization_Validation": {
+      "title": "从 Hazard 反查两次冲突访问",
+      "paragraphs": [
+        "同步验证可以根据已跟踪的命令和资源访问识别冲突。报告里的先前访问与当前访问，往往比单看报错命令更重要。",
+        "先核对图像子资源或缓冲区偏移，再确认屏障源与目标覆盖两次实际访问。"
+      ],
+      "source": "validation"
+    },
+    "Synchronization/Timeline_Semaphores": {
+      "title": "用单调值表示多个提交的完成进度",
+      "paragraphs": [
+        "时间线信号量把多个事件表示为递增值，用一个对象就可以等待不同提交的完成点，适合阶段化调度和资源回收。",
+        "等待可早于相应的信号提交，但提交图仍要有可以推进的路径。等待值永远达不到或构成环时，队列可能停住。"
+      ],
+      "source": "syncSpec"
+    },
+    "Synchronization/Transfer_Queues_Streaming": {
+      "title": "异步上传需要两条回收条件",
+      "paragraphs": [
+        "传输完成后，暂存切片可在相应使用结束后回收；目标资源则要等下游最后一次采样或读取完成才可以覆盖。",
+        "用一条完成条件管理暂存池，另外标记资源何时可用于绘制。独占资源跨队列族时还要处理所有权。"
+      ],
+      "source": "syncExamples"
+    },
+    "OpenXR_Vulkan_Spatial_Computing": {
+      "title": "应用渲染和运行时合成各有期限",
+      "paragraphs": [
+        "XR 运行时安排预测显示时间、图像取得和最终合成。Vulkan 应用负责在运行时允许的窗口内完成图像写入。",
+        "性能统计可分开记录应用渲染与合成时序。一个帧率数字很难看出是渲染超时，还是提交与显示的相位出了问题。"
+      ],
+      "source": "openxr"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/02_OpenXR_Vulkan_Handshake": {
+      "title": "运行时为何参与 Vulkan 设备选择",
+      "paragraphs": [
+        "XR 合成器需要使用可交换、可读的 GPU 图像。应用从 XR 运行时取得图形要求与适用的 Vulkan 物理设备，能避免把图像渲染在合成器无法直接访问的适配器上。",
+        "同时检查运行时图形要求与应用的 feature 需求。设备选择由互操作约束缩小范围，所需功能仍要逐项确认。"
+      ],
+      "source": "openxr"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/03_Runtime_Owned_Swapchains": {
+      "title": "图像所有者和当前使用者可以不同",
+      "paragraphs": [
+        "运行时管理交换链图像，应用只在 acquire 与 wait 后取得使用权，完成对应的 Vulkan 工作提交后按绑定规则 release。",
+        "应用可创建并管理自己的图像视图，但底层图像归运行时。跟踪视图销毁、提交完成与交换链重建之间的顺序。"
+      ],
+      "source": "openxr"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/04_Dynamic_Rendering": {
+      "title": "空间视图如何映射到附件",
+      "paragraphs": [
+        "动态渲染在录制时接收视图，适合运行时每帧返回的图像。当使用图像数组和 multiview 时，视图掩码定义渲染参与的层。",
+        "即便两眼共享若干绘制命令，也要为每眼提供正确的变换与有效渲染区域，并核对附件格式和 layer 范围。"
+      ],
+      "source": "renderpass"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/05_Predictive_Frame_Loop": {
+      "title": "为什么姿态查询要使用预测显示时间",
+      "paragraphs": [
+        "应用开始渲染时，头部还会在实际显示前继续移动。运行时提供预测时间，应用可用统一的时间点定位各视图，再把相符的图层交给合成。",
+        "设备更快并不能消除错误的时间戳。检查定位所用时间、帧提交时间和运行时要求是否一致。"
+      ],
+      "source": "openxr"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/06_Late_Latching": {
+      "title": "姿态更新越晚，越需要精确约束内存访问",
+      "paragraphs": [
+        "在录制完成后尽量晚地更新姿态数据能缩短采样到显示的差距，但 CPU 可写窗口必须在 GPU 的相应读取之前。",
+        "将姿态放入有独立生存期的每帧切片，并核对提交时序与非 coherent 映射要求。"
+      ],
+      "source": "syncSpec"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/07_Action_Spaces_Input": {
+      "title": "为什么输入动作要与坐标空间分开",
+      "paragraphs": [
+        "Action 表达应用要执行的操作，space 表达追踪姿态相对于什么参考系。运行时可把同一动作映射到不同控制器，并在选择的空间报告姿态。",
+        "抓取物体时常需要将控制器姿态转换到与场景一致的基准空间，同时尊重定位结果的有效性标志。"
+      ],
+      "source": "openxr"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/08_Slang_Spatial_Shaders": {
+      "title": "多视图共享绘制状态，各用各的矩阵",
+      "paragraphs": [
+        "启用 multiview 后，shader 可根据视图索引选取相应矩阵。命令和一些状态可共用，但每眼仍有自己的投影、视区和片元工作量。",
+        "用明显不同的调试颜色或矩阵检查索引是否正确，再评估 multiview 对 CPU 提交与 GPU 的实际收益。"
+      ],
+      "source": "shaders"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/09_Quad_Views_Foveated": {
+      "title": "把清晰度预算分配给不同视区",
+      "paragraphs": [
+        "四视图方案用较低密度的宽视图与较高密度的重点视图组合画面。分开的视图允许合成阶段根据运行时约定对齐和混合。",
+        "增加视图会带来额外工作。调试时同时检查边界接合、各视图的像素预算和运行时扩展支持。"
+      ],
+      "source": "openxr"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/10_Variable_Rate_Shading": {
+      "title": "着色频率和附件分辨率可以独立",
+      "paragraphs": [
+        "片元着色率功能可以让多个像素共享一次着色结果，并继续使用目标附件来表示最终覆盖。支持的粒度和组合方式由设备报告。",
+        "以注视点降低外围代价时，要同时看显著边缘、UI 可读性以及 gaze 延迟。观测结果依赖目标 GPU 与运行时。"
+      ],
+      "source": "fragRate"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/11_Canted_Displays": {
+      "title": "每眼视锥为何可能不对称",
+      "paragraphs": [
+        "倾斜显示面板意味着两眼观察的方向及可见范围并非简单平移。运行时提供各眼独立姿态和 FOV，以容纳光学几何。",
+        "用返回的 FOV 构造非对称投影，并分别核对裁剪。共享数据结构时仍应保留每个视图的参数。"
+      ],
+      "source": "openxr"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/12_CAVE_Architecture": {
+      "title": "多投影面需要同时对齐空间与帧时序",
+      "paragraphs": [
+        "同一观察位置面向不同屏幕时，每面应构造自己的投影。相邻边缘除了几何匹配，还要呈现同一时刻的场景状态。",
+        "可用跨墙网格定位几何误差，用快速运动图案观察帧错位，分别检查标定与显示同步。"
+      ],
+      "source": "openxr"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/13_Warp_and_Blend": {
+      "title": "几何校正与亮度衔接是两步",
+      "paragraphs": [
+        "Warp 把纹理坐标映射到实际投影表面，blend 让重叠区域亮度平滑交接。两步分别受采样、颜色空间和硬件校准影响。",
+        "先用网格调形状，再用灰阶调亮度。测试尺寸变化时也要确认中间图像布局和最终采样区域。"
+      ],
+      "source": "samplers"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/14_LightField_Theory": {
+      "title": "多视图性能受数据布局和带宽限制",
+      "paragraphs": [
+        "光场要表示空间位置与观察方向之间的变化。用数组图像组织视图可共享格式与尺寸契约，但每个视图仍消耗存储和写入带宽。",
+        "按消费者需要的方向密度选择视图数，先比较吞吐和视角变化的质量，再调整层结构。"
+      ],
+      "source": "resources"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/15_Plenoptic_Synthesis": {
+      "title": "从近邻视图插值会遇到遮挡空洞",
+      "paragraphs": [
+        "新视角可能露出邻近输入视角均未记录的区域，只做颜色插值容易产生重影。利用深度重投影或少量求交可以补充可见性信息。",
+        "先用具有前后景遮挡的场景比较空洞范围，再决定增加源视图、完善深度，还是提高求交预算。"
+      ],
+      "source": "ray"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/16_Scene_Understanding": {
+      "title": "零拷贝仍需要资源交接",
+      "paragraphs": [
+        "把环境深度或网格直接交给 Vulkan，可以减少主机往返。双方仍须协商格式、内存句柄类型、所有权和访问顺序。",
+        "核对资源属于哪一帧、当前所处坐标空间，以及什么时候允许运行时再次写入。"
+      ],
+      "source": "memory"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/17_ML_Inference_Spatial": {
+      "title": "设备上推理需要在帧预算内消费结果",
+      "paragraphs": [
+        "计算可直接在 GPU 上读取空间数据并生成细化结果，避免 CPU 读回。计算、图形和合成却可能争夺相同带宽或截止时间。",
+        "测量采集到使用的端到端时间。结果晚到时可保留上一份有效结果，并用正确的采集姿态解释它。"
+      ],
+      "source": "compute"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/18_Semantic_Occlusion": {
+      "title": "分割掩码为什么不能直接当深度",
+      "paragraphs": [
+        "语义掩码提供像素分类，深度与姿态用于把该像素对应到渲染空间。旧掩码或错误对齐会在头动时出现轮廓跳动。",
+        "验证测试应包含快速移动与前景物体边缘，分别检查坐标重投影、同步与掩码质量。"
+      ],
+      "source": "openxr"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/19_Platform_Divergence": {
+      "title": "跨设备路径应按能力与预算选择",
+      "paragraphs": [
+        "桌面设备与移动设备可能具有不同的合成扩展、内存架构和热预算。运行时开放的功能也需要与 Vulkan 设备特性核对。",
+        "为缺少可变着色率或高分辨率视图的设备保留可运行路径，并在持续负载下检查帧期限。"
+      ],
+      "source": "devices"
+    },
+    "OpenXR_Vulkan_Spatial_Computing/20_Spatial_Diagnostics_CI_CD": {
+      "title": "XR 回归需要记录姿态和预测时间",
+      "paragraphs": [
+        "同一场景在不同姿态、FOV 和显示时间下会产生不同结果。可复现诊断必须保留渲染输入与帧时序。",
+        "用固定输入验证投影和合成数据，用真实设备验证漂移、时延及帧间稳定性。"
+      ],
+      "source": "openxr"
+    },
+    "courses/18_Ray_tracing": {
+      "title": "将几何可见性查询嵌入已有着色阶段",
+      "paragraphs": [
+        "Ray query 可以在着色器中遍历加速结构并按需检查候选交点。这样阴影或反射可接入已有图形或计算工作，而仍需要准备加速结构与相关同步。",
+        "用静态场景测试光线结果，再引入实例更新和透明候选。分别测量构建、求交和候选判断的代价。"
+      ],
+      "source": "ray"
+    },
+    "courses/18_Ray_tracing/02_Acceleration_structures": {
+      "title": "构建几何与遍历需要不同输入",
+      "paragraphs": [
+        "构建过程读取顶点与索引、写加速结构，并使用短期 scratch 空间。遍历则长期读取已完成的结构。",
+        "为 scratch 和最终结构分别追踪最后一次使用。在构建后建立对实际 ray query 阶段的内存依赖。"
+      ],
+      "source": "ray"
+    },
+    "courses/18_Ray_tracing/03_Ray_query_shadows": {
+      "title": "阴影只需要查询光路是否被挡住",
+      "paragraphs": [
+        "阴影查询关注从表面到光源间有无遮挡。有限光源距离可作为查询上限，避免光源之后的几何错误遮挡。",
+        "通过合适的起点偏移或最小距离控制自相交，并在透明度需要参与时保留候选判断。"
+      ],
+      "source": "ray"
+    },
+    "courses/18_Ray_tracing/04_TLAS_animation": {
+      "title": "实例位姿变化时为何优先考虑 TLAS",
+      "paragraphs": [
+        "刚体运动改变实例变换，底层三角形可继续复用原来的 BLAS。TLAS 更新是否可用取决于构建标志和更新约束。",
+        "测量更新与重建对构建和遍历时间的影响，并避免 CPU 或下一帧覆盖当前正在遍历的结构。"
+      ],
+      "source": "ray"
+    },
+    "courses/18_Ray_tracing/05_Shadow_transparency": {
+      "title": "候选交点与有效遮挡的区别",
+      "paragraphs": [
+        "几何求交只能确认光线触及三角形。对于带透明纹理的材质，还需读取和判断候选交点处的 alpha。",
+        "大量候选材质读取会增加随机访存。为完全不透明的几何保留直接判断路径，并对需要 alpha 的对象测试。"
+      ],
+      "source": "ray"
+    },
+    "courses/18_Ray_tracing/06_Reflections": {
+      "title": "射线能找交点，交点材质仍要着色",
+      "paragraphs": [
+        "反射查询返回几何交点，后续着色仍要恢复实例、属性与材质。由于射线沿不同方向行进，访问通常比屏幕相邻像素更分散。",
+        "测试时区分遍历成本和命中后材质读取成本。限制距离、简化材质或调整反射分辨率应分别测量。"
+      ],
+      "source": "ray"
+    },
+    "courses/siggraph2026_vk_tutorial": {
+      "title": "现代示例依然依赖设备能力协商",
+      "paragraphs": [
+        "教程把动态渲染、同步 API 与着色语言组织成较新的开发流程。实际设备仍可能限制扩展、格式、采样数和队列功能。",
+        "先列出示例使用的能力与资源交接，再决定是升级目标基线，还是为旧设备准备后备路径。"
+      ],
+      "source": "guide"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Rendering_Pipeline_Overview": {
+      "title": "渲染顺序可以从资源依赖推导",
+      "paragraphs": [
+        "视图、阴影、主颜色和后处理既有算法顺序，也有图像与缓冲区的消费关系。同一结果被多处读取时，可以从集中记录推导多个消费者。",
+        "在 pass 定义中记录用途和是否保留内容，再根据实际执行阶段生成依赖。"
+      ],
+      "source": "syncExamples"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Forward_ForwardPlus_Deferred": {
+      "title": "前向与延迟的取舍落在灯光次数和附件流量",
+      "paragraphs": [
+        "前向直接在物体着色时计算灯光，延迟方法先记录材质信息，Forward+ 则为区域筛选灯光。它们分别改变片元着色量、临时存储和读写流量。",
+        "对照测试应保持灯光和画质一致，再比较 CPU 提交、计算时间及内存带宽。"
+      ],
+      "source": "layoutTransitions"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/ForwardPlus_Rendering": {
+      "title": "灯光列表把许多重复判断移出着色阶段",
+      "paragraphs": [
+        "先按屏幕 tile 或空间 cluster 构建灯光列表，片元着色器就可只遍历可能影响当前区域的灯光。列表越短，收益越明显，但构建也消耗计算和内存。",
+        "预留极端场景的容量与溢出策略，并将计算写入同步到实际读列表的 shader 阶段。"
+      ],
+      "source": "syncExamples"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Culling": {
+      "title": "剔除发生得越早，省下的工作越多",
+      "paragraphs": [
+        "面剔除发生在图形管线中，对未提交的物体则可以更早利用包围体进行粗剔除。GPU 生成间接参数时，减少的是后续绘制和 CPU 读回。",
+        "边界体必须包住真实模型。用快速移动镜头测试遮挡与边缘，防止近似算法剔除实际可见物体。"
+      ],
+      "source": "prims"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Mipmaps_and_LOD": {
+      "title": "纹理 LOD 与网格 LOD 减少不同负载",
+      "paragraphs": [
+        "纹理 LOD 降低采样频率和纹理工作集，网格 LOD 减少顶点和三角形数量。同一物体可以独立选择两者。",
+        "用屏幕投影尺寸或误差阈值切换网格，用适当的过滤器采样纹理。观察边界跳变或闪烁，再调整策略。"
+      ],
+      "source": "samplers"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Push_Constants_Per_Object": {
+      "title": "为什么少量逐绘制参数适合推送常量",
+      "paragraphs": [
+        "Push constants 将小块值直接随命令记录，常用来传对象编号或小型参数。它们的范围和阶段属于 pipeline layout，并受设备大小限制。",
+        "对象数据较大时可推送索引，让 shader 在缓冲区读取完整记录。比较命令大小和资源绑定开销。"
+      ],
+      "source": "descriptors"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Synchronization_and_Streaming": {
+      "title": "上传完成和资产可以回收是两件事",
+      "paragraphs": [
+        "传输结束说明暂存切片可在最后一次传输使用后复用，目标图像可能刚开始被多个渲染提交读取。",
+        "为环形暂存空间记录传输完成值，为资产记录最后消费者的完成值，避免回收时阻塞所有队列。"
+      ],
+      "source": "syncExamples"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Synchronization_2_Frame_Pacing": {
+      "title": "低延迟需要同时限制排队深度",
+      "paragraphs": [
+        "GPU 利用率高也可能有多帧排队，输入在显示时就会更老。帧槽数量与呈现模式共同影响这一时序。",
+        "结合 CPU 等待、GPU 完成与显示刷新时间来观察长帧，同时区分帧槽复用和交换链图像复用。"
+      ],
+      "source": "swapReuse"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Descriptor_Indexing_UpdateAfterBind": {
+      "title": "更新描述符并不延长被引用资源的寿命",
+      "paragraphs": [
+        "Update-after-bind 可在相应 feature、布局和池标志允许时放宽更新时机。哪些绑定可以更新、是否可能被执行中的命令读取，仍受对应规则约束。",
+        "维护资源槽位的分配与延迟回收，在旧提交结束前保留它可能访问的资源。"
+      ],
+      "source": "descriptors"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Separate_Image_Sampler_Descriptors": {
+      "title": "图像和采样器独立绑定适合复用组合",
+      "paragraphs": [
+        "许多材质会用不同图像但共享少量过滤方式。分别绑定能重用采样器并允许程序独立选择两者，组合绑定则便于把常用对视为一个接口。",
+        "用实际材质统计组合数和绑定变更次数，再选择布局；需要动态或非一致索引时还要查询特性。"
+      ],
+      "source": "descriptors"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Shader_Tile_Image": {
+      "title": "片上附件访问的适用范围",
+      "paragraphs": [
+        "支持相应功能的实现可让片元着色器读取局部附件数据，避免为某些按像素操作先写回再采样。访问模式受附件、样本与扩展规则约束。",
+        "需要读取邻近像素或任意坐标时，应重新确认局部访问的适用性，并和常规采样的成本比较。"
+      ],
+      "source": "renderpass"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/GLTF_Animation": {
+      "title": "资产中的关键帧有各自插值规则",
+      "paragraphs": [
+        "动画通道通过目标节点和属性更新局部状态。不同通道可以有不同的关键帧时间和插值方式，骨骼层级在取样后合成。",
+        "旋转与位移应用各自的插值规则，并验证循环边界与四元数归一化。"
+      ],
+      "source": "gltf"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Planar_Reflections": {
+      "title": "镜面视图会改变手性和裁剪条件",
+      "paragraphs": [
+        "平面镜可以通过反射相机绘制到离屏图像，再把它合成到主场景。反射变换可能翻转绕序，镜面背后的物体还需要正确裁剪。",
+        "分开调试反射 pass 的裁剪和最终采样坐标，并在合成前同步颜色附件写入。"
+      ],
+      "source": "prims"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Ray_Query_Rendering": {
+      "title": "在普通着色流程中按需做几何查询",
+      "paragraphs": [
+        "Ray query 可加入现有 shader 以测试遮挡或查找交点。片元着色与光线查询可能共享运行资源，对同类材质统一查询路径有利于降低发散。",
+        "先在少量材质启用它，分别测量加速结构更新与 shader 执行，再决定查询预算。"
+      ],
+      "source": "ray"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Ray_Query_Reflections_and_Transparency": {
+      "title": "透明材质使候选交点更昂贵",
+      "paragraphs": [
+        "不透明表面可能在找到有效遮挡后结束查询，透明表面则可能要读取材质、评估多个候选并继续遍历。反射方向越不一致，访问越分散。",
+        "分别测量不透明和透明场景，用遮罩与距离限制跳过确实无关的几何。"
+      ],
+      "source": "ray"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Dynamic_Rendering_Local_Read": {
+      "title": "同像素读取可以省去一次附件往返",
+      "paragraphs": [
+        "动态渲染的局部读取功能允许着色器按片元位置读取渲染内的附件内容。部分 GPU 可以保留片上数据，避免中间结果落到外部内存。",
+        "检查特性、图像布局和依赖范围，并用普通后处理采样路径做兼容与性能对照。"
+      ],
+      "source": "renderpass"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Robustness2": {
+      "title": "越界行为需要明确的功能契约",
+      "paragraphs": [
+        "额外的 robustness 功能为某些无效资源访问规定结果，能提高异常输入的可诊断性。不同访问类型和启用方式有各自规则。",
+        "在测试中保留显式边界检查与验证，用实际设备测量鲁棒性设置对访问路径的影响。"
+      ],
+      "source": "devices"
+    },
+    "Building_a_Simple_Engine/Advanced_Topics/Direct_To_Display": {
+      "title": "直接呈现把控制权移到显示平面",
+      "paragraphs": [
+        "在支持的系统中，显示目标可经显示扩展直接创建 surface，应用可查询模式和平面能力。是否能取得平面与平台和驱动有关。",
+        "排障时分别检查通用图形能力与该显示目标的占用、格式和模式支持。"
+      ],
+      "source": "wsi"
+    },
+    "courses/18_Ray_tracing/01_Dynamic_rendering": {
+      "title": "在普通渲染目标中消费光线查询结果",
+      "paragraphs": [
+        "动态渲染描述写入哪张图像、如何开始和结束附件访问，片元着色器中的 ray query 则访问加速结构。两者分别约束渲染目标和几何查询。",
+        "核对附件格式兼容，同时为加速结构构建结束到着色器读取建立依赖。"
+      ],
+      "source": "renderpass"
+    }
+  }
+}

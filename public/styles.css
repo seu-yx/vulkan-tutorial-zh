@@ -96,3 +96,29 @@ body.sidebar-resizing main,body.sidebar-resizing .sidebar{transition:none}
     filter: invert(1);
   }
 }
+
+.knowledge-notes {
+  margin-top: 2rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent-soft);
+  line-height: 1.75;
+}
+:root[data-mode=en] .knowledge-notes { display: none; }
+.knowledge-notes summary {
+  padding: .75rem 1rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.knowledge-notes summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.knowledge-notes-body {
+  padding: 0 1rem 1rem;
+  overflow-wrap: anywhere;
+}
+.knowledge-notes-body p { margin: .35rem 0 .8rem; }
+.knowledge-notes-body p:last-child { margin-bottom: 0; }
+.knowledge-notes-body a { text-decoration: underline; }
