@@ -113,3 +113,7 @@ Copilot 按章节顺序对照英文和当前译文。对于有标注术语的段
 ## 反馈与许可
 
 翻译问题请提供章节链接、英文原文、现有译文和建议译文。阅读器和构建工具采用仓库的 [MIT 许可](LICENSE)。教程译文、扩展与素材沿用对应上游许可，参见 [第三方内容说明](THIRD_PARTY_NOTICES.md)、[上游许可](LICENSES/UPSTREAM-LICENSE.txt)和各章原始版权声明。Vulkan 是 Khronos 的注册商标。本项目与 Khronos 无官方隶属关系。
+
+## 知识补充
+
+章末知识补充由阅读器独立加载 `public/knowledge-notes.json`，在中文和中英对照模式下显示。编辑 `notes` 时，以页面 ID 添加逐页内容，或以目录路径添加专题共用内容。阅读器优先使用最具体的条目，未匹配的页面会省略补充区。每条包含 `title`、`paragraphs` 和指向 `sources` 中官方资料的 `source`。段落内用反引号标记 API 名称。
