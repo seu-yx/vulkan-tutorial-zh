@@ -901,6 +901,8 @@
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
     "1c129627b8a7e3f4eeba7acbbd4b96a39507bd557607ed9997f3b077488c8249",
     "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397",
+    "2676af5a6c88b7540ae6837f946ee7c3b29526e817690e3b2b76daea38d7999c",
+    "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
@@ -915,6 +917,7 @@
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
+    "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
     "819fe254dcc9702d8dbbc00c1a51fd18c4fa6ce06c8b25ac27bb51cc35c7b58e",
@@ -924,9 +927,11 @@
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
+    "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
     "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
+    "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
@@ -1000,10 +1005,8 @@
     "25ac583a689cdd82fb13590d9b6509c65d4a97e0828917190c6bc448d39e7e48",
     "25f3a3341a181186893ba5fd816f24a4b21093eb8fa7304139f975fe5cc7a642",
     "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562",
-    "2676af5a6c88b7540ae6837f946ee7c3b29526e817690e3b2b76daea38d7999c",
     "26d54878fdd85946dbaf04b103bf57d5d581c4d5f01cc1364dd7688ec28d19c3",
     "27bd7750523ec22c78f682bed631a33f4d1651d60095b9e678737c3c197250ef",
-    "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
     "2baac01f0264451fdb23de9fa38876571cae4b24e2162100f47608d4d5f8d3d3",
     "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021",
     "2cf0e2685895ede27852152956e475f7cbd7db3c6f4139714c1516104aef2a5a",
@@ -1113,7 +1116,6 @@
     "6eb62fd78635274965adb9ab71287aa7bbe121a90f148815ac26564649f30fcb",
     "706ce5cbbf0cf1b86d1f9b7d73c3c820a7aa23e62851a0a005cb9cfb91f4403f",
     "707a228f2f160cc8e78866eee60c6af43fc10f67e669cdb07a48e28e1f4ba57f",
-    "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7",
     "710dd74ac5d367c61bd02bc617bfbb86a44712c0a3d4a3c220f138096a6cb540",
     "71b77c63bbdba996d7fcdf48e0664df7b7acd6ff9d7ede997029a323ee48b4bf",
     "71bba085a98881c7ed15bd01c5743b410e1532f613f8cc02c84492d0d6425c72",
@@ -1193,7 +1195,6 @@
     "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
     "a5cdbc8ad4e6ec89a1411e52202353dbc241d3cd48fb9da35c8a82028424e14d",
     "a62fba85fb9e24773daea2d0688584fbeb92c5041713810d02afab8ab297fec0",
-    "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
     "a6f65f9b30746ddcc560da748b6045d639855da60657cf9df449b15cfabe8372",
     "a7201bff025dc3c03710441f707b23e235ebbaac5c4ec8dab595c451419b464c",
     "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d",
@@ -1216,7 +1217,6 @@
     "b0416a8d0974a548933fd3466a2bf538940dfdc6490fc774a9da0d32f3ca7632",
     "b1779af75c95d5a0e6c2c657ecb48875fbb38ae401cce7315bb5b163009a958e",
     "b1a023bb9f3ee67d3af8fc03d8a5e1ecb481ae22823aec07a93bf3b50fec40d6",
-    "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
     "b2155645ce167e3406fa578cec00c87e41cb85dc8afb0639e16b8ed3b54e2ec7",
     "b257d64793755157335d5795a193056e18dc039853cf0c58e239d702ed26adf9",
     "b425babd3a9f749d7c392b275857f7da8feb39e3050c48dd0fc959c80950f98e",
@@ -1587,6 +1587,35 @@
         "english_terms": "需要注意的一件事是，command buffer 提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite synchronization。由于 transitionImageLayout 函数仅使用单个命令执行 command buffer，因此如果您在 layout transition 中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式 synchronization 并将 srcAccessMask 设置为 0 。如果你想明确或不明确的话，这取决于你，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。"
       }
     ],
+    "2676af5a6c88b7540ae6837f946ee7c3b29526e817690e3b2b76daea38d7999c": [
+      {
+        "cache_key": "b7485715cb3055cdf9a02a0a82eb9af21c2f78dbe68f7fcb4c70063699056bd7",
+        "reason": "Reflections 在本章语境中指反射效果，不是“反思”；导航标题译为“反思”会误导。",
+        "status": "needs_review",
+        "english": "Previous: Reflections",
+        "current": "上一篇： 反思",
+        "proposed": "上一篇：反射"
+      }
+    ],
+    "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f": [
+      {
+        "cache_key": "28ea4ef83730e332b36e8dd79ae3483bc3e0bcc1b40c00db9797516b7a53ce35",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Note how it requires the normal direction ( N ). This is because reflections are a function of the surface normal and the view direction V . The reflection direction R is calculated easily with the built-in reflect() function:",
+        "current": "请注意它如何需要法线方向 (N)。这是因为反射是表面法线和观察方向 V 的函数。使用内置的 reflect() 函数可以轻松计算反射方向 R：",
+        "proposed": "请注意它需要法线方向 (N)。这是因为反射方向取决于表面法线和观察方向 V。使用内置的 reflect() 函数可以轻松计算反射方向 R：",
+        "english_terms": "请注意它如何需要法线方向 (N)。这是因为反射是 surface 法线和观察方向 V 的函数。使用内置的 reflect() 函数可以轻松计算反射方向 R："
+      },
+      {
+        "cache_key": "32f4f65f31462c2ec0fff58e074d834f54bb01bdb9c6e7ef2fc4135547b3191d",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "As an exercise, you could extend this function to sample a skybox if the ray misses all the geometry in the scene and there is no committed triangle hit.",
+        "current": "作为练习，如果光线错过场景中的所有几何体并且没有提交的三角形命中，您可以扩展此函数以对天空盒进行采样。",
+        "proposed": "作为练习，如果光线未命中场景中的所有几何体并且没有提交的三角形命中，您可以扩展此函数以对天空盒进行采样。"
+      }
+    ],
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e": [
       {
         "cache_key": "1a5b00a25548edcba30e674b847518d1422eef4d4afea7a568a8e53d737dfae2",
@@ -1954,6 +1983,26 @@
         "english_terms": "updateUniformBuffer 函数将从一些逻辑开始，计算自 rendering 开始以来以浮点精度表示的时间（以秒为单位）。"
       }
     ],
+    "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7": [
+      {
+        "cache_key": "cea3d9d85b4635278d30d28ce10b99f6e5780b8955c23864e90cb19a24180111",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Finally, we can issue the command to rebuild the TLAS. A main change is required here though, regarding synchronization. Since we are calling updateTopLevelAS() every frame, we need a pre-build memory barrier to ensure that any previous writes to the acceleration structure transfers, or shader reads of previous frames, are completed before the build begins:",
+        "current": "最后，我们可以发出重建 TLAS 的命令。不过，这里需要对同步进行主要更改。由于我们每帧都调用 updateTopLevelAS()，因此我们需要预构建内存屏障以确保之前对加速结构传输的任何写入或对先前帧的着色器读取在构建开始之前完成：",
+        "proposed": "最后，我们可以发出重建 TLAS 的命令。不过，这里需要对 同步 进行主要更改。由于我们每帧都调用 updateTopLevelAS()，因此我们需要预构建 内存屏障 以确保之前对 加速结构 的任何写入、传输或对之前帧的 着色器 读取在构建开始之前完成：",
+        "english_terms": "最后，我们可以发出重建 TLAS 的命令。不过，这里需要对 synchronization 进行主要更改。由于我们每帧都调用 updateTopLevelAS()，因此我们需要预构建 memory barrier 以确保之前对 acceleration structure 传输的任何写入或对先前帧的 shader 读取在构建开始之前完成："
+      },
+      {
+        "cache_key": "97f51d021bdce30ab56ba095223b535660cc2beae9d54cf916ff94ad23e2ef0a",
+        "reason": "“光线追踪 管道”中的“管道”不是此处 pipeline 的自然技术译法，且该词组受保护，无法在正文中修改。",
+        "status": "needs_review",
+        "english": "Ray Query vs Ray Tracing Pipeline: Notice how we added a ray tracing effect (shadows) directly in the fragment shader. We did not need a separate ray generation shader or any new pipeline. This is the power of ray queries (also known as inline ray tracing): we integrate ray traversal into our existing rendering pipeline. This keeps the shader logic unified and avoids extra GPU shader launches. On many mobile GPUs, this approach is not only more convenient but necessary: as mentioned, current mobile devices mostly support ray queries and not the full ray pipeline, and they run ray queries efficiently in fragment shaders. This is a key reason we focus on ray queries in this lab.",
+        "current": "光线查询与光线追踪 管道：请注意我们如何直接在片元着色器中添加光线追踪效果（阴影）。我们不需要单独的光线生成 着色器或任何新的管线。这就是光线查询（也称为内联光线追踪）的强大功能：我们将光线遍历集成到现有的渲染管线中。这可以保持着色器逻辑统一，并避免额外的 GPU 着色器启动。在许多移动 GPU 上，这种方法不仅更方便而且是必要的：如前所述，当前的移动设备大多支持光线查询而不是完整的光线管线，并且它们在片元着色器中高效地运行光线查询。这是我们在本实验室中关注光线查询的一个关键原因。",
+        "proposed": "光线查询与光线追踪管线：请注意我们如何直接在片元着色器中添加光线追踪效果（阴影）。我们不需要单独的光线生成着色器或任何新的管线。这就是光线查询（也称为内联光线追踪）的强大功能：我们将光线遍历集成到现有的渲染管线中。这可以保持着色器逻辑统一，并避免额外的 GPU 着色器启动。在许多移动 GPU 上，这种方法不仅更方便而且是必要的：如前所述，当前的移动设备大多支持光线查询而不是完整的光线管线，并且它们在片元着色器中高效地运行光线查询。这是我们在本实验室中关注光线查询的一个关键原因。",
+        "english_terms": "ray query 与 ray tracing pipeline：请注意我们如何直接在 fragment shader 中添加 ray tracing 效果（阴影）。我们不需要单独的 ray generation shader 或任何新的 pipeline。这就是 ray query（也称为内联 ray tracing）的强大功能：我们将光线遍历集成到现有的 rendering pipeline 中。这可以保持 shader 逻辑统一，并避免额外的 GPU shader 启动。在许多移动 GPU 上，这种方法不仅更方便而且是必要的：如前所述，当前的移动设备大多支持 ray query 而不是完整的光线 pipeline，并且它们在 fragment shader 中高效地运行 ray query。这是我们在本实验室中关注 ray query 的一个关键原因。"
+      }
+    ],
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905": [
       {
         "cache_key": "8d6dd73d079f1f0e4b783a7aaf222e9418210bbdccaa69002ac59fed6d646c0f",
@@ -2268,6 +2317,17 @@
         "current": "每次从 OBJ 文件中读取顶点时，我们都会插入 { vertex, index } 键值对，其中索引是 vertices 数组的当前大小。仅当顶点确实是 inserted 时，才会设置索引值；否则，映射中该vertex的索引不会更改。如果顶点是 inserted，我们会将其存储在 vertices 中。在任何情况下，该vertices向量中该顶点的索引都会添加到 indices 向量中。",
         "proposed": "每次从 OBJ 文件中读取顶点时，我们都会插入 { vertex, index } 键值对，其中 index 是 vertices 数组的当前大小。仅当顶点是新插入的时，才会设置索引值；否则，映射中该顶点的索引不会更改。如果顶点是新插入的，我们会将其存储在 vertices 中。在任何情况下，vertices 向量中该顶点的索引都会添加到 indices 向量中。",
         "english_terms": "每次从 OBJ 文件中读取 vertex 时，我们都会插入 { vertex, index } 键值对，其中索引是 vertices 数组的当前大小。仅当 vertex 确实是 inserted 时，才会设置索引值；否则，映射中该vertex的索引不会更改。如果 vertex 是 inserted，我们会将其存储在 vertices 中。在任何情况下，该vertices向量中该 vertex 的索引都会添加到 indices 向量中。"
+      }
+    ],
+    "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a": [
+      {
+        "cache_key": "1c4addbd9e41af4e88a1ce3fc7b22f045d30534ec35284f3b2be90128970eccc",
+        "reason": "Protected content was omitted, changed, or reordered",
+        "status": "rejected",
+        "english": "RenderDoc does not yet support inspecting Vulkan acceleration structures, but we can use Nsight Graphics to verify that our BLAS/TLAS are built correctly. This helps catch mistakes (e.g. wrong geometry counts, offsets) before we rely on them in shaders.",
+        "current": "RenderDoc 尚不支持检查 Vulkan 加速结构，但我们可以使用 Nsight Graphics 来验证我们的 BLAS/TLAS 是否正确构建。这有助于在我们在着色器中依赖错误之前发现错误（例如错误的几何体计数、偏移）。",
+        "proposed": "RenderDoc 尚不支持检查 Vulkan 加速结构，但我们可以使用 Nsight Graphics 来验证我们的 BLAS/TLAS 是否正确构建。这有助于我们在着色器中使用它们之前发现错误（例如错误的几何体计数、偏移）。",
+        "english_terms": "RenderDoc 尚不支持检查 Vulkan acceleration structure，但我们可以使用 Nsight Graphics 来验证我们的 BLAS/TLAS 是否正确构建。这有助于在我们在 shader 中依赖错误之前发现错误（例如错误的几何体计数、偏移）。"
       }
     ],
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64": [
@@ -2630,9 +2690,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 47,
-  "pending": 398,
-  "priority_pending": 398,
+  "processed": 52,
+  "pending": 393,
+  "priority_pending": 393,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
