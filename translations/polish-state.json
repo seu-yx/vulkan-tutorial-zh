@@ -895,7 +895,9 @@
     "courses/siggraph2026_vk_tutorial/README": "2363df42a065124a3e5d8b8582ada0e980143a64886978dc86d3159fa965f2cb"
   },
   "completed": [
+    "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa",
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
+    "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993",
     "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
@@ -917,8 +919,10 @@
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
+    "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c",
     "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
+    "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
     "819fe254dcc9702d8dbbc00c1a51fd18c4fa6ce06c8b25ac27bb51cc35c7b58e",
     "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940",
@@ -933,6 +937,7 @@
     "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
+    "bd6bb7d0b39eef87bccab6c9e9b6142abeaf124198701da5b4ea422f69d3f358",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
     "d3d7fed2a73907e8b4cca61e808dd15ce9618bab07a602b723a58bf71f798c24",
@@ -954,7 +959,6 @@
     "01bc008ef8b4cf79cd6f88b692cec25a6ee0bab17937938c33b1186cab9a6af4",
     "01d3a43b79f7bdd7c6ee3291b8bca73f87a30d9a409d268bb6f24e633e7645bd",
     "01f252e6fd295f05d0bca86d85d59fcbe0a61ccc7856a20ff26d313b0cd8c670",
-    "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa",
     "0368993c7fb0a3b57b5156d4415bb5ec4059cd9c67971052a15cb2c57b5a4439",
     "03bbe0bef4a72c4a97c774531d20083ff41a49eaef3c51a813903b19835132b2",
     "042c450efcb67b6ed3575672c75813142160b981195b1b0205988991e4f79c8c",
@@ -966,7 +970,6 @@
     "07a79f3499284af566d8c211ae944c368550a0f9c06bcc8c50a28f32d68702fe",
     "07ebbfebcd4c7441b9dc0ecac9ad019a73ac8fbff6d02f96e0d472b7dc303deb",
     "086f537277459dc036638d6223eeab8ca5d2dc01e095417d22a5397384a99c71",
-    "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993",
     "0bad3bc82855e80dd597f4223bc16e50f1d9834721f2ca46f9e8f5169b0fad72",
     "0bb0d619d51c0123c101f4e6fc930cb1c2fcaf775e1d619c67efc1ef45e57445",
     "0c2a5d6c411d25ccc4e8dba4f548eeae7f2a72942e2b136b3f790b1c416d2d9c",
@@ -1109,7 +1112,6 @@
     "69b818b86f129ca766323eea98062c3ff808757c575678263b8bd43e25db7750",
     "69f4388d308964c4c879bdd25f58736839731093834df6d2e55943ad37d4ce74",
     "6a42d5682e3cf19419a9959cdaa1f45b3157abe221098374849d8b3b1bce57cc",
-    "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c",
     "6b2c6fbe4b6e5e5d4addb4acab3fa65e63f7813f214c70c3bd573a1424008147",
     "6c0609a4c74923db7ef3b36ec24037268b99a457fd3b87aecd8b98b8535244b8",
     "6e6902ad63b9aa39b3a74038b368282ba6abd767a1c0d32747e88723a9e9b6c1",
@@ -1121,7 +1123,6 @@
     "71bba085a98881c7ed15bd01c5743b410e1532f613f8cc02c84492d0d6425c72",
     "7394955c0eefb9935467e534c08cbfc7b37eed98a8481fa866f75cfa02abbe46",
     "74296590ad5e768e5ed67e2d4fde7d1b1b1b285b51a92ff255656ce358186349",
-    "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
     "74b8d69c0be617f723e48c8d30740b034cc91512ab7bb93b2ccc645bd3be445b",
     "750339f27b7c91f4adca791f27b6f061cd9b1cb26c07b2569a331e00008bfb5b",
     "7520769bb9284e9b5ff79464a95059b941e3d7e1ac9e69c6e5d89120a726657a",
@@ -1235,7 +1236,6 @@
     "ba5c03ef8cfb052e6e05ca3aed8c8edc88ae5392428e50fd3c4ab10f49f91275",
     "bcb4579dc45f5f7fcc3155a425d8967d5b57a43c4e36a5ec2d540511d54004bd",
     "bccc26c74368369bc330caec2b5ade5d7372968b360b6ccc648ce57511ff887e",
-    "bd6bb7d0b39eef87bccab6c9e9b6142abeaf124198701da5b4ea422f69d3f358",
     "bdfe13517973030f18cd942db00ee53c2489f6bd28333b976b44ae61d913cd80",
     "be946f2bc997a2716cde294a8ea9702ab6c575ce0ab001a0bdb121c6ef4cc857",
     "bee9827679c64e704d0333d0d192de057b46a426e1e68536f3b9e650369a1f64",
@@ -1487,6 +1487,43 @@
   },
   "failures": {},
   "review_issues": {
+    "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa": [
+      {
+        "cache_key": "bd9fa9135280d721400c14b09242a7b74d8b9d1cbdcc36ad4faa3b62b560c4b5",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "This series targets readers who have completed the Vulkan Tutorial and feel comfortable with the fundamentals. We’ll emphasize architectural concepts and design patterns over exhaustive API permutations, so you develop an engine mindset rather than a collection of snippets. Expect to do more independent work: fill in smaller gaps, experiment, and lean on the Vulkan Guide , Samples , and Specification as primary references. If a topic feels too advanced, revisit the original tutorial and return when ready.",
+        "current": "本系列的目标读者是已完成 Vulkan 教程 并熟悉基础知识的读者。我们将强调架构概念和设计模式，而不是详尽的 API 排列，因此您可以开发引擎思维而不是代码片段的集合。期望做更多的独立工作：填补较小的空白，进行实验，并依靠 Vulkan Guide、Samples 和 Specification 作为主要参考。如果某个主题感觉太高级，请重新访问原始教程并在准备好后返回。",
+        "proposed": "本系列的目标读者是已完成 Vulkan 教程 并熟悉基础知识的读者。我们将强调架构概念和设计模式，而不是详尽的 API 排列，从而让您可以形成引擎思维，而不是只积累代码片段。预计需要进行更多自主实践：填补较小的空白，进行实验，并依靠 Vulkan Guide、Samples 和 Specification 作为主要参考。如果某个主题感觉太高级，请重新访问原始教程并在准备好后返回。"
+      },
+      {
+        "cache_key": "e82841f92d01e46116ed907f5eba7c2165592f09305d27e8d0c03caa539e6b4f",
+        "reason": "译文显示为 install_dependency_*，与英文脚本名称 install_dependencies_* 不符；该名称位于受保护占位符中，无法在编辑中安全修正。",
+        "status": "needs_review",
+        "english": "Next, take advantage of the install_dependencies_* scripts to ensure you have all necessary dependencies.",
+        "current": "接下来，利用 install_dependency_* 脚本确保您拥有所有必要的依赖项。",
+        "proposed": "接下来，利用 install_dependencies_* 脚本确保您拥有所有必要的依赖项。"
+      }
+    ],
+    "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993": [
+      {
+        "cache_key": "d490fb63c2749ae254ec7c36ef656a40e93759510e12c7a0c2a9544fa526e042",
+        "reason": "“定向流”不太符合此处图例标题的自然表达，建议改为“方向流”。",
+        "status": "needs_review",
+        "english": "Directional Flow : Arrows indicate the direction of relationships between elements",
+        "current": "定向流：箭头表示元素之间关系的方向",
+        "proposed": "方向流：箭头表示元素之间关系的方向"
+      },
+      {
+        "cache_key": "f4a840d9f92c6757703b1cf8b9dd3ae58ce8e4dadd8c12d2f45feb25f22914dc",
+        "reason": "“渲染问题的分离”误将 concerns 译为“问题”，建议译为“渲染关注点的分离”。",
+        "status": "needs_review",
+        "english": "Separation of Rendering Concerns : Components naturally separate different aspects of rendering (geometry, materials, lighting, cameras) into manageable, reusable pieces.",
+        "current": "渲染问题的分离：组件自然地将渲染的不同方面（几何、材质、照明、相机）分离为可管理、可重用的部分。",
+        "proposed": "渲染关注点的分离：组件自然地将渲染的不同方面（几何、材质、照明、相机）分离为可管理、可重用的部分。",
+        "english_terms": "rendering 问题的分离：组件自然地将 rendering 的不同方面（几何、材质、照明、相机）分离为可管理、可重用的部分。"
+      }
+    ],
     "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7": [
       {
         "cache_key": "69b37a55f7fde4ed16de5810c8706abc8eaddd9f080e5f45c5be78fbb06c6546",
@@ -1983,6 +2020,51 @@
         "english_terms": "updateUniformBuffer 函数将从一些逻辑开始，计算自 rendering 开始以来以浮点精度表示的时间（以秒为单位）。"
       }
     ],
+    "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c": [
+      {
+        "cache_key": "3938dbac0503748bc901074470dd5176a29cee5b0be706294b1a13b914c7b18f",
+        "reason": "“而不是”容易把“以渲染为中心的系统”与“更通用的游戏引擎开发”译成排斥关系；原文是在比较哪些模式更适合两类场景。",
+        "status": "needs_review",
+        "english": "While this series focuses primarily on building a rendering engine with Vulkan,\nthe architectural concepts we’ll discuss are applicable to both rendering engines\nand full game engines. We’ll clarify which patterns are particularly well-suited\nfor rendering-focused systems versus more general game engine development.",
+        "current": "虽然本系列主要侧重于使用 Vulkan 构建渲染引擎，但我们将讨论的架构概念适用于渲染引擎和完整的游戏引擎。我们将阐明哪些模式特别适合以渲染为中心的系统，而不是更通用的游戏引擎开发。",
+        "proposed": "虽然本系列主要侧重于使用 Vulkan 构建渲染引擎，但我们将讨论的架构概念适用于渲染引擎和完整的游戏引擎。我们将说明哪些模式尤其适用于以渲染为中心的系统，哪些则更适用于通用游戏引擎开发。",
+        "english_terms": "虽然本系列主要侧重于使用 Vulkan 构建 rendering 引擎，但我们将讨论的架构概念适用于 rendering 引擎和完整的游戏引擎。我们将阐明哪些模式特别适合以 rendering 为中心的系统，而不是更通用的游戏引擎开发。"
+      },
+      {
+        "cache_key": "19e10a3c99013fbc90d00d3705386df44d9c49f570931e2d77c3e74b1d35bf91",
+        "reason": "“引擎所依赖的……设计方法来管理……”句法关系不通；原文指游戏引擎和渲染引擎用这些成熟方法管理复杂性并实现可扩展性，安全修正超出字符限制。",
+        "status": "needs_review",
+        "english": "This chapter will take you through the foundational concepts that underpin effective engine design. We’ll begin by exploring architectural patterns—the proven design approaches that game and rendering engines rely on to manage complexity and enable extensibility. Understanding these patterns helps you choose the right structural approach for different engine subsystems.",
+        "current": "本章将带您了解支撑有效引擎设计的基本概念。我们将从探索架构模式开始，即游戏和渲染引擎所依赖的经过验证的设计方法来管理复杂性并实现可扩展性。了解这些模式有助于您为不同的引擎子系统选择正确的结构方法。",
+        "proposed": "本章将带您了解有效引擎设计所依托的基础概念。我们将从架构模式入手——这是游戏引擎和渲染引擎用来管理复杂性并实现可扩展性的成熟设计方法。理解这些模式有助于您为不同的引擎子系统选择合适的结构方案。",
+        "english_terms": "本章将带您了解支撑有效引擎设计的基本概念。我们将从探索架构模式开始，即游戏和 rendering 引擎所依赖的经过验证的设计方法来管理复杂性并实现可扩展性。了解这些模式有助于您为不同的引擎子系统选择正确的结构方法。"
+      },
+      {
+        "cache_key": "08dabaa00165c8f1a864b309f9d328b09551ddeecb64052b88d8d1a69378b5ed",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The difference between a hastily assembled renderer and a well-architected engine becomes apparent as soon as you need to make changes or add features. Good architecture creates a foundation that supports your development process rather than fighting against it.",
+        "current": "一旦您需要进行更改或添加功能，匆忙组装的渲染器和架构良好的引擎之间的区别就会变得明显。良好的架构创建了一个支持您的开发过程而不是与之对抗的基础。",
+        "proposed": "一旦您需要进行更改或添加功能，匆忙组装的渲染器和架构良好的引擎之间的区别就会变得明显。良好的架构能够支持您的开发过程，而不是与之对抗。"
+      },
+      {
+        "cache_key": "f10229650e43ad74bc250acf6b47feeac278d7e662bb42bbfc69b716232365e7",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Reusability multiplies your development effort. Well-encapsulated components can move between projects or serve different purposes within the same project. A thoughtfully designed material system, for example, might work equally well for both game objects and UI elements.",
+        "current": "可重用性会增加您的开发工作量。封装良好的组件可以在项目之间移动或在同一项目内服务于不同的目的。例如，精心设计的材质系统可能同样适用于游戏对象和 UI 元素。",
+        "proposed": "可重用性能够倍增开发效益。封装良好的组件可以在项目之间移动或在同一项目内服务于不同的目的。例如，精心设计的材质系统可能同样适用于游戏对象和 UI 元素。"
+      },
+      {
+        "cache_key": "bc40806da761ad536c5118c2336d198ae34677183d8404eb6fc6c737df6c9507",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Let’s begin our exploration of engine architecture with an overview of common architectural patterns used in modern rendering engines.",
+        "current": "让我们首先概述现代渲染引擎中使用的常见架构模式，开始对引擎架构的探索。",
+        "proposed": "让我们首先概述现代渲染引擎中使用的常见架构模式，以此开始探索引擎架构。",
+        "english_terms": "让我们首先概述现代 rendering 引擎中使用的常见架构模式，开始对引擎架构的探索。"
+      }
+    ],
     "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7": [
       {
         "cache_key": "cea3d9d85b4635278d30d28ce10b99f6e5780b8955c23864e90cb19a24180111",
@@ -2367,6 +2449,16 @@
         "english_terms": "validation layer：启用 Vulkan validation layer 来捕获 synchronization 问题。"
       }
     ],
+    "bd6bb7d0b39eef87bccab6c9e9b6142abeaf124198701da5b4ea422f69d3f358": [
+      {
+        "cache_key": "a7d42f95e7050113ff10bc2278a7217779fc0abd05ac6bb09ca0b3f6df494be1",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The reference counting system operates independently of the shared_ptr reference counting to provide application-level lifecycle control. This separation allows the resource manager to implement custom policies for resource retention and cleanup that go beyond simple memory management, such as keeping frequently used resources loaded even when not immediately referenced.",
+        "current": "引用计数系统独立于shared_ptr引用计数运行，以提供应用程序级生命周期控制。这种分离允许资源管理器实现资源保留和清理的自定义策略，这超出了简单的内存管理范围，例如即使没有立即引用，也可以保持加载经常使用的资源。",
+        "proposed": "引用计数系统独立于shared_ptr引用计数运行，以提供应用程序级生命周期控制。这种分离允许资源管理器实现资源保留和清理的自定义策略，这些策略超出了简单内存管理的范畴，例如，即使没有立即引用，也可以让常用资源保持加载状态。"
+      }
+    ],
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863": [
       {
         "cache_key": "108dd4c1e9c229802ff704d40359fe582dfe886db169721613b5634d0311c79a",
@@ -2690,9 +2782,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 52,
-  "pending": 393,
-  "priority_pending": 393,
+  "processed": 57,
+  "pending": 388,
+  "priority_pending": 388,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
