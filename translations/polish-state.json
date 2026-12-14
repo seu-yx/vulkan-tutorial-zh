@@ -912,13 +912,17 @@
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
+    "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532",
     "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
     "5dc4a193722b3cbf18027e2ac495dc6e4f383b6a7bded04644890ea129cd0d0c",
+    "604493421608ca33211c1f6f88009837472e9592a7d5cbf503f2a55db030be05",
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
+    "66fca29cf39fdb562ae123afe54788bf3278ed2fbc319828462633601ea70fca",
+    "69f4388d308964c4c879bdd25f58736839731093834df6d2e55943ad37d4ce74",
     "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c",
     "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
@@ -1060,7 +1064,6 @@
     "4d9464ecd24da062d67e627c590b183513b24ce14c25229df21b027e27c9cf46",
     "4dcf9cea1730488fe6e9add1cd81c7100c2a90a0ffda24303cb92887d2164630",
     "4dfb09bedcb6602a612668d1d86c006563fa3eaef39012099eb9d442b93833b5",
-    "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532",
     "4efe042a20340d13d481f0afe831398862ee2c669899f4d1077915189da72b06",
     "4fea18e07278b0b9576daafb5bc37af19440be4da7de24d804cd393f3b730a50",
     "5092470f304ee0084c4d6d4939137aa8ddcd2900e99aead1df3a680c75b6b49c",
@@ -1089,7 +1092,6 @@
     "5d0a407592554d9347ecf442f0eeb93f130a3c67c726a3b4fe2a735e4247c357",
     "5dc4ce868ac95fe38a6b6c69bea430c6ffc10e4cb13a0d072954faa3f83ec7f2",
     "5ec724231e36ee4b6ca39dedfa50b444a5a954bd9b304d93736ab6c7837aff63",
-    "604493421608ca33211c1f6f88009837472e9592a7d5cbf503f2a55db030be05",
     "6130be78f601ad223f3a62f5e78590521c39e25209e4c175386631dc22250cc6",
     "6177ba6828b541e6b5899082a51d24bd5452ddeead3c1fe68033c26a8d6caf50",
     "619c31335a95f720a7d511e88d34a3b91b41a0c21790c380ae542b2fc487dda6",
@@ -1102,7 +1104,6 @@
     "65d05e68abb015df2fad36da0dcc6ef2e55cc4f83c960333f1b3b910d14d0efb",
     "65e249d7ab14e5e4ff21573fefce68d67afa8eaf21b9d0c6cc10e898c607cf3f",
     "6622350cd98ad647a88525b7066628be5eaa0a80204e4ca08161eb0bd3baaeb6",
-    "66fca29cf39fdb562ae123afe54788bf3278ed2fbc319828462633601ea70fca",
     "672342e30ac010d17692097b9cfec39dbe912218c742730af1eec2cf9d62d0ca",
     "6739d82f44fb7a9db166455b9d8e7d1ffd054504b3e1b412d4741acd9830156c",
     "6844b093be08347c7c454ddb62be6d688f5628bdc002af7ec902e128911ae196",
@@ -1110,7 +1111,6 @@
     "6916c9b8a07d22eb46ee1e892e54c2fe324d628916a4131a23f673e1ac36525c",
     "6968638672655f103e8a1fe91bd757e6e48ba47d894708e801b892a60cad50cd",
     "69b818b86f129ca766323eea98062c3ff808757c575678263b8bd43e25db7750",
-    "69f4388d308964c4c879bdd25f58736839731093834df6d2e55943ad37d4ce74",
     "6a42d5682e3cf19419a9959cdaa1f45b3157abe221098374849d8b3b1bce57cc",
     "6b2c6fbe4b6e5e5d4addb4acab3fa65e63f7813f214c70c3bd573a1424008147",
     "6c0609a4c74923db7ef3b36ec24037268b99a457fd3b87aecd8b98b8535244b8",
@@ -1485,7 +1485,13 @@
     "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b": "db16a9c8e84e5e0374de79264ca5ca5ffefe6d79fc0964a5435148d08f00bb84",
     "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a": "c2a42ef6e147152c2a279884109797ebb0cf2ebe72673185568d79f01b9abc00"
   },
-  "failures": {},
+  "failures": {
+    "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562": {
+      "attempts": 1,
+      "quarantined": false,
+      "retry_after": "2026-12-14T10:01:39+00:00"
+    }
+  },
   "review_issues": {
     "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa": [
       {
@@ -1840,6 +1846,17 @@
         "reason": "Edit exceeds the local correction budget"
       }
     ],
+    "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532": [
+      {
+        "cache_key": "4575dd420610e1ca50ba6e12cdc14aa8e5c6b0a7e6755ce242f9b1316babca39",
+        "reason": "中文显示“顶点 和  索引缓冲区”和保留英文术语显示“vertex 和  index buffer”均有多余空格，影响显示。",
+        "status": "needs_review",
+        "english": "Vertex and index buffers",
+        "current": "顶点 和  索引缓冲区",
+        "proposed": "中文显示：顶点和索引缓冲区；保留英文术语显示：vertex 和 index buffer",
+        "english_terms": "vertex 和  index buffer"
+      }
+    ],
     "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d": [
       {
         "cache_key": "42a5d940a2d61978b8719afc2fc06190d2e599e2779b2bd9526fbb504c9562d6",
@@ -1952,6 +1969,24 @@
         "proposed": "KTX 加载测试：KTX-Software 的一部分，用于查看 KTX 文件"
       }
     ],
+    "604493421608ca33211c1f6f88009837472e9592a7d5cbf503f2a55db030be05": [
+      {
+        "cache_key": "51e06101c322dd63b1f8ede33be3114d16e6d91fbb8aa7fdabc06df22a368fd5",
+        "reason": "Protected content was omitted, changed, or reordered",
+        "status": "rejected",
+        "english": "Listener and type-safe dispatcher",
+        "current": "侦听器和类型安全调度程序",
+        "proposed": "监听器和类型安全调度程序"
+      },
+      {
+        "cache_key": "d39125a3d8cb4a20666b2e0983dc1c2449f6fdb0d84f4c983ad56b8e9be2eb21",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Here’s how you might use the event system in your application:",
+        "current": "以下是您在应用程序中使用事件系统的方法：",
+        "proposed": "以下是您可以在应用程序中使用事件系统的方法："
+      }
+    ],
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8": [
       {
         "cache_key": "b934db6c9f44c2595d3fd056319a01e854a75d27b18fee1b485dceb0ea7d27b8",
@@ -2018,6 +2053,72 @@
         "current": "updateUniformBuffer 函数将从一些逻辑开始，计算自渲染开始以来以浮点精度表示的时间（以秒为单位）。",
         "proposed": "updateUniformBuffer 函数将首先执行一些逻辑，计算自渲染开始以来以浮点精度表示的时间（以秒为单位）。",
         "english_terms": "updateUniformBuffer 函数将从一些逻辑开始，计算自 rendering 开始以来以浮点精度表示的时间（以秒为单位）。"
+      }
+    ],
+    "66fca29cf39fdb562ae123afe54788bf3278ed2fbc319828462633601ea70fca": [
+      {
+        "cache_key": "f2b2c576a3bf5a44b6edae16c1bafe5dc2bb86bd9de4c2af2e7791958e01a3dd",
+        "reason": "“保留在一条线上”不自然，未准确表达共线性：直线上的点经变换后仍在同一直线上。",
+        "status": "needs_review",
+        "english": "They preserve collinearity (points on a line remain on a line)",
+        "current": "它们保留共线性（一条线上的点保留在一条线上）",
+        "proposed": "它们保持共线性（直线上的点变换后仍在同一直线上）"
+      },
+      {
+        "cache_key": "e53cbe98d177131e95d8694be48300ddcdccedaf2f306da9db3d6dca26ae239b",
+        "reason": "“定向为面向”语义重复且不通顺；原文是让相机朝向空间中的特定点。",
+        "status": "needs_review",
+        "english": "Orients the camera to face a specific point in 3D space",
+        "current": "将相机定向为面向 3D 空间中的特定点",
+        "proposed": "使相机朝向 3D 空间中的特定点"
+      },
+      {
+        "cache_key": "2aacea58fc58ef1288e0c10d896c0159127869b114d8aa816e0b8aafa9b22774",
+        "reason": "原文说明正向矢量从相机位置指向目标位置，译文“……的点”误将动词 points 理解为名词“点”。",
+        "status": "needs_review",
+        "english": "Forward Vector (Z) : Points from the camera position to the target position",
+        "current": "正向矢量（Z）：从相机位置到目标位置的点",
+        "proposed": "正向矢量（Z）：从相机位置指向目标位置"
+      },
+      {
+        "cache_key": "c51da722fa5df6cb696607b77f36682b1f373784e59e5eb507e2830e21b7a358",
+        "reason": "“看着角色时跟踪他们”表达生硬，且代词指代不自然；原文是相机跟随角色并注视角色。",
+        "status": "needs_review",
+        "english": "Third-Person Camera : Following a character while looking at them",
+        "current": "第三人称相机：看着角色时跟踪他们",
+        "proposed": "第三人称相机：跟随角色并注视角色"
+      },
+      {
+        "cache_key": "82bd0837e7e3773bcea3ec91a7fc2720388e1f0143fe35d9b734a8660101668d",
+        "reason": "“任何深度感知很重要的应用”句式不通顺；原文指任何重视深度感知的应用。",
+        "status": "needs_review",
+        "english": "Any application where depth perception is important",
+        "current": "任何深度感知很重要的应用",
+        "proposed": "任何重视深度感知的应用"
+      },
+      {
+        "cache_key": "a816d209a074a8e1c0ed6cf3546ffd02dd1763490172ed3a4ed11cd0cdabeaf9",
+        "reason": "“俯视负 Z 轴”容易理解为向下看；原文是相机朝负 Z 轴方向观察。",
+        "status": "needs_review",
+        "english": "The camera is at the origin (0,0,0) looking down the negative Z-axis",
+        "current": "相机位于原点 (0,0,0)，俯视负 Z 轴",
+        "proposed": "相机位于原点 (0,0,0)，朝负 Z 轴方向观察"
+      },
+      {
+        "cache_key": "5e559ca557bfcc927da02397af5eb791d1bdbc32658015e8efbde04a9f87f0cc",
+        "reason": "“俯视负 Z 轴”容易理解为向下看；原文是相机通常朝负 Z 轴方向观察。",
+        "status": "needs_review",
+        "english": "The camera typically looks down the negative Z-axis",
+        "current": "相机通常俯视负 Z 轴",
+        "proposed": "相机通常朝负 Z 轴方向观察"
+      },
+      {
+        "cache_key": "9b0e845d2ded711037e8c2ffd26f6a52adbe48c07dad17d8ea9029ac50f1e48a",
+        "reason": "“转换管道”不准确且不符合图形学中 transformation pipeline 的常用表达。",
+        "status": "needs_review",
+        "english": "The Transformation Pipeline",
+        "current": "转换管道",
+        "proposed": "变换管线"
       }
     ],
     "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c": [
@@ -2782,9 +2883,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 57,
-  "pending": 388,
-  "priority_pending": 388,
+  "processed": 61,
+  "pending": 384,
+  "priority_pending": 384,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
