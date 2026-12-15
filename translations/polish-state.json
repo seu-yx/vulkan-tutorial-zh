@@ -31,6 +31,7 @@
     "0ee7e65d4e825831e7392df80c033b2a0f3eb0cc4c28284eb94ef341e3bd6ae9",
     "0ef3c28c05e3c8882bf2d5c275a85c469c31c3a623a8d4aed5b9dbdb32c17383",
     "0f267c82a26cf145d1d4d16605b2db5e877b2f510754e712ae4fa2678be4d182",
+    "103e62202a3bccdb8044691c461eaefaed2501353d3c445fb8f24b9a3bc8fd67",
     "11d8174553066670c7e817ebd1cb540f03ad062e78df4b496ec2955adbed27b8",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
     "133462bd2c0ac5126777d9a71193ba7b36a615660abc16a788d7349bd2aa039d",
@@ -39,6 +40,7 @@
     "17758798f27a1629041894b3961aca890876761e91abb52dbae8e76c65e737e2",
     "189349e1a6cc01bd18b67cd07f9b51ede362ba241874df842361db9965da1b53",
     "1896518720e626cd3b88970c66181235402919bea51739e5194faa50d9f5a407",
+    "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449",
     "19da2f3a5fca080d9bba1a09df2acfb16b5427fc409799fee745f3ed3cc77cf2",
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
     "1b31af6d32c50ef83505b29b04d52ef35fc5d8d474fd98562a84abf0de6d198c",
@@ -68,6 +70,7 @@
     "27bd7750523ec22c78f682bed631a33f4d1651d60095b9e678737c3c197250ef",
     "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
+    "2aba2149a3f826267ab7fa0b932a5f612b55c196352879ea3a9cfb94f896e151",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
     "2baac01f0264451fdb23de9fa38876571cae4b24e2162100f47608d4d5f8d3d3",
     "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021",
@@ -137,7 +140,6 @@
     "52d4f2178c2d73e5c94f200ff372874409c30c751fe8b06d36c4438b26adcda9",
     "52db9d047d007d70c6bedc6147fb491973107268be1bcd0b091e9760a6805a53",
     "537e7bb6792e39a2c1943fc3a4574ca2011ebf6306b61077591cf338a9224c18",
-    "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d",
     "5634dc1320e8008f871144590ab972192c082f933a0280d55d39b1caa3367f39",
     "56b7af2650b235394fef8f4f7aee1de680bd3857a90ed5b5cbc4a40d3399e68d",
     "56fb844b7dbbea191193565af8507f5870efc48d26d5abbd9856441b3423fa8c",
@@ -229,7 +231,6 @@
     "8606e126d479cb7a36b137fb9214aa9bacde7448b133880c35d9f79623b636d4",
     "8644a9b5316310e01041a86cc08f13955407d76808d7cb2f3def4113383efee4",
     "874d0cfa8758d1f8a17c56cf93b4dfc7ef822f6fc1ef56d6f13afd3456aeb773",
-    "88270aa66e66510e17cd253274caa2c9ce72e40c6a425bf0fc5877c4559795fb",
     "89dad758864e835023cb8c1184a11246d2f8bd37a789d884c57e9601cc76600e",
     "8a0d23d8ca21432068699c3bc953bcd92577b8839cd2780ec5eba91c1845b1eb",
     "8bd3f08e7c90d98f637b219b5cb2b96a1313d0f49563caefc5a6623638790718",
@@ -283,7 +284,6 @@
     "a6f65f9b30746ddcc560da748b6045d639855da60657cf9df449b15cfabe8372",
     "a7201bff025dc3c03710441f707b23e235ebbaac5c4ec8dab595c451419b464c",
     "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d",
-    "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
     "a7e54d83ddb5b2315d9d4f4faea95ecaccd66cf4bcdb070352c65ac13b1bc968",
     "a817da6da3555a9ea13395361b09d7bc271c38ecb8a51db1163b1647d11f1863",
     "a91ff9a87935b4d10b0c248ba06d6f4151f0b7ca25529a9905c36cf8a0b06433",
@@ -302,6 +302,7 @@
     "afec6b6b0faf53d2981c6cb997e8861e4b88b22d4271d5f71833e57598c842a2",
     "b00374256ff12a22a0908f4095c1c0470f942432f2dcaaa0e9ec3910b5c003fb",
     "b0416a8d0974a548933fd3466a2bf538940dfdc6490fc774a9da0d32f3ca7632",
+    "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
     "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
     "b1779af75c95d5a0e6c2c657ecb48875fbb38ae401cce7315bb5b163009a958e",
     "b1a023bb9f3ee67d3af8fc03d8a5e1ecb481ae22823aec07a93bf3b50fec40d6",
@@ -312,11 +313,11 @@
     "b4441b8444ef1b66427007f94da4a6c35d8a2c93fd773a8e913d7fc6f3952742",
     "b46b092ed829371c2c1426c79f939468b8cd381b9c0861bfecaf5d0c1623225b",
     "b538213ae47b281223b96c2f4f7f932181903bf04c5242a4790495d19d2bb345",
-    "b641a5da85f284eecd7cfde7aa038f04b7dc581f71fc74da6de5a9930dcf5b3b",
     "b652de0b2ee3c6186257f20340c99febd824e2b3fbb22708f8b2c696017d847f",
     "b6656038d675d809b1161bb02321d66bbc6ca8c85bbf895308d89f072bbebf97",
     "b6bfeeb2d42f7ca5430abee23a4332c70743f536a6d0bb43b2e44880257b210f",
     "b6dfce5e2b6f25e035e6e5cd96392e867c259929338d1e885828de63d9d8c09d",
+    "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
     "b72b43e7d8eb28b82731cd41d2b1acf228a16296922b83e36668a6f438717d94",
     "b7fe0d09ae778a742b68402e42bca214069f613ed2011671a6639d68a5ec1ac0",
     "b9b4d8984ed4bbcae09e0941b5dac0b8dd265432309658e2a21d6dabbb03bcc4",
@@ -325,7 +326,6 @@
     "bcb4579dc45f5f7fcc3155a425d8967d5b57a43c4e36a5ec2d540511d54004bd",
     "bccc26c74368369bc330caec2b5ade5d7372968b360b6ccc648ce57511ff887e",
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
-    "bd6bb7d0b39eef87bccab6c9e9b6142abeaf124198701da5b4ea422f69d3f358",
     "bdfe13517973030f18cd942db00ee53c2489f6bd28333b976b44ae61d913cd80",
     "be946f2bc997a2716cde294a8ea9702ab6c575ce0ab001a0bdb121c6ef4cc857",
     "bee9827679c64e704d0333d0d192de057b46a426e1e68536f3b9e650369a1f64",
@@ -450,7 +450,7 @@
   "chapters": {
     "00_Introduction": "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "01_Overview": "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
-    "02_Build_and_development_environment": "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
+    "02_Build_and_development_environment": "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
     "03_Drawing_a_triangle/00_Setup/00_Base_code": "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "03_Drawing_a_triangle/00_Setup/01_Instance": "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
     "03_Drawing_a_triangle/00_Setup/02_Validation_layers": "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
@@ -482,7 +482,7 @@
     "08_Loading_models": "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
     "09_Generating_Mipmaps": "f4d99b2d84ccc884c9079138f5eb4dbf643aaaa07b9573f3bb3c81acd50cf1a0",
     "10_Multisampling": "eae35ab71280a2be504bfe0ac5cf975b29130ff09d27455b5555d0eddee496a9",
-    "11_Compute_Shader": "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d",
+    "11_Compute_Shader": "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449",
     "12_Ecosystem_Utilities_and_Compatibility": "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7",
     "13_Vulkan_Profiles": "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "14_Android": "d7e6a146ebb9425a7f7e668e19718d5757ef5c47ee98be3d3b6dda0b90087ef8",
@@ -648,7 +648,7 @@
     "Building_a_Simple_Engine/Engine_Architecture/01_introduction": "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c",
     "Building_a_Simple_Engine/Engine_Architecture/02_architectural_patterns": "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993",
     "Building_a_Simple_Engine/Engine_Architecture/03_component_systems": "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
-    "Building_a_Simple_Engine/Engine_Architecture/04_resource_management": "bd6bb7d0b39eef87bccab6c9e9b6142abeaf124198701da5b4ea422f69d3f358",
+    "Building_a_Simple_Engine/Engine_Architecture/04_resource_management": "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
     "Building_a_Simple_Engine/Engine_Architecture/05_rendering_pipeline": "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562",
     "Building_a_Simple_Engine/Engine_Architecture/06_event_systems": "604493421608ca33211c1f6f88009837472e9592a7d5cbf503f2a55db030be05",
     "Building_a_Simple_Engine/Engine_Architecture/conclusion": "69f4388d308964c4c879bdd25f58736839731093834df6d2e55943ad37d4ce74",
@@ -704,11 +704,11 @@
     "ML_Inference/Advanced_Topics/03_vendor_optimizations": "e25317c3fcf1359596ff1fe422b112dfd34863e94d0e5793319f48689908ca00",
     "ML_Inference/Advanced_Topics/04_memory_management": "0024a23a59222910182f1c8a9c5a10718f3690733bff9856b7d20545928737f1",
     "ML_Inference/Advanced_Topics/05_model_optimization": "16214eb128b449e215ce9e5a5f19b6c2481a745e11382455846c52d63e6d8c90",
-    "ML_Inference/Building_the_Inference_Engine/01_introduction": "b641a5da85f284eecd7cfde7aa038f04b7dc581f71fc74da6de5a9930dcf5b3b",
+    "ML_Inference/Building_the_Inference_Engine/01_introduction": "103e62202a3bccdb8044691c461eaefaed2501353d3c445fb8f24b9a3bc8fd67",
     "ML_Inference/Building_the_Inference_Engine/02_hardcoded_forward_prop": "e567f4e661c47d5ddfa248846d6529a79807b26044e3b29d8a92db97c8abeb8f",
     "ML_Inference/Building_the_Inference_Engine/03_from_hardcoded_to_flexible": "cdda463d270af657b4d4d55d6ea1a558550d5a8153ad4a5b521c0ba8a75b2d85",
     "ML_Inference/Building_the_Inference_Engine/04_model_representation": "79bd00cfceb8f5cf14f94b401f153c8c47b1d353f59eb7c2ed25f862b84adac3",
-    "ML_Inference/Building_the_Inference_Engine/05_model_formats_as_input": "88270aa66e66510e17cd253274caa2c9ce72e40c6a425bf0fc5877c4559795fb",
+    "ML_Inference/Building_the_Inference_Engine/05_model_formats_as_input": "2aba2149a3f826267ab7fa0b932a5f612b55c196352879ea3a9cfb94f896e151",
     "ML_Inference/Building_the_Inference_Engine/06_nnef_introduction": "43f80cc207b85a802c1397d32c06510b42919eec4304f281668c7ec3418376ce",
     "ML_Inference/Building_the_Inference_Engine/07_putting_it_together": "9739a778f86ae545d8de4b216af448272435a26fcea62d543203d39ad90bf594",
     "ML_Inference/Debugging_and_Performance/01_introduction": "ebc894b1d9eaa86c5bdec2bf8c6e1150bfb0a47b02da0cd495f7ef4f05ad06ad",
@@ -900,20 +900,22 @@
     "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993",
     "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
+    "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449",
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
     "1c129627b8a7e3f4eeba7acbbd4b96a39507bd557607ed9997f3b077488c8249",
     "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397",
+    "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562",
     "2676af5a6c88b7540ae6837f946ee7c3b29526e817690e3b2b76daea38d7999c",
     "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
+    "30d208d7c03306157aeb58d5d3ddcd871f51f47573599739c9ca61d909f0a5a6",
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
     "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532",
-    "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
     "5dc4a193722b3cbf18027e2ac495dc6e4f383b6a7bded04644890ea129cd0d0c",
@@ -936,12 +938,12 @@
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
-    "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
+    "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
     "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
+    "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
-    "bd6bb7d0b39eef87bccab6c9e9b6142abeaf124198701da5b4ea422f69d3f358",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
     "d3d7fed2a73907e8b4cca61e808dd15ce9618bab07a602b723a58bf71f798c24",
@@ -984,6 +986,7 @@
     "0ee7e65d4e825831e7392df80c033b2a0f3eb0cc4c28284eb94ef341e3bd6ae9",
     "0ef3c28c05e3c8882bf2d5c275a85c469c31c3a623a8d4aed5b9dbdb32c17383",
     "0f267c82a26cf145d1d4d16605b2db5e877b2f510754e712ae4fa2678be4d182",
+    "103e62202a3bccdb8044691c461eaefaed2501353d3c445fb8f24b9a3bc8fd67",
     "11d8174553066670c7e817ebd1cb540f03ad062e78df4b496ec2955adbed27b8",
     "133462bd2c0ac5126777d9a71193ba7b36a615660abc16a788d7349bd2aa039d",
     "1569d91590390d043e4ead64fc7da3088164f8c7996c933929b81e62b4a974c5",
@@ -1011,9 +1014,9 @@
     "2473c805041e245c92e90f8af4bddcfaf1d82b277c79c994ad413efed1e39578",
     "25ac583a689cdd82fb13590d9b6509c65d4a97e0828917190c6bc448d39e7e48",
     "25f3a3341a181186893ba5fd816f24a4b21093eb8fa7304139f975fe5cc7a642",
-    "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562",
     "26d54878fdd85946dbaf04b103bf57d5d581c4d5f01cc1364dd7688ec28d19c3",
     "27bd7750523ec22c78f682bed631a33f4d1651d60095b9e678737c3c197250ef",
+    "2aba2149a3f826267ab7fa0b932a5f612b55c196352879ea3a9cfb94f896e151",
     "2baac01f0264451fdb23de9fa38876571cae4b24e2162100f47608d4d5f8d3d3",
     "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021",
     "2cf0e2685895ede27852152956e475f7cbd7db3c6f4139714c1516104aef2a5a",
@@ -1023,7 +1026,6 @@
     "2e93ae20e0c9250b2da38d82db11fdbe6dff6cbde11a91b943a752c9df4fc2a2",
     "2eff033115b456685d98f2136a9e4109ec799ebd335fab8e5993eac4f5807617",
     "2f1201e7fdfff1fab463b159fd695d1fb59cbdf66f00b2b08ef39e3b991b31f3",
-    "30d208d7c03306157aeb58d5d3ddcd871f51f47573599739c9ca61d909f0a5a6",
     "3152dc3b2b7dcbf6ea11325af61905a5e14e6131890d733694828cf1f6f1f341",
     "324641bf37939ec9dcd0ae8650f57a3e8d3f010dc8aa5e2173a0efcbc4e38947",
     "3275020d49b95f5751f97d887cb7653c9d27cfe0da26de8ba4629782d244eea0",
@@ -1152,7 +1154,6 @@
     "8606e126d479cb7a36b137fb9214aa9bacde7448b133880c35d9f79623b636d4",
     "8644a9b5316310e01041a86cc08f13955407d76808d7cb2f3def4113383efee4",
     "874d0cfa8758d1f8a17c56cf93b4dfc7ef822f6fc1ef56d6f13afd3456aeb773",
-    "88270aa66e66510e17cd253274caa2c9ce72e40c6a425bf0fc5877c4559795fb",
     "89dad758864e835023cb8c1184a11246d2f8bd37a789d884c57e9601cc76600e",
     "8a0d23d8ca21432068699c3bc953bcd92577b8839cd2780ec5eba91c1845b1eb",
     "8bd3f08e7c90d98f637b219b5cb2b96a1313d0f49563caefc5a6623638790718",
@@ -1224,7 +1225,6 @@
     "b4441b8444ef1b66427007f94da4a6c35d8a2c93fd773a8e913d7fc6f3952742",
     "b46b092ed829371c2c1426c79f939468b8cd381b9c0861bfecaf5d0c1623225b",
     "b538213ae47b281223b96c2f4f7f932181903bf04c5242a4790495d19d2bb345",
-    "b641a5da85f284eecd7cfde7aa038f04b7dc581f71fc74da6de5a9930dcf5b3b",
     "b652de0b2ee3c6186257f20340c99febd824e2b3fbb22708f8b2c696017d847f",
     "b6656038d675d809b1161bb02321d66bbc6ca8c85bbf895308d89f072bbebf97",
     "b6bfeeb2d42f7ca5430abee23a4332c70743f536a6d0bb43b2e44880257b210f",
@@ -1356,9 +1356,11 @@
     "0c2a5d6c411d25ccc4e8dba4f548eeae7f2a72942e2b136b3f790b1c416d2d9c": "3c27d50bda4f73d955eaf3addf04d4116d085938e82729dd5cb2c9949c3a46f4",
     "0d6d6e9ba8428230ac499d48250ba1ba503086799bdedc339360ad6ba2651b2c": "d0c47c0ceea41bcd66dc343be6f64cde003099d1ab62c01acbf5e577c8ef44a3",
     "0ee7e65d4e825831e7392df80c033b2a0f3eb0cc4c28284eb94ef341e3bd6ae9": "26a61f07c9193f67e839be6cfb25edae368815cc35f95573728d4b23f28285db",
+    "103e62202a3bccdb8044691c461eaefaed2501353d3c445fb8f24b9a3bc8fd67": "360700757badf686b6049483ac89c75cf46bfa5e3f964f623c0cde7b24887c54",
     "11d8174553066670c7e817ebd1cb540f03ad062e78df4b496ec2955adbed27b8": "b4bc4c3406a4eb13f79a6fddf4177f4530fc01bafd2a579e61cb96f8fcd13a48",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf": "ce6523d145b87465df4aff624ddabeccfde47c09c186e4a3bb66a3c780227695",
     "189349e1a6cc01bd18b67cd07f9b51ede362ba241874df842361db9965da1b53": "fcfe687007c1680b79ab4144e2457b36b42231dc66003937e874fec98038d3af",
+    "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449": "77148955f18548f78884ac01a1b6ba4fac4f75912ddd23faa9751fcbd0cde43c",
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f": "9b6b12ef2d57a69107b0147c4104c8633a980a99de8a19a8cd57527efb609444",
     "1cadfc2b3f2ec9847eb1330208d9a2fcacc1fcfb47f453972ecceac87b83fa0c": "194557325613a58c55762ae2c50517132f86f572946a7a7b43b2393e60c00a0e",
     "216b31cc224b3e0076af49b9354f650af7d23cd8613c8d42e976107cbcd15bc0": "01b7d8efca7224a99b400f44f3db6b430d5730e3dbb4614ecdbf2b4c2c69547b",
@@ -1389,7 +1391,6 @@
     "47640d3c575137d74069d15fc83cc661cb1b8a3e1afe2c7904f4c46eaabf629b": "ffea95ef374daf14c266bcf02b920c36a0d7f5d5f8e83d025836d80a7ffb8068",
     "5107049df7fa024de2cfe7eb413e0467f1fafa61dc068f21994db0e4e03f22e1": "5efc5067bb2189878b93a97ef6df639d31934de7f922efca8db9fe0eede2ccd1",
     "5237333959a8fd495c060e5b0efaacfc0e99e9022eb820cce6ad9224392caf5d": "14d2c17f49748dbb749126995a099dad020520432a6c93a76ec6cb0896d9a0f1",
-    "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d": "77148955f18548f78884ac01a1b6ba4fac4f75912ddd23faa9751fcbd0cde43c",
     "56b7af2650b235394fef8f4f7aee1de680bd3857a90ed5b5cbc4a40d3399e68d": "6551aace066ae133377a1f780647e06ad41ba4044077c5387718034d5a19ff18",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d": "e705946a5b8d31a259284723af1ab92d8d5a8b87edcc27a6f549e2fd8ade4877",
     "5b580cbbdfbb318a20ff35f0e3c7d280e76bb4b0a266a428096927975bba2fe8": "8ef9dc8fba7a4d0741dc3c74125a68f746cb5626752ddf3984cc54dcde005992",
@@ -1439,7 +1440,6 @@
     "adf1619aa2d74c93a12595a4f45aaac62a61236c20411bcec66a455f9a157a1f": "7181d0e66a0b270c5603b7fd8d2625ef76ea942f953b11f5e85b2265be200aab",
     "b0416a8d0974a548933fd3466a2bf538940dfdc6490fc774a9da0d32f3ca7632": "cf1288cdac51ded607b3bb5b4bcaa219507b63a389f4e81dbacdad5e5802cc57",
     "b2155645ce167e3406fa578cec00c87e41cb85dc8afb0639e16b8ed3b54e2ec7": "7f815e35e1b135bb78dcd6176d2fef0769dca6fc93c3cd071d483bc1b5234e8c",
-    "b641a5da85f284eecd7cfde7aa038f04b7dc581f71fc74da6de5a9930dcf5b3b": "360700757badf686b6049483ac89c75cf46bfa5e3f964f623c0cde7b24887c54",
     "b6656038d675d809b1161bb02321d66bbc6ca8c85bbf895308d89f072bbebf97": "c56338ef01e465b8e51fbb04abad10a84a73efd9fba8f124ba3c3d00f0eaf61b",
     "b6bfeeb2d42f7ca5430abee23a4332c70743f536a6d0bb43b2e44880257b210f": "2153d4f263524544fc70ad85d8b4795d35d81e003766dc00e12aca162c960b62",
     "ba5c03ef8cfb052e6e05ca3aed8c8edc88ae5392428e50fd3c4ab10f49f91275": "da47ff013a00e7a3901df0121f6648b9932bd4bf02bb5cca2ed42871004aead2",
@@ -1485,13 +1485,7 @@
     "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b": "db16a9c8e84e5e0374de79264ca5ca5ffefe6d79fc0964a5435148d08f00bb84",
     "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a": "c2a42ef6e147152c2a279884109797ebb0cf2ebe72673185568d79f01b9abc00"
   },
-  "failures": {
-    "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562": {
-      "attempts": 1,
-      "quarantined": false,
-      "retry_after": "2026-12-14T10:01:39+00:00"
-    }
-  },
+  "failures": {},
   "review_issues": {
     "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa": [
       {
@@ -1557,6 +1551,26 @@
         "current": "要通过示例了解有关同步的更多信息，请查看Khronos的 这个广泛概述 。",
         "proposed": "要通过示例了解有关同步的更多信息，请查看Khronos的 这个广泛概述 。",
         "english_terms": "要通过示例了解有关 synchronization 的更多信息，请查看Khronos的 这个广泛概述 。"
+      }
+    ],
+    "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449": [
+      {
+        "cache_key": "279a9fcde75a4932e1dad1956369ca532eb96caf7b21c7ed0c70b3a587cc2a48",
+        "reason": "Unexpected identifiers, numbers, or markup",
+        "status": "rejected",
+        "english": "The computeCommandBuffers[frameIndex]→dispatch will dispatch PARTICLE_COUNT / 256 local work groups in the x dimension.\nAs our particle array is linear, we leave the other two dimensions at one, resulting in a one-dimensional dispatch.\nBut why do we divide the number of particles (in our array) by 256?\nThat’s because in the previous paragraph, we defined that every compute shader in a work group will do 256 invocations.\nSo if we were to have 4096 particles, we would dispatch 16 work groups, with each work group running 256 compute shader invocations.\nGetting the two numbers right usually takes some tinkering and profiling, depending on your workload and the hardware you’re running on.\nIf your particle size is dynamic and can’t always be divided by e.g.,\n256, you can always use gl_GlobalInvocationID at the start of your compute shader and return from it if the global invocation index is greater than the number of your particles.",
+        "current": "computeCommandBuffers[frameIndex]→dispatch将在x维度调度PARTICLE_COUNT / 256本地工作组。由于我们的粒子数组是线性的，因此我们将其他两个维度保留为一维，从而产生一维调度。但为什么我们要将（阵列中的）粒子数除以 256？这是因为在上一段中，我们定义工作组中的每个计算着色器将执行 256 次调用。因此，如果我们有 4096 个粒子，我们将调度 16 个工作组，每个工作组运行 256 次计算着色器 调用。获得正确的两个数字通常需要一些修改和分析，具体取决于您的工作负载和运行的硬件。如果您的粒子大小是动态的并且不能总是除以例如 256，则您始终可以在计算着色器的开头使用 gl_GlobalInvocationID 并从其返回（如果全局调用索引大于粒子数）。",
+        "proposed": "computeCommandBuffers[frameIndex]→dispatch将在x维度调度PARTICLE_COUNT / 256本地工作组。由于我们的粒子数组是线性的，因此我们将其他两个维度设置为 1，从而产生一维调度。但为什么我们要将（阵列中的）粒子数除以 256？这是因为在上一段中，我们定义工作组中的每个 计算着色器 将执行 256 次调用。因此，如果我们有 4096 个粒子，我们将调度 16 个工作组，每个工作组运行 256 次 计算着色器 调用。获得正确的两个数字通常需要一些修改和分析，具体取决于您的工作负载和运行的硬件。如果您的粒子大小是动态的并且不能总是除以例如 256，则您始终可以在 计算着色器 的开头使用 gl_GlobalInvocationID 并从其返回（如果全局调用索引大于粒子数）。",
+        "english_terms": "computeCommandBuffers[frameIndex]→dispatch将在x维度调度PARTICLE_COUNT / 256本地 workgroup。由于我们的粒子数组是线性的，因此我们将其他两个维度保留为一维，从而产生一维调度。但为什么我们要将（阵列中的）粒子数除以 256？这是因为在上一段中，我们定义 workgroup 中的每个 compute shader 将执行 256 次调用。因此，如果我们有 4096 个粒子，我们将调度 16 个 workgroup，每个 workgroup 运行 256 次 compute shader invocation。获得正确的两个数字通常需要一些修改和分析，具体取决于您的工作负载和运行的硬件。如果您的粒子大小是动态的并且不能总是除以例如 256，则您始终可以在 compute shader 的开头使用 gl_GlobalInvocationID 并从其返回（如果全局调用索引大于粒子数）。"
+      },
+      {
+        "cache_key": "0151c515712ef91d7ee5aee92b28ce89660ab0a7334692fe2af49a979a297af8",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "We create the semaphore, with its type set to eTimeline , in createSyncObjects . We still keep one fence per frame in flight here too, but it plays its usual role of bounding how far ahead of the GPU the CPU can get — it has nothing to do with ordering compute against graphics, which is entirely the timeline semaphore’s job:",
+        "current": "我们在 createSyncObjects 中创建信号量，其类型设置为 eTimeline。我们仍然在每帧飞行中保留一个 栅栏 ，但它发挥了其通常的作用，即限制 CPU 可以领先 GPU 多远——它与对图形进行计算排序无关，这完全是时间线信号量的工作：",
+        "proposed": "我们在 createSyncObjects 中创建 信号量，其类型设置为 eTimeline。我们仍然为每个在途帧保留一个 栅栏，但它发挥了其通常的作用，即限制 CPU 可以领先 GPU 多远——它与对图形进行计算排序无关，这完全是 时间线信号量 的工作：",
+        "english_terms": "我们在 createSyncObjects 中创建 semaphore，其类型设置为 eTimeline。我们仍然在每帧飞行中保留一个 fence ，但它发挥了其通常的作用，即限制 CPU 可以领先 GPU 多远——它与对图形进行计算排序无关，这完全是 timeline semaphore 的工作："
       }
     ],
     "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397": [
@@ -1628,6 +1642,52 @@
         "current": "需要注意的一件事是，命令缓冲区提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite 同步。由于 transitionImageLayout 函数仅使用单个命令执行命令缓冲区，因此如果您在布局转换中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式同步并将 srcAccessMask 设置为 0 。如果你想明确或不明确的话，这取决于你，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。",
         "proposed": "需要注意的一件事是，命令缓冲区 提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite 同步 。由于 transitionImageLayout 函数仅使用单个命令执行 命令缓冲区，因此如果您在布局转换中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式 同步 并将 srcAccessMask 设置为 0 。如果您想明确指定，可以这样做；不明确指定也由您决定，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。",
         "english_terms": "需要注意的一件事是，command buffer 提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite synchronization。由于 transitionImageLayout 函数仅使用单个命令执行 command buffer，因此如果您在 layout transition 中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式 synchronization 并将 srcAccessMask 设置为 0 。如果你想明确或不明确的话，这取决于你，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。"
+      }
+    ],
+    "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562": [
+      {
+        "cache_key": "94b59d597918a43b163755903474b2d619efcc1c97a154cf4b805125ec28315d",
+        "reason": "“Handles Synchronization”是“处理同步”，译为“句柄同步”误把动词译成了句柄；字符限制不足以安全修正。",
+        "status": "needs_review",
+        "english": "Handles Synchronization : Automatically inserts necessary synchronization primitives.",
+        "current": "句柄同步：自动插入必要的同步原语。",
+        "proposed": "处理同步：自动插入必要的同步原语。",
+        "english_terms": "句柄 synchronization：自动插入必要的 synchronization primitive。"
+      },
+      {
+        "cache_key": "d79574eb0ddf3948b19bbfb6a32749421b87172bec909aff52f16f9be77784f2",
+        "reason": "“可能会导致没有适当的同步的竞争条件”语序不通，且需重排占位符周围内容才能准确表达条件。",
+        "status": "needs_review",
+        "english": "Parallel Execution : Modern GPUs execute commands in parallel, which can lead to race conditions without proper synchronization.",
+        "current": " 并行执行 ：现代 GPU 并行执行命令，这可能会导致没有适当的同步的竞争条件。",
+        "proposed": "并行执行：现代 GPU 并行执行命令，若没有适当的同步，可能会导致竞争条件。",
+        "english_terms": " 并行执行 ：现代 GPU 并行执行命令，这可能会导致没有适当的 synchronization 的 race condition。"
+      },
+      {
+        "cache_key": "e910e952a06760b6ac5a787aa5f4b7a90f0daa5e4ec07a9a3bc38f3c9dabc5f0",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The pipeline barrier submission represents the culmination of our synchronization planning, where the configured barrier becomes part of the GPU’s command stream. The ByRegion dependency flag enables GPU optimizations for cases where different regions of the image can be processed independently, potentially improving performance on tile-based renderers and other advanced GPU architectures.",
+        "current": "管线屏障提交代​​表了我们同步规划的顶峰，其中配置的屏障成为 GPU 命令流的一部分。ByRegion 依赖标志可以在图像的不同区域可以独立处理的情况下启用 GPU 优化，从而可能提高基于图块的渲染器和其他高级 GPU 架构的性能。",
+        "proposed": "管线屏障 提交代表了我们 同步 规划的顶峰，其中配置的屏障成为 GPU 命令流的一部分。ByRegion 依赖标志可以在图像的不同区域独立处理的情况下启用 GPU 优化，从而可能提高基于图块的渲染器和其他高级 GPU 架构的性能。",
+        "english_terms": "pipeline barrier 提交代​​表了我们 synchronization 规划的顶峰，其中配置的屏障成为 GPU 命令流的一部分。ByRegion 依赖标志可以在 image 的不同区域可以独立处理的情况下启用 GPU 优化，从而可能提高基于图块的渲染器和其他高级 GPU 架构的性能。"
+      },
+      {
+        "cache_key": "e882e60b3e26eebc01035e3cfeceb19c57a95b4509d1f51d57cf4b846eb7fc00",
+        "reason": "此处“Barriers”指 Vulkan 屏障，不是“障碍”；受保护文本限制，无法修改该术语。",
+        "status": "needs_review",
+        "english": "Avoid Redundant Barriers : Let the rendergraph eliminate redundant barriers.",
+        "current": "避免冗余障碍：让渲染图消除冗余障碍。",
+        "proposed": "避免冗余屏障：让渲染图消除冗余屏障。"
+      },
+      {
+        "cache_key": "2c825d779ea0773d8bec4e1efa31182e808c46b8cb791fe838449d56bba0d6c3",
+        "reason": "“宝贵资源的参考”表达生硬，且无法在字符修改限制内自然修正。",
+        "status": "needs_review",
+        "english": "For detailed information about advanced rendering techniques such as Deferred Rendering, Forward+ Rendering, and Physically Based Rendering (PBR), please refer to the Advanced Rendering Techniques section in the Appendix. This section includes references to valuable resources for further reading.",
+        "current": "有关延迟渲染、前向+渲染和基于物理的渲染（PBR）等高级渲染技术的详细信息，请参阅附录中的高级渲染技术部分。本节包含供进一步阅读的宝贵资源的参考。",
+        "proposed": "有关延迟渲染、前向+渲染和基于物理的渲染（PBR）等高级渲染技术的详细信息，请参阅附录中的“高级渲染技术”部分。本节还列出了值得进一步阅读的参考资料。",
+        "english_terms": "有关 deferred rendering、前向+rendering 和 physically based rendering（PBR）等高级 rendering 技术的详细信息，请参阅附录中的高级 rendering 技术部分。本节包含供进一步阅读的宝贵资源的参考。"
       }
     ],
     "2676af5a6c88b7540ae6837f946ee7c3b29526e817690e3b2b76daea38d7999c": [
@@ -1855,80 +1915,6 @@
         "current": "顶点 和  索引缓冲区",
         "proposed": "中文显示：顶点和索引缓冲区；保留英文术语显示：vertex 和 index buffer",
         "english_terms": "vertex 和  index buffer"
-      }
-    ],
-    "556c5069940467f003bcf365997329617f006a09c5e6ca593669a4c05b27470d": [
-      {
-        "cache_key": "42a5d940a2d61978b8719afc2fc06190d2e599e2779b2bd9526fbb504c9562d6",
-        "reason": "受保护术语“纹理 映射”中多余空格导致术语显示不自然。",
-        "status": "needs_review",
-        "english": "In this tutorial, we have already learned about different buffer types like vertex and index buffers for passing primitives and uniform buffers for passing data to a shader.\nAnd we also used images to do texture mapping.\nBut up until now, we always wrote data using the CPU and only did reads on the GPU.",
-        "current": "在本教程中，我们已经了解了不同的缓冲区类型，例如用于传递基元的顶点缓冲区和索引缓冲区以及用于将数据传递到着色器的统一缓冲区。我们还使用图像进行纹理 映射。但到目前为止，我们总是使用 CPU 写入数据，只在 GPU 上读取数据。",
-        "proposed": "在本教程中，我们已经了解了不同的缓冲区类型，例如用于传递基元的顶点缓冲区和索引缓冲区以及用于将数据传递到着色器的统一缓冲区。我们还使用图像进行纹理映射。但到目前为止，我们总是使用 CPU 写入数据，只在 GPU 上读取数据。",
-        "english_terms": "在本教程中，我们已经了解了不同的 buffer 类型，例如用于传递 primitive 的 vertex 缓冲区和 index buffer 以及用于将数据传递到 shader 的 uniform buffer。我们还使用 image 进行 texture mapping。但到目前为止，我们总是使用 CPU 写入数据，只在 GPU 上读取数据。"
-      },
-      {
-        "cache_key": "7b3132d818364a3ba0affc6699cffcf1b69da38ee95c60d5061fb11b537fc02f",
-        "reason": "受保护术语“映像”在此处误译了 image，应为“图像”。",
-        "status": "needs_review",
-        "english": "A storage image allows you to read from and write to an image.\nTypical use cases are applying image effects to textures, doing post-processing (which in turn is very similar) or generating mip-maps.",
-        "current": "存储图像允许您读取和写入映像。典型的用例是将图像效果应用于纹理、进行后处理（这又非常相似）或生成 mip-map。",
-        "proposed": "存储图像允许您读取和写入图像。典型的用例是将图像效果应用于纹理、进行后处理（这又非常相似）或生成 mip-map。",
-        "english_terms": "storage image 允许您读取和写入 image。典型的用例是将 image 效果应用于 texture、进行后处理（这又非常相似）或生成 mip-map。"
-      },
-      {
-        "cache_key": "0d1886bb681438e272753d8cc6292a649259308312943e02e88e96d99f451131",
-        "reason": "“Compute”在此处是普通术语而非专名，保留英文使句子不自然。",
-        "status": "needs_review",
-        "english": "In the graphics samples, we have used different pipeline stages to load shaders and access descriptors.\nCompute shaders are accessed in a similar way by using the vk::ShaderStageFlagBits::eCompute pipeline.\nSo loading a compute shader is just the same as loading a vertex shader, but with a different shader stage.\nWe’ll talk about this in detail in the next paragraphs.\nCompute also introduces a new binding point type for descriptors and pipelines named vk::PipelineBindPoint::eCompute that we’ll have to use later on.",
-        "current": "在图形示例中，我们使用不同的管线阶段来加载着色器和访问描述符。使用 vk::ShaderStageFlagBits::eCompute 管线以类似的方式访问计算着色器。因此，加载计算着色器与加载顶点着色器相同，但具有不同的着色器阶段。我们将在接下来的段落中详细讨论这一点。Compute 还为描述符和管线引入了一个新的绑定点类型，名为 vk::PipelineBindPoint::eCompute ，我们稍后将不得不使用它。",
-        "proposed": "在图形示例中，我们使用不同的管线阶段来加载着色器和访问描述符。使用 vk::ShaderStageFlagBits::eCompute 管线以类似的方式访问计算着色器。因此，加载计算着色器与加载顶点着色器相同，但具有不同的着色器阶段。我们将在接下来的段落中详细讨论这一点。计算还为描述符和管线引入了一个新的绑定点类型，名为 vk::PipelineBindPoint::eCompute，我们稍后将不得不使用它。",
-        "english_terms": "在图形示例中，我们使用不同的 pipeline stage 来加载 shader 和访问 descriptor。使用 vk::ShaderStageFlagBits::eCompute pipeline 以类似的方式访问 compute shader。因此，加载 compute shader 与加载 vertex shader 相同，但具有不同的 shader stage。我们将在接下来的段落中详细讨论这一点。Compute 还为 descriptor 和 pipeline 引入了一个新的绑定点类型，名为 vk::PipelineBindPoint::eCompute ，我们稍后将不得不使用它。"
-      },
-      {
-        "cache_key": "b9be35b90c8adc37ac9c7f45d71764a41a1f8d59ec844a18ed7b7f2faeea75d9",
-        "reason": "受保护术语“计算着色器 调用”中多余空格导致术语显示不自然。",
-        "status": "needs_review",
-        "english": "The compMain function then reads from the last frame’s SSBO and writes the\nupdated particle position to the SSBO for the current frame.\nSimilar to other shader types, compute shaders have their own set of builtin input variables.\nOur passed in ThreadId is a variable that uniquely identifies the current\ncompute shader invocation\nacross the current dispatch.  It gains that capability by the SV_DispatchThreadID annotation.\nWe use this to index into our particle array.",
-        "current": "然后，compMain 函数从最后一帧的 SSBO 中读取数据，并将更新后的粒子位置写入当前帧的 SSBO。与其他着色器类型类似，计算着色器有自己的一组内置输入变量。我们传入的 ThreadId 是一个变量，它唯一标识当前调度中的当前计算着色器 调用。它通过 SV_DispatchThreadID 注释获得该功能。我们用它来索引我们的粒子数组。",
-        "proposed": "然后，compMain 函数从最后一帧的 SSBO 中读取数据，并将更新后的粒子位置写入当前帧的 SSBO。与其他着色器类型类似，计算着色器有自己的一组内置输入变量。我们传入的 ThreadId 是一个变量，它唯一标识当前调度中的当前计算着色器调用。它通过 SV_DispatchThreadID 注释获得该功能。我们用它来索引我们的粒子数组。",
-        "english_terms": "然后，compMain 函数从最后一帧的 SSBO 中读取数据，并将更新后的粒子位置写入当前帧的 SSBO。与其他 shader 类型类似，compute shader 有自己的一组内置输入变量。我们传入的 ThreadId 是一个变量，它唯一标识当前调度中的当前 compute shader invocation。它通过 SV_DispatchThreadID 注释获得该功能。我们用它来索引我们的粒子数组。"
-      },
-      {
-        "cache_key": "4c68ec86951e7cb2d157691ba60fb2558daed1b7fb4d6744a8c428d5b4f5cff3",
-        "reason": "Edit exceeds the local correction budget",
-        "status": "rejected",
-        "english": "Now it’s time to actually tell the GPU to do some compute.\nThis is done by calling computeCommandBuffers[frameIndex]→dispatch inside a command buffer.\nWhile not perfectly true, a dispatch is for compute as a draw call like commandBuffers[frameIndex]→draw is for graphics.\nThis dispatches a given number of compute work items in at max.\nthree dimensions.",
-        "current": "现在是时候真正告诉 GPU 进行一些计算了。这是通过在命令缓冲区中调用 computeCommandBuffers[frameIndex]→dispatch 来完成的。虽然不完全正确，但调度用于计算，就像 commandBuffers[frameIndex]→draw 等绘制调用用于图形一样。这最多会调度给定数量的计算工作项。三个维度。",
-        "proposed": "现在是时候真正告诉 GPU 进行一些计算了。这是通过在 命令缓冲区 中调用 computeCommandBuffers[frameIndex]→dispatch 来完成的。虽然不完全准确，但调度之于计算，就如同 commandBuffers[frameIndex]→draw 这样的绘制调用之于图形。该命令最多可在三个维度上调度指定数量的计算工作项。",
-        "english_terms": "现在是时候真正告诉 GPU 进行一些计算了。这是通过在 command buffer 中调用 computeCommandBuffers[frameIndex]→dispatch 来完成的。虽然不完全正确，但调度用于计算，就像 commandBuffers[frameIndex]→draw 等绘制调用用于图形一样。这最多会调度给定数量的计算工作项。三个维度。"
-      },
-      {
-        "cache_key": "279a9fcde75a4932e1dad1956369ca532eb96caf7b21c7ed0c70b3a587cc2a48",
-        "reason": "Unexpected identifiers, numbers, or markup",
-        "status": "rejected",
-        "english": "The computeCommandBuffers[frameIndex]→dispatch will dispatch PARTICLE_COUNT / 256 local work groups in the x dimension.\nAs our particle array is linear, we leave the other two dimensions at one, resulting in a one-dimensional dispatch.\nBut why do we divide the number of particles (in our array) by 256?\nThat’s because in the previous paragraph, we defined that every compute shader in a work group will do 256 invocations.\nSo if we were to have 4096 particles, we would dispatch 16 work groups, with each work group running 256 compute shader invocations.\nGetting the two numbers right usually takes some tinkering and profiling, depending on your workload and the hardware you’re running on.\nIf your particle size is dynamic and can’t always be divided by e.g.,\n256, you can always use gl_GlobalInvocationID at the start of your compute shader and return from it if the global invocation index is greater than the number of your particles.",
-        "current": "computeCommandBuffers[frameIndex]→dispatch将在x维度调度PARTICLE_COUNT / 256本地工作组。由于我们的粒子数组是线性的，因此我们将其他两个维度保留为一维，从而产生一维调度。但为什么我们要将（阵列中的）粒子数除以 256？这是因为在上一段中，我们定义工作组中的每个计算着色器将执行 256 次调用。因此，如果我们有 4096 个粒子，我们将调度 16 个工作组，每个工作组运行 256 次计算着色器 调用。获得正确的两个数字通常需要一些修改和分析，具体取决于您的工作负载和运行的硬件。如果您的粒子大小是动态的并且不能总是除以例如 256，则您始终可以在计算着色器的开头使用 gl_GlobalInvocationID 并从其返回（如果全局调用索引大于粒子数）。",
-        "proposed": "computeCommandBuffers[frameIndex]→dispatch将在x维度调度PARTICLE_COUNT / 256本地工作组。由于我们的粒子数组是线性的，因此我们将其他两个维度设为 1，从而产生一维调度。但为什么我们要将（阵列中的）粒子数除以 256？这是因为在上一段中，我们定义工作组中的每个 计算着色器 将执行 256 次调用。因此，如果我们有 4096 个粒子，我们将调度 16 个工作组，每个工作组运行 256 次 计算着色器 调用。获得正确的两个数字通常需要一些修改和分析，具体取决于您的工作负载和运行的硬件。如果您的粒子数量是动态的并且不能总是除以例如 256，则您始终可以在 计算着色器 的开头使用 gl_GlobalInvocationID 并从其返回（如果全局调用索引大于粒子数）。",
-        "english_terms": "computeCommandBuffers[frameIndex]→dispatch将在x维度调度PARTICLE_COUNT / 256本地 workgroup。由于我们的粒子数组是线性的，因此我们将其他两个维度保留为一维，从而产生一维调度。但为什么我们要将（阵列中的）粒子数除以 256？这是因为在上一段中，我们定义 workgroup 中的每个 compute shader 将执行 256 次调用。因此，如果我们有 4096 个粒子，我们将调度 16 个 workgroup，每个 workgroup 运行 256 次 compute shader invocation。获得正确的两个数字通常需要一些修改和分析，具体取决于您的工作负载和运行的硬件。如果您的粒子大小是动态的并且不能总是除以例如 256，则您始终可以在 compute shader 的开头使用 gl_GlobalInvocationID 并从其返回（如果全局调用索引大于粒子数）。"
-      },
-      {
-        "cache_key": "6266ec06c54f64f430c8e8c3aed795d8afdafe0404cc8d7acf029bfc279c0bec",
-        "reason": "Technical assertion, condition, or step order changed",
-        "status": "rejected",
-        "english": "Similar to the sample in the semaphore chapter , this setup will immediately run the\n compute shader as we haven’t specified any wait semaphores.\nNote that we’re using scoping braces above to ensure that the RAII temporary\n variables we use get a chance to clean themselves up between the compute and\n  the graphics stage.\nThis is fine, as we are waiting for the compute command buffer of the current frame to finish execution before the compute submission with the device→waitForFences command.",
-        "current": "与 信号量章节  中的示例类似，此设置将立即运行计算着色器，因为我们没有指定任何等待信号量。请注意，我们使用上面的范围大括号来确保我们使用的 RAII 临时变量有机会在计算和图形阶段之间进行自我清理。这很好，因为我们正在等待当前帧的计算命令缓冲区完成执行，然后才能使用 device→waitForFences 命令提交计算。",
-        "proposed": "与 信号量 章节  中的示例类似，此设置将立即运行 计算着色器，因为我们没有指定任何等待信号量。请注意，我们使用上面的范围大括号来确保我们使用的 RAII 临时变量有机会在计算和图形阶段之间进行自我清理。这很好，因为在计算提交前，我们会等待当前帧的计算 命令缓冲区 完成执行，使用 device→waitForFences 命令。",
-        "english_terms": "与 semaphore 章节  中的示例类似，此设置将立即运行 compute shader，因为我们没有指定任何等待 semaphore。请注意，我们使用上面的范围大括号来确保我们使用的 RAII 临时变量有机会在计算和图形阶段之间进行自我清理。这很好，因为我们正在等待当前帧的计算 command buffer 完成执行，然后才能使用 device→waitForFences 命令提交计算。"
-      },
-      {
-        "cache_key": "203067e65cb47d54dec7bad027cb94c68e8f8a315d22f30b39db69a6c2dd803c",
-        "reason": "Technical assertion, condition, or step order changed",
-        "status": "rejected",
-        "english": "Timeline semaphores are particularly useful in scenarios with multiple dependent operations, like our compute-then-graphics workflow, or when you need to synchronize between the host and device. They provide a more powerful and flexible synchronization mechanism that can simplify your code while enabling more complex synchronization patterns.",
-        "current": "时间线信号量在具有多个相关操作的场景中特别有用，例如我们的计算然后图形工作流程，或者当您需要在主机和设备之间同步时。它们提供了更强大、更灵活的同步机制，可以简化代码，同时启用更复杂的同步模式。",
-        "proposed": "时间线信号量在具有多个相关操作的场景中特别有用，例如我们先计算后图形的工作流程，或者当您需要在主机和设备之间同步时。它们提供了更强大、更灵活的 同步 机制，可以简化代码，同时启用更复杂的 同步 模式。",
-        "english_terms": "timeline semaphore 在具有多个相关操作的场景中特别有用，例如我们的计算然后图形工作流程，或者当您需要在 host 和设备之间同步时。它们提供了更强大、更灵活的 synchronization 机制，可以简化代码，同时启用更复杂的 synchronization 模式。"
       }
     ],
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c": [
@@ -2388,72 +2374,6 @@
         "proposed": "由于我们的功能链中的所有结构都已连接（这要归功于 vk::StructureChain），Vulkan 将能够通过沿着 pNext 指针链发现我们想要启用的所有功能。"
       }
     ],
-    "a7802e163b10917438dddbc9e1f1d117b4ca1f70728139a424d0e7117cf25b25": [
-      {
-        "cache_key": "e0a84ae609d1f71aaf87e581b0290b3d73473a34c227fd56016d5a3befcf8981",
-        "reason": "Edit exceeds the local correction budget",
-        "status": "rejected",
-        "english": "In this chapter, we’ll set up your environment for developing Vulkan\napplications and install some useful libraries. All the tools we’ll use,\nexcept for the compiler, are compatible with Windows, Linux and macOS, but the\nsteps for installing them differ a bit, which is why they’re described\nseparately here.",
-        "current": "在本章中，我们将设置用于开发 Vulkan 应用程序的环境并安装一些有用的库。除了编译器之外，我们将使用的所有工具都与 Windows、Linux 和 macOS 兼容，但安装它们的步骤略有不同，这就是为什么这里单独描述它们的原因。",
-        "proposed": "在本章中，我们将设置用于开发 Vulkan 应用程序的环境并安装一些有用的库。除了编译器之外，我们将使用的所有工具都与 Windows、Linux 和 macOS 兼容，但安装步骤略有不同，因此这里将分别介绍。"
-      },
-      {
-        "cache_key": "a5533c0de3d06513c534302135c7eef01b71849eec5e81d319434d823386b058",
-        "reason": "英文写作 C+20，疑似标准名称 C++20 的笔误；请核对后修正术语。",
-        "status": "needs_review",
-        "english": "You’ll need a C+20 compiler, CMake 3.29, and Vulkan SDK 1.4.335+",
-        "current": "您需要 C+20 编译器、CMake 3.29 和 Vulkan SDK 1.4.335+",
-        "proposed": "您需要 C++20 编译器、CMake 3.29 和 Vulkan SDK 1.4.335+"
-      },
-      {
-        "cache_key": "1d63a1f1f74b6fcefdd968accab2ba5292d49ec25be915c68447fce8086df94e",
-        "reason": "Edit exceeds the local correction budget",
-        "status": "rejected",
-        "english": "If you receive an error message, then ensure that your drivers are up to date,\ninclude the Vulkan runtime and that your graphics card is supported. See the introduction chapter for links to drivers from the major\nvendors.",
-        "current": "如果您收到错误消息，请确保您的驱动程序是最新的，包括 Vulkan 运行时并且支持您的显卡。请参阅  介绍章节  以获取来自主要供应商的驱动程序的链接。",
-        "proposed": "如果您收到错误消息，请确保您的驱动程序是最新的、包含 Vulkan 运行时，并且您的 显卡 受支持。请参阅 介绍章节 ，以获取来自主要供应商的驱动程序链接。",
-        "english_terms": "如果您收到错误消息，请确保您的驱动程序是最新的，包括 Vulkan 运行时并且支持您的 graphics card。请参阅  介绍章节  以获取来自主要供应商的驱动程序的链接。"
-      },
-      {
-        "cache_key": "c307f53b1283ba3a15db741602d6b78913c1a3a205520725731f4aa18e3d8f12",
-        "reason": "Technical assertion, condition, or step order changed",
-        "status": "rejected",
-        "english": "This will allow other projects that distribute via Find*.cmake to be placed\nin that same folder. See the accompanying CMakeLists.txt for an example of a working project.",
-        "current": "这将允许通过 Find*.cmake 分发的其他项目放置在同一文件夹中。有关可运行项目的示例，请参阅随附的 CMakeLists.txt。",
-        "proposed": "这将使通过 Find*.cmake 分发的其他项目也可以放在同一文件夹中。有关可运行项目的示例，请参阅随附的 CMakeLists.txt。"
-      },
-      {
-        "cache_key": "878d4f3a5241f443556a98ff4183d550af79e34fce331c087ee2b10c970684c2",
-        "reason": "Protected content was omitted, changed, or reordered",
-        "status": "rejected",
-        "english": "Development in Windows is easiest with Visual Studio. CLion works well with\nWindows as does Android Studio, however, Visual Studio is very popular and\nwell-supported, so we’ll discuss getting dependencies there. For complete\nC++20 support, you need to use any version greater than 2019. The steps\noutlined below were written for VS 2022.",
-        "current": "使用 Visual Studio 在 Windows 中进行开发是最简单的。CLion 和 Android Studio 一样在 Windows 上运行良好，但是，Visual Studio 非常流行并且得到了良好的支持，因此我们将讨论在那里获取依赖项。要获得完整的 C++20 支持，您需要使用 2019 以上的任何版本。下面列出的步骤是针对 VS 2022 编写的。",
-        "proposed": "使用 Visual Studio 在 Windows 中进行开发是最简单的。CLion 和 Android Studio 一样在 Windows 上运行良好，但是，Visual Studio 非常流行并且得到了良好的支持，因此我们将讨论在那里获取依赖项。要获得完整的 C++20 支持，您需要使用 2019 之后的任何版本。下面列出的步骤是针对 VS 2022 编写的。"
-      },
-      {
-        "cache_key": "d81dd5c308963ea16c7e25ae05d76873f48465c8ecae113385b9820c0d507b4a",
-        "reason": "英文写作“LM can also be installed”，但上下文和命令指向 GLM，疑似英文漏了字母 G；请核对术语。",
-        "status": "needs_review",
-        "english": "As a pure graphics api, Vulkan does not include a library for linear algebra operations, so we’ll have to download one.\nLM can also be installed with vcpkg like so: vcpkg install glm",
-        "current": "作为一个纯图形 API，Vulkan 不包含用于线性代数运算的库，因此我们必须下载一个。LM 也可以使用 vcpkg 安装，如下所示： vcpkg install glm",
-        "proposed": "GLM 也可以使用 vcpkg 安装，如下所示：vcpkg install glm"
-      },
-      {
-        "cache_key": "9a49dcd0633fe5cc7a9a69df68538e28954e8a2387aa04155ba6a204916056c9",
-        "reason": "英文末句语法缺损（“otherwise setup by when the terminal executes”），无法确定环境变量在终端执行时如何设置；需核对原文。",
-        "status": "needs_review",
-        "english": "You can get CLion from there.  We recommend installing\nfrom the jetbrains toolbox so it can keep CLion up to date automatically.  To\n use an IDE like CLion, we have to setup the environment variables that are\n otherwise setup by when the terminal executes",
-        "current": "您可以从那里获取 CLion 。我们建议从 jetbrains 工具箱进行安装，以便它可以自动使 CLion 保持最新状态。要使用像 CLion 这样的 IDE，我们必须设置环境变量，否则在终端执行时设置"
-      },
-      {
-        "cache_key": "8f5f65401f84a91c66c7ce99cb68890d3fe8121430f5b03e2714e189fb91a5f2",
-        "reason": "英文中的 LD_LIBRARY_CONFIG 疑似应为 LD_LIBRARY_PATH；请确认变量名，避免读者设置错误。",
-        "status": "needs_review",
-        "english": "Alternatively, you could add VK_LAYER_PATH to your system environment\nvariables, and point it to $VULKAN_SDK/share/vulkan/explicit_layer.d Also,\nyou’d want to add to LD_LIBRARY_CONFIG the $VULKAN_SDK/lib path.  This is\nall done for you by the setup-env.sh file when using the terminal.",
-        "current": "或者，您可以将 VK_LAYER_PATH 添加到系统环境变量中，并将其指向 $VULKAN_SDK/share/vulkan/explicit_layer.d 另外，您还需要将 $VULKAN_SDK/lib 路径添加到 LD_LIBRARY_CONFIG 中。使用终端时，这一切都是通过 setup-env.sh 文件为您完成的。",
-        "proposed": "或者，您可以将 VK_LAYER_PATH 添加到系统环境变量中，并将其指向 $VULKAN_SDK/share/vulkan/explicit_layer.d。另外，您还需要将 $VULKAN_SDK/lib 路径添加到 LD_LIBRARY_PATH 中。使用终端时，这些设置都会由 setup-env.sh 文件自动完成。"
-      }
-    ],
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d": [
       {
         "cache_key": "cd2e7c91ec33a4669e05bcdb19db8d06530e94048ca8aee64f2c3cc4075d3c42",
@@ -2472,6 +2392,47 @@
         "current": "正如您所看到的，您应该使用颜色通道数量与着色器数据类型中的分量数量相匹配的格式。允许使用多于着色器中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与着色器输入的类型匹配。请参阅以下示例：",
         "proposed": "正如您所看到的，您应该使用颜色通道数量与着色器数据类型中的分量数量相匹配的格式。允许使用多于着色器中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与着色器输入的类型匹配。请参阅以下示例：",
         "english_terms": "正如您所看到的，您应该使用颜色通道数量与 shader 数据类型中的分量数量相匹配的格式。允许使用多于 shader 中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与 shader 输入的类型匹配。请参阅以下示例："
+      }
+    ],
+    "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c": [
+      {
+        "cache_key": "e0a84ae609d1f71aaf87e581b0290b3d73473a34c227fd56016d5a3befcf8981",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "In this chapter, we’ll set up your environment for developing Vulkan\napplications and install some useful libraries. All the tools we’ll use,\nexcept for the compiler, are compatible with Windows, Linux and macOS, but the\nsteps for installing them differ a bit, which is why they’re described\nseparately here.",
+        "current": "在本章中，我们将设置用于开发 Vulkan 应用程序的环境并安装一些有用的库。除了编译器之外，我们将使用的所有工具都与 Windows、Linux 和 macOS 兼容，但安装它们的步骤略有不同，这就是为什么这里单独描述它们的原因。",
+        "proposed": "在本章中，我们将设置用于开发 Vulkan 应用程序的环境并安装一些有用的库。我们将使用的所有工具（编译器不包括在内）都与 Windows、Linux 和 macOS 兼容，但安装它们的步骤略有不同，因此这里将它们分开介绍。"
+      },
+      {
+        "cache_key": "5535b3abace48a8d1e545976a4098bd489234f63213609a88e7f28c658e5a93e",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "An unfortunate disadvantage is GLFW doesn’t work in Android or iOS; it is a\ndesktop-only solution. SDL does offer mobile support; however, mobile\nwindowing support is best done by interfacing with the Operating system such\n as using the JNI in Android.",
+        "current": "一个不幸的缺点是 GLFW 不适用于 Android 或 iOS；它是一个仅限桌面的解决方案。SDL 确实提供移动支持；然而，移动窗口支持最好通过与操作系统交互来完成，例如使用 Android 中的 JNI。",
+        "proposed": "一个不幸的缺点是 GLFW 不适用于 Android 或 iOS；它不是移动端解决方案，而是仅限桌面的方案。SDL 确实提供移动支持；然而，移动窗口支持最好通过与操作系统交互来完成，例如使用 Android 中的 JNI。"
+      },
+      {
+        "cache_key": "d81dd5c308963ea16c7e25ae05d76873f48465c8ecae113385b9820c0d507b4a",
+        "reason": "英文此处写作“LM”，但本段前文及上下文术语均为“GLM”，可能是漏写了字母 G；请核对源文。",
+        "status": "needs_review",
+        "english": "As a pure graphics api, Vulkan does not include a library for linear algebra operations, so we’ll have to download one.\nLM can also be installed with vcpkg like so: vcpkg install glm",
+        "current": "作为一个纯图形 API，Vulkan 不包含用于线性代数运算的库，因此我们必须下载一个。LM 也可以使用 vcpkg 安装，如下所示： vcpkg install glm",
+        "proposed": "作为一个纯图形 API，Vulkan 不包含用于线性代数运算的库，因此我们必须下载一个。GLM 也可以使用 vcpkg 安装，如下所示：vcpkg install glm"
+      },
+      {
+        "cache_key": "8c0b0878e9bbdf6e0f4d6d1054c4c03baccd1e1055eba83c4ee4976e10f7900f",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Tinyobjloader can be installed with vcpkg like so: vcpkg install tinyobjloader",
+        "current": "Tinyobjloader 可以与 vcpkg 一起安装，如下所示： vcpkg install tinyobjloader",
+        "proposed": "Tinyobjloader 可以使用 vcpkg 安装，如下所示： vcpkg install tinyobjloader"
+      },
+      {
+        "cache_key": "9a49dcd0633fe5cc7a9a69df68538e28954e8a2387aa04155ba6a204916056c9",
+        "reason": "英文末句在“otherwise setup by when the terminal executes”处语义不完整，无法确定终端执行的具体内容及其与环境变量设置的关系。",
+        "status": "needs_review",
+        "english": "You can get CLion from there.  We recommend installing\nfrom the jetbrains toolbox so it can keep CLion up to date automatically.  To\n use an IDE like CLion, we have to setup the environment variables that are\n otherwise setup by when the terminal executes",
+        "current": "您可以从那里获取 CLion 。我们建议从 jetbrains 工具箱进行安装，以便它可以自动使 CLion 保持最新状态。要使用像 CLion 这样的 IDE，我们必须设置环境变量，否则在终端执行时设置"
       }
     ],
     "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969": [
@@ -2513,6 +2474,58 @@
         "english_terms": "RenderDoc 尚不支持检查 Vulkan acceleration structure，但我们可以使用 Nsight Graphics 来验证我们的 BLAS/TLAS 是否正确构建。这有助于在我们在 shader 中依赖错误之前发现错误（例如错误的几何体计数、偏移）。"
       }
     ],
+    "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589": [
+      {
+        "cache_key": "67247a93057cc9c38bebdf5e01084a72c8fee12c0a52e46f1967a796fd62175f",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Memory Management - Efficiently allocate and deallocate memory for resources.",
+        "current": "内存管理 - 高效地分配和释放资源的内存。",
+        "proposed": "内存管理 - 高效地为资源分配和释放内存。"
+      },
+      {
+        "cache_key": "f8ec165485713dc4775c831e427d3f5626608353d3e54ae90a5c604144b24efe",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The global unload functionality provides a safety valve for major state transitions like level changes or application shutdown, where you want to ensure all resources are properly cleaned up regardless of their reference counts. This capability is essential for preventing resource leaks that could accumulate over long application runs.",
+        "current": "全局卸载功能为主要状态转换（如关卡更改或应用程序关闭）提供了安全阀，您希望确保所有资源都得到正确清理，无论其引用计数如何。此功能对于防止长时间应用程序运行时可能累积的资源泄漏至关重要。",
+        "proposed": "全局卸载功能为关卡更改或应用程序关闭等重大状态转换提供了保障机制，可用于确保所有资源都得到正确清理，无论其引用计数如何。此功能对于防止长时间应用程序运行时可能累积的资源泄漏至关重要。"
+      },
+      {
+        "cache_key": "e3b21ab9c4e09ccc7064efcb82f75631d67755db84abbc257949f398a82ec0f9",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Error handling at each stage prevents partial loading states that could leave the resource in an inconsistent condition. If image data loading fails, the function returns immediately without creating GPU resources, ensuring that the Texture object remains in a clean, unloaded state. This approach prevents resource leaks and makes error recovery more predictable for calling code.",
+        "current": "每个阶段的错误处理可防止部分加载状态，从而使资源处于不一致的状态。如果图像数据加载失败，该函数会立即返回，而不创建 GPU 资源，确保纹理对象保持干净、已卸载的状态。这种方法可以防止资源泄漏，并使调用代码的错误恢复更加可预测。",
+        "proposed": "每个阶段的错误处理可防止出现可能导致资源状态不一致的部分加载情况。如果图像数据加载失败，该函数会立即返回，而不创建 GPU 资源，确保 纹理 对象保持干净、已卸载的状态。这种方法可以防止资源泄漏，并使调用代码的错误恢复更加可预测。",
+        "english_terms": "每个阶段的错误处理可防止部分加载状态，从而使资源处于不一致的状态。如果 image 数据加载失败，该函数会立即返回，而不创建 GPU 资源，确保 texture 对象保持干净、已卸载的状态。这种方法可以防止资源泄漏，并使调用代码的错误恢复更加可预测。"
+      },
+      {
+        "cache_key": "62121d7f0b16762d8f3eeec6e2fe0f8f2a5c49f05b2634cf1515fb0a076ba2bd",
+        "reason": "占位符⟦3⟧对应的“映像”在此处指 Vulkan 图像，译法不准确；应与本段后文的“图像”保持一致。",
+        "status": "needs_review",
+        "english": "The cleanup sequence follows Vulkan’s object dependency requirements, where objects must be destroyed in reverse order of their creation to avoid validation errors and potential driver crashes. The sampler and image view depend on the image, so they must be destroyed first. The memory allocation is released last since it backs the image object.",
+        "current": "清理顺序遵循 Vulkan 的对象依赖要求，对象必须按照创建的相反顺序销毁，以避免验证错误和潜在的驱动程序崩溃。采样器和图像视图依赖于映像，因此必须首先销毁它们。内存分配最后释放，因为它为图像对象提供后备存储。",
+        "proposed": "清理顺序遵循 Vulkan 的对象依赖要求，对象必须按照创建的相反顺序销毁，以避免验证错误和潜在的驱动程序崩溃。采样器和图像视图依赖于图像，因此必须首先销毁它们。内存分配最后释放，因为它为图像对象提供后备存储。",
+        "english_terms": "清理顺序遵循 Vulkan 的对象依赖要求，对象必须按照创建的相反顺序销毁，以避免验证错误和潜在的驱动程序崩溃。sampler 和 image view 依赖于 image，因此必须首先销毁它们。memory allocation 最后释放，因为它为 image 对象提供后备存储。"
+      },
+      {
+        "cache_key": "17da9d0f7156aa5501cf133c44b3963ff0f09850e833d07a2cd789e0e4355e27",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "For large resources, it’s often beneficial to load them asynchronously to avoid blocking the main thread:",
+        "current": "对于大型资源，异步加载通常有益，以避免阻塞主线程：",
+        "proposed": "对于大型资源，通常最好采用异步加载，以避免阻塞主线程："
+      },
+      {
+        "cache_key": "35669ccbe1d0191c2e6c73fdf45b4c5ef43e246ee30a047c13557fcbd9c2dee9",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Resource Streaming",
+        "current": "  资源流",
+        "proposed": "  资源流式加载"
+      }
+    ],
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64": [
       {
         "cache_key": "88c014b94a0614069756b6570318b7b23f273e03d8387bfe1c757a3b51882956",
@@ -2548,16 +2561,6 @@
         "current": "验证层：启用 Vulkan 验证层来捕获同步问题。",
         "proposed": "验证层：启用 Vulkan 验证层来捕获同步问题。",
         "english_terms": "validation layer：启用 Vulkan validation layer 来捕获 synchronization 问题。"
-      }
-    ],
-    "bd6bb7d0b39eef87bccab6c9e9b6142abeaf124198701da5b4ea422f69d3f358": [
-      {
-        "cache_key": "a7d42f95e7050113ff10bc2278a7217779fc0abd05ac6bb09ca0b3f6df494be1",
-        "reason": "Edit exceeds the local correction budget",
-        "status": "rejected",
-        "english": "The reference counting system operates independently of the shared_ptr reference counting to provide application-level lifecycle control. This separation allows the resource manager to implement custom policies for resource retention and cleanup that go beyond simple memory management, such as keeping frequently used resources loaded even when not immediately referenced.",
-        "current": "引用计数系统独立于shared_ptr引用计数运行，以提供应用程序级生命周期控制。这种分离允许资源管理器实现资源保留和清理的自定义策略，这超出了简单的内存管理范围，例如即使没有立即引用，也可以保持加载经常使用的资源。",
-        "proposed": "引用计数系统独立于shared_ptr引用计数运行，以提供应用程序级生命周期控制。这种分离允许资源管理器实现资源保留和清理的自定义策略，这些策略超出了简单内存管理的范畴，例如，即使没有立即引用，也可以让常用资源保持加载状态。"
       }
     ],
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863": [
@@ -2883,9 +2886,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 61,
-  "pending": 384,
-  "priority_pending": 384,
+  "processed": 63,
+  "pending": 382,
+  "priority_pending": 382,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
