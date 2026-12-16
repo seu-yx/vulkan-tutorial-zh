@@ -915,8 +915,11 @@
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
+    "4dfb09bedcb6602a612668d1d86c006563fa3eaef39012099eb9d442b93833b5",
     "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
+    "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293",
+    "5d0a407592554d9347ecf442f0eeb93f130a3c67c726a3b4fe2a735e4247c357",
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
     "5dc4a193722b3cbf18027e2ac495dc6e4f383b6a7bded04644890ea129cd0d0c",
     "604493421608ca33211c1f6f88009837472e9592a7d5cbf503f2a55db030be05",
@@ -933,12 +936,14 @@
     "819fe254dcc9702d8dbbc00c1a51fd18c4fa6ce06c8b25ac27bb51cc35c7b58e",
     "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940",
     "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
+    "8d789ab46e3507db8de2c7ddd1bf3df6e3944ffc6df76f6436b49350c12b8aff",
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9",
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
+    "acee64e1f6f96374edd17ed40f0b9a4b70754a18ccb53a458c22ba2a66d057a4",
     "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
     "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
@@ -1065,7 +1070,6 @@
     "4d0cb1ad276b4eb999c626f75783dc6cc718ebd60fe8408daf3774fa3c330b77",
     "4d9464ecd24da062d67e627c590b183513b24ce14c25229df21b027e27c9cf46",
     "4dcf9cea1730488fe6e9add1cd81c7100c2a90a0ffda24303cb92887d2164630",
-    "4dfb09bedcb6602a612668d1d86c006563fa3eaef39012099eb9d442b93833b5",
     "4efe042a20340d13d481f0afe831398862ee2c669899f4d1077915189da72b06",
     "4fea18e07278b0b9576daafb5bc37af19440be4da7de24d804cd393f3b730a50",
     "5092470f304ee0084c4d6d4939137aa8ddcd2900e99aead1df3a680c75b6b49c",
@@ -1085,13 +1089,11 @@
     "5872ca94b38425b2cf85fa6529132d2e9a8faf15d843facb3d1823cc1ca54649",
     "5876062435b47848815fd7552bd729b2ae3b19a670a8185e79864b5f4b3ed13c",
     "596816c63257d8f8176f53782afeaa3d959f3436726a334edce00a4496270a03",
-    "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293",
     "5ab6957bdf2982c0c3812973c729ea3343bdd9601def9f079ddb5252c00c9bb3",
     "5b580cbbdfbb318a20ff35f0e3c7d280e76bb4b0a266a428096927975bba2fe8",
     "5c25588129cd50070f8b267a1668e7afd57fa7b9dca9878ae493df94823ec47f",
     "5c2d26d09669d3b1c700edeefb4d6b508668d1f01a4ffb28a895fadd61eb24fa",
     "5c50523d627cdb4ba2bcf93cac5b8d31f3f1a5e7a3addf65cab03e40f1c2a7d5",
-    "5d0a407592554d9347ecf442f0eeb93f130a3c67c726a3b4fe2a735e4247c357",
     "5dc4ce868ac95fe38a6b6c69bea430c6ffc10e4cb13a0d072954faa3f83ec7f2",
     "5ec724231e36ee4b6ca39dedfa50b444a5a954bd9b304d93736ab6c7837aff63",
     "6130be78f601ad223f3a62f5e78590521c39e25209e4c175386631dc22250cc6",
@@ -1159,7 +1161,6 @@
     "8bd3f08e7c90d98f637b219b5cb2b96a1313d0f49563caefc5a6623638790718",
     "8c73aeb49cb0e4ed7c0fd6e86b9992fc550a028278fbe5621b3dc7992c8ed9d7",
     "8d19e56eca45bdb612955eb806a4ed01930a9bf4f954b701b5b1c313af3ec9c2",
-    "8d789ab46e3507db8de2c7ddd1bf3df6e3944ffc6df76f6436b49350c12b8aff",
     "8dae7be7cb2dd54de110bf268ec5c942b11caef2b4c478dbfb27073fe3d9dc1c",
     "8df56acd3250e897d73e1ab4ac1afd11e7d7b2ef38d027b2f9e205767f349fa7",
     "8eb903a7e6ef5a1e097aa99eec4212c51569e7b23f599447ab1a6110b1493457",
@@ -1208,7 +1209,6 @@
     "aace81151052b364f80aa822aa5c3b5fc4ac1766826731e9e4615010cb76eef1",
     "aba866ff73b737085f1c992307409a6c2f7cb9b9509128cc817b119368219e30",
     "ac700a23c98329e5451ce974c86f93efaf36159ddbaf80d77e1011d8085efa86",
-    "acee64e1f6f96374edd17ed40f0b9a4b70754a18ccb53a458c22ba2a66d057a4",
     "ad6388baa213f236d86282f3a6b5df0c6d76bf30e0c896eff3ce2aedfcc9a00c",
     "ada648c50ff6aa5e33284ed1ba7123a2d9a9a7c4c8e1731afbf04bd212ccacf0",
     "adb6ffce03a52f3cbfed80048b000fe9bbd003cb237b715cecbf633766840e79",
@@ -1906,6 +1906,16 @@
         "reason": "Edit exceeds the local correction budget"
       }
     ],
+    "4dfb09bedcb6602a612668d1d86c006563fa3eaef39012099eb9d442b93833b5": [
+      {
+        "cache_key": "43a670a2e3457ad1177a7be19bf31b093de747766640f9b7840c4f2ee918dcbf",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Update the UBO each frame from the camera (view/proj) and model transform",
+        "current": "从相机（视图/投影）和模型变换更新每一帧的UBO",
+        "proposed": "根据相机（视图/投影）和模型变换更新每帧的UBO"
+      }
+    ],
     "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532": [
       {
         "cache_key": "4575dd420610e1ca50ba6e12cdc14aa8e5c6b0a7e6755ce242f9b1316babca39",
@@ -1915,6 +1925,52 @@
         "current": "顶点 和  索引缓冲区",
         "proposed": "中文显示：顶点和索引缓冲区；保留英文术语显示：vertex 和 index buffer",
         "english_terms": "vertex 和  index buffer"
+      }
+    ],
+    "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293": [
+      {
+        "cache_key": "9dcf1d335de6b4f946c2556742144b0f6ed46bbb3162ba2078be146923e94d4a",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Where:",
+        "current": "在哪里：",
+        "proposed": "其中："
+      },
+      {
+        "cache_key": "c47fb523d2b43a53a2aab66906c8edc147d49d72a8348338876a6b699636180c",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "D is the Normal Distribution Function (NDF)",
+        "current": "D 是正态分布函数 (NDF)",
+        "proposed": "D 是法线分布函数 (NDF)"
+      },
+      {
+        "cache_key": "1cec503d2bf2050c37c89e2b27ba0f59a8b98c5b79fb3cf7d21d68b900fdb44b",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Ambient Occlusion : Approximates how much ambient light a surface point receives",
+        "current": " 环境光遮挡 ：近似表面点接收的环境光量",
+        "proposed": " 环境光遮挡 ：估算表面点接收的环境光量",
+        "english_terms": " 环境光遮挡 ：近似 surface 点接收的环境光量"
+      },
+      {
+        "cache_key": "83b47b968d3337bd4877dad28091235beb3f71613e0f9d65e87a296e483bfa10",
+        "reason": "现有语序将“推送常量”误解为材料属性的所属物；英文表示使用推送常量来传递材质属性，调整语序超出此块的编辑字符限制。",
+        "status": "needs_review",
+        "english": "How to use push constants for material properties",
+        "current": "如何使用材料属性的推送常量",
+        "proposed": "如何使用推送常量传递材质属性",
+        "english_terms": "如何使用材料属性的 push constant"
+      }
+    ],
+    "5d0a407592554d9347ecf442f0eeb93f130a3c67c726a3b4fe2a735e4247c357": [
+      {
+        "cache_key": "923864a5c3fbcb906977623e6eb803c80ce7231c5ceb3227df5fe36f4ed15334",
+        "reason": "“更具凝聚力和用户友好的”结构不自然，且在允许的修改字符数内无法准确表达 cohesive and user-friendly。",
+        "status": "needs_review",
+        "english": "By addressing these questions, you can create a more cohesive and user-friendly 3D application.",
+        "current": "通过解决这些问题，您可以创建更具凝聚力和用户友好的 3D 应用程序。",
+        "proposed": "通过解决这些问题，您可以创建一个更协调、更易用的 3D 应用程序。"
       }
     ],
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c": [
@@ -2291,6 +2347,80 @@
         "english_terms": "我们为其传递了 nullptr 参数的第二个参数引用了可选的 vk::raii::PipelineCache 对象。pipeline cache 可用于存储和重用与管道创建相关的数据，这些数据可在多次调用 vk::raii::Pipeline 构造函数时重用，甚至可跨程序执行重用（如果缓存存储到文件中）。这使得以后可以显着加快管道创建速度。我们将在 pipeline cache 章节中讨论这个问题。"
       }
     ],
+    "8d789ab46e3507db8de2c7ddd1bf3df6e3944ffc6df76f6436b49350c12b8aff": [
+      {
+        "cache_key": "60be20e18b219d9edbda781763a29e00c377ee9cf03fc566a62285c97d3710bc",
+        "reason": "标题中的“动作翻译”容易被理解为动作的翻译；英文指将键盘输入转换为相机移动指令。",
+        "status": "needs_review",
+        "english": "Input Integration: Keyboard Input Processing and Movement Translation",
+        "current": "输入集成：键盘输入处理和动作翻译",
+        "proposed": "输入集成：键盘输入处理和移动指令转换"
+      },
+      {
+        "cache_key": "f193232e994459ec50ac0124aed367c8ce5a1b108c154115befce139c4f5e9ca",
+        "reason": "“帧速率独立性”表达生硬，且没有清楚说明通过正确处理可使移动不受帧率影响。",
+        "status": "needs_review",
+        "english": "First, we handle discrete directional input from keyboards, translating key presses into camera movement commands with proper frame-rate independence.",
+        "current": "首先，我们处理来自键盘的离散方向输入，将按键转换为具有适当帧速率独立性的相机移动命令。",
+        "proposed": "首先，我们处理来自键盘的离散方向输入，将按键转换为相机移动指令，并确保运动不受帧率影响。"
+      },
+      {
+        "cache_key": "01bce29889eb34a9e0a78f6e15225da8e02b6353280515b29f9f20b3cdc91786",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The mouse callback demonstrates the complexities of handling continuous input in event-driven systems. The static variables maintain state between callback invocations, which is necessary because mouse movement is reported as absolute positions rather than relative deltas. The first-mouse handling prevents jarring camera jumps when the mouse cursor is first captured.",
+        "current": "鼠标回调演示了在事件驱动系统中处理连续输入的复杂性。静态变量维护回调调用之间的状态，这是必要的，因为鼠标移动被报告为绝对位置而不是相对增量。首次捕获鼠标光标时，首次鼠标处理可防止相机跳跃。",
+        "proposed": "鼠标回调演示了在事件驱动系统中处理连续输入的复杂性。静态变量维护回调调用之间的状态，这是必要的，因为鼠标移动被报告为绝对位置而不是相对增量。首次鼠标事件处理可防止捕获鼠标光标时相机突然跳动。"
+      },
+      {
+        "cache_key": "3d8f582585acbc745d62b1a6d54f0e440a675b6e808625bd704dbf5080dc3a32",
+        "reason": "英文标题指第三人称相机的设计，不是第三人称视角的设计；在 max_edit_chars 限制内无法安全替换。",
+        "status": "needs_review",
+        "english": "Third-Person Camera Design",
+        "current": "  第三人称视角设计",
+        "proposed": "第三人称相机设计"
+      },
+      {
+        "cache_key": "e156078e3acf62a092d639db75e4510782d31e65843f911eced49e721d158208",
+        "reason": "“一致看法”误译了 view；英文指对角色保持稳定、一致的视野。",
+        "status": "needs_review",
+        "english": "Maintain a consistent view of the character",
+        "current": "保持对角色的一致看法",
+        "proposed": "始终保持对角色的稳定视野"
+      },
+      {
+        "cache_key": "ba178a5bb41b7f89aeef650c6c6c48090159a18742da87611fda59587723e321",
+        "reason": "“排列一个真正的相机”搭配不当；英文是让读者想象如何摆放真实相机。",
+        "status": "needs_review",
+        "english": "Think of it like lining up a real camera:",
+        "current": "可以把它想象成排列一个真正的相机：",
+        "proposed": "可以把它想象成摆放一台真正的相机："
+      },
+      {
+        "cache_key": "f98cf0f698d6e79a475b2308b59cb082a6ac5da4081af7cea4c09bfdf76bb6de",
+        "reason": "“取景什么”表达不自然；英文是在询问要把什么放在取景器画面中央。",
+        "status": "needs_review",
+        "english": "Target: “What am I framing in the center of the viewfinder?”",
+        "current": "目标：“我在取景器中央取景什么？”",
+        "proposed": "目标：“我想把什么置于取景器画面中央？”"
+      },
+      {
+        "cache_key": "68d4edc897e89f0aeb662d07ec5339c63cb4f055da3a20642e81d7399ea9ca5d",
+        "reason": "英文表达虽不够流畅，但明确提到理解相机架构的 FSM 设计，并管理有助于实现平滑运动的内部计算状态；当前译文“帮助解决平滑的相机运动问题”不准确。",
+        "status": "needs_review",
+        "english": "To get smooth camera motion, we need to be able to understand the FSM (Finite State Machine) design of the Camera architecture. We manage the internal computational state required for intelligent positioning decisions and to help solve smooth camera motion.",
+        "current": "为了获得平滑的相机运动，我们需要能够理解相机架构的 FSM（有限状态机）设计。我们管理智能定位决策所需的内部计算状态，并帮助解决平滑的相机运动问题。",
+        "proposed": "为了实现平滑的相机运动，我们需要理解相机架构中的 FSM（有限状态机）设计，并管理智能定位决策所需的内部计算状态，以帮助实现平滑运动。"
+      },
+      {
+        "cache_key": "80ad0f346f2f0a1a6f553326bf794cb0783ab89ca1ad356371b385748796f9cb",
+        "reason": "“环境意识”和“平衡平滑用于响应灵敏且稳定的运动”均不自然，未清楚表达适中高度便于观察环境、平滑设置兼顾响应与稳定。",
+        "status": "needs_review",
+        "english": "The public interface design balances ease of use with powerful functionality, providing sensible defaults that work well for common third-person scenarios while allowing full customization when needed. The default values are chosen based on common third-person game requirements: medium distance for good character visibility, moderate height for environmental awareness, and balanced smoothing for responsive yet stable motion.",
+        "current": "公共界面设计平衡了易用性和强大的功能，提供了适合常见第三人称场景的合理默认值，同时允许在需要时进行完全自定义。默认值是根据常见的第三人称游戏要求选择的：中等距离用于良好的角色可视性，中等高度用于环境意识，平衡平滑用于响应灵敏且稳定的运动。",
+        "proposed": "公共界面设计平衡了易用性和强大的功能，提供了适合常见第三人称场景的合理默认值，同时允许在需要时进行完全自定义。默认值是根据常见的第三人称游戏要求选择的：中等距离用于良好的角色可视性，适中的高度便于观察周围环境，适度的平滑则兼顾响应速度与运动稳定性。"
+      }
+    ],
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9": [
       {
         "cache_key": "1b6d8367295daba2de9b6eda16baf6cdfcbf51512ca00da3aa735130f4e0663f",
@@ -2392,6 +2522,41 @@
         "current": "正如您所看到的，您应该使用颜色通道数量与着色器数据类型中的分量数量相匹配的格式。允许使用多于着色器中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与着色器输入的类型匹配。请参阅以下示例：",
         "proposed": "正如您所看到的，您应该使用颜色通道数量与着色器数据类型中的分量数量相匹配的格式。允许使用多于着色器中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与着色器输入的类型匹配。请参阅以下示例：",
         "english_terms": "正如您所看到的，您应该使用颜色通道数量与 shader 数据类型中的分量数量相匹配的格式。允许使用多于 shader 中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与 shader 输入的类型匹配。请参阅以下示例："
+      }
+    ],
+    "acee64e1f6f96374edd17ed40f0b9a4b70754a18ccb53a458c22ba2a66d057a4": [
+      {
+        "cache_key": "fe5c04a23f047feaf347e2b34e72bd3237d7d3fa0172028c571069ec0ad6c2c4",
+        "reason": "译文只说“更准确”，漏掉了 more physically accurate 中“更符合物理规律”的含义，超出本块可编辑字符数。",
+        "status": "needs_review",
+        "english": "Advantages : More physically accurate than Phong or Blinn-Phong",
+        "current": "优点：比 Phong 或 Blinn-Phong 更准确",
+        "proposed": "优点：比 Phong 或 Blinn-Phong 更符合物理规律"
+      },
+      {
+        "cache_key": "a3a33757e951011dea1df87d735325ea6dc61baf15401dce78d9b8a0c1c3ef13",
+        "reason": "显示有误：译出的书名后出现不匹配的右书名号，显示为“基于物理的渲染》一书”；请检查受保护术语中的标点。",
+        "status": "needs_review",
+        "english": "For comprehensive information on PBR, see the Physically Based Rendering book .",
+        "current": "有关 PBR 的全面信息，请参阅基于物理的渲染》一书。",
+        "english_terms": "有关 PBR 的全面信息，请参阅 physically based rendering》一书。"
+      },
+      {
+        "cache_key": "16351c4a2a2593731616d96c1eedde7440cb6964b645751bf96a5347dff63e6e",
+        "reason": "显示有误：书名开头有多余空格，且书名与连字符之间出现多余空格；请检查受保护术语及其周围空格。",
+        "status": "needs_review",
+        "english": "Physically Based Rendering: From Theory to Implementation - The definitive book on PBR",
+        "current": " 基于物理的渲染：从理论到实现  - PBR 权威书籍",
+        "english_terms": " physically based rendering：从理论到实现  - PBR 权威书籍"
+      },
+      {
+        "cache_key": "5b6c317b9df22831b9189d252b55c02061275b393cb1dc4357a3e537c58d548b",
+        "reason": "“灯丝材质系统”把 Filament 当作普通名词翻译了；这里是产品名称，应保留英文名称。",
+        "status": "needs_review",
+        "english": "Filament Material System - Google’s real-time PBR rendering engine documentation",
+        "current": "灯丝材质系统 - Google 的实时 PBR 渲染引擎文档",
+        "proposed": "Filament 材质系统 - Google 的实时 PBR 渲染引擎文档",
+        "english_terms": "灯丝材质系统 - Google 的实时 PBR rendering 引擎文档"
       }
     ],
     "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c": [
@@ -2886,9 +3051,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 63,
-  "pending": 382,
-  "priority_pending": 382,
+  "processed": 68,
+  "pending": 377,
+  "priority_pending": 377,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
