@@ -262,9 +262,7 @@
     if (state.catalog) renderNavigation();
     if (state.page) { updatePageHeading(); buildToc(); updatePageLinks(); }
   }
-  const searchDialog = $('#search-dialog');
-  const searchInput = $('#chapter-search');
-  const results = $('#search-results');
+  let searchDialog, searchInput, results;
 
   function openSearch() {
     if (!state.catalog) return;
@@ -310,6 +308,9 @@
     renderSearch();
   }
   function bindSearch() {
+    searchDialog = $('#search-dialog');
+    searchInput = $('#chapter-search');
+    results = $('#search-results');
     $('#header-search').addEventListener('click', openSearch);
     $('#search-toggle').addEventListener('click', openSearch);
     $('#search-close').addEventListener('click', closeSearch);
