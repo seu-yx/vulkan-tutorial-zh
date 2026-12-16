@@ -897,6 +897,7 @@
   "completed": [
     "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa",
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
+    "07539db02bfc12b91c6abb3e1677d3ab4b4bd34718aee064911d3d6dba66ad01",
     "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993",
     "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
@@ -909,6 +910,7 @@
     "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
+    "2cffdc24697f4a76ecc02101534437edb8be8c1b472699756b9436077785cd4d",
     "30d208d7c03306157aeb58d5d3ddcd871f51f47573599739c9ca61d909f0a5a6",
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
     "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
@@ -932,6 +934,7 @@
     "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
+    "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
     "819fe254dcc9702d8dbbc00c1a51fd18c4fa6ce06c8b25ac27bb51cc35c7b58e",
     "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940",
@@ -952,6 +955,7 @@
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
     "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
+    "c0c239dac74159eca3fddd18e5f6075a2110a47f8bacf9d9ad292b2a2e8e467e",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
@@ -961,6 +965,7 @@
     "d7e6a146ebb9425a7f7e668e19718d5757ef5c47ee98be3d3b6dda0b90087ef8",
     "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
+    "eabd9fdb23125219d58ec9972098aecdf4c787c689a6093f0abcb7ccf488adc6",
     "eae35ab71280a2be504bfe0ac5cf975b29130ff09d27455b5555d0eddee496a9",
     "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4",
     "f4d99b2d84ccc884c9079138f5eb4dbf643aaaa07b9573f3bb3c81acd50cf1a0",
@@ -981,7 +986,6 @@
     "04fd26224ef0874a9feb0f4b83c900eec47b7fd8c29b35b699889c0fc0e3178c",
     "053113d5c436b96872844f885bdffbf88040e81496a6103be3393c3544f9cf31",
     "06fdfc17739f0ab03516d2ef944117023b2d3201fed879183533ab43494a2f7b",
-    "07539db02bfc12b91c6abb3e1677d3ab4b4bd34718aee064911d3d6dba66ad01",
     "075f409a7ac198c3840ec811e775b8435c3318d0c6a96e2354f9fe7e73441db3",
     "07a79f3499284af566d8c211ae944c368550a0f9c06bcc8c50a28f32d68702fe",
     "07ebbfebcd4c7441b9dc0ecac9ad019a73ac8fbff6d02f96e0d472b7dc303deb",
@@ -1030,7 +1034,6 @@
     "2baac01f0264451fdb23de9fa38876571cae4b24e2162100f47608d4d5f8d3d3",
     "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021",
     "2cf0e2685895ede27852152956e475f7cbd7db3c6f4139714c1516104aef2a5a",
-    "2cffdc24697f4a76ecc02101534437edb8be8c1b472699756b9436077785cd4d",
     "2ddd48603c3a73b6651bda50ad9a82e4941ecdb28a0ebfa02991b16f29beba8d",
     "2e5e03d742f0994cb0a0ee3a12333e4b9f5b7110aef6ec2b90c3fa3e97f6b9dd",
     "2e93ae20e0c9250b2da38d82db11fdbe6dff6cbde11a91b943a752c9df4fc2a2",
@@ -1136,7 +1139,6 @@
     "750339f27b7c91f4adca791f27b6f061cd9b1cb26c07b2569a331e00008bfb5b",
     "7520769bb9284e9b5ff79464a95059b941e3d7e1ac9e69c6e5d89120a726657a",
     "758375008c1e5c445970eb7239a49ca5ea76d6cf05069e6bcee1f16c6aa28ac1",
-    "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9",
     "781c00f13d10d8b5ee981169be2c943cc1a4554fa9a141b7a2a21f47af6d22c1",
     "785cbbfa9d7ccb7c956b6cf735977f166d16b9cbab1f00f68efa13b50e1b1261",
     "78da99f34ebac46bea5b13dd8a41c85cb0371f205316462f1d1c5ef5a6e4e76b",
@@ -1243,7 +1245,6 @@
     "bee9827679c64e704d0333d0d192de057b46a426e1e68536f3b9e650369a1f64",
     "bee9923382754f85858d0ddfae3650b0db84b7a2a228521ff6124350e77957c8",
     "c06e1fc562a4bc56e0d52aeadf5567af6156e8070c18d6d815fc1e5f14d544e5",
-    "c0c239dac74159eca3fddd18e5f6075a2110a47f8bacf9d9ad292b2a2e8e467e",
     "c1ed23ee96b145e1bec897059a204f1d64e48cac8d488015a9ff5ec9a81f8841",
     "c2c633f0c303e78818c8a037de6d738a8352ab1e9e7c6c8523f77911364d9c2d",
     "c2e865bb6155add16ab76605b12d116b5bd8c7833e73b6eb01ef63e4f12c145b",
@@ -1304,7 +1305,6 @@
     "e61d098e99e7095570f2da99fe8939b4fdb6bed20d6e3070a8249880a4e0e4e9",
     "e85296154daf73687c0631efea854dd25919c5124b36c5de38d02ca7fd8efb4e",
     "e8e60973c59b499cd6ea24fa8b060893e6e3a0444732770637b7cfd6ecf68849",
-    "eabd9fdb23125219d58ec9972098aecdf4c787c689a6093f0abcb7ccf488adc6",
     "eadada7ac2bb7a860bd1209f16d02525756c3d41dcf03eb3882942478dc9f912",
     "eb25e16039503247ce0d4aa852fe57b7e49760aceed9f55e96f430b01e9fc494",
     "eb2edcbe25a06cc38780b4e4fb1586246bc3bca389bce0ca98da1fb638c82d01",
@@ -1503,6 +1503,26 @@
         "english": "Next, take advantage of the install_dependencies_* scripts to ensure you have all necessary dependencies.",
         "current": "接下来，利用 install_dependency_* 脚本确保您拥有所有必要的依赖项。",
         "proposed": "接下来，利用 install_dependencies_* 脚本确保您拥有所有必要的依赖项。"
+      }
+    ],
+    "07539db02bfc12b91c6abb3e1677d3ab4b4bd34718aee064911d3d6dba66ad01": [
+      {
+        "cache_key": "1cdac70d11da69a00ba7fe969d6718b8be35afa436427d4afbaa3aa6bf0df65b",
+        "reason": "“顶点”和“和”之间出现多余空格，“和”后还有重复空格，导致该术语显示不自然。",
+        "status": "needs_review",
+        "english": "Vertex and index buffers",
+        "current": "顶点 和  索引缓冲区",
+        "proposed": "顶点和索引缓冲区",
+        "english_terms": "vertex 和  index buffer"
+      },
+      {
+        "cache_key": "0a8bf524895d17be17ce889fc9b428c5763935415ae824b38b74cab3b5c0bb49",
+        "reason": "“纹理”和“映射”之间及末尾有多余空格，导致该术语显示不自然。",
+        "status": "needs_review",
+        "english": "Texture mapping",
+        "current": "纹理 映射 ",
+        "proposed": "纹理映射",
+        "english_terms": "texture mapping "
       }
     ],
     "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993": [
@@ -1747,6 +1767,76 @@
         "current": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
         "proposed": "subresourceRange 字段描述了图像的用途以及应该访问图像的哪一部分。我们的图像将用作颜色目标，无需设置任何 mipmap 级别，也不使用多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示：",
         "english_terms": "subresourceRange 字段描述了 image 的用途以及应该访问 image 的哪一部分。我们的 image 将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示："
+      }
+    ],
+    "2cffdc24697f4a76ecc02101534437edb8be8c1b472699756b9436077785cd4d": [
+      {
+        "cache_key": "08d88cbec03eb6ecba8510d3422e36d89c4744433a8956a7f301aec9d47c288a",
+        "reason": "中文术语显示为“渲染通道 Integration”，其中 Integration 未译，标题读起来不自然。",
+        "status": "needs_review",
+        "english": "Render Pass Integration : Consider whether to use a separate render pass or subpass for the GUI",
+        "current": "渲染通道 Integration：考虑是否为 GUI 使用单独的渲染通道或子通道",
+        "proposed": "渲染通道集成：考虑是否为 GUI 使用单独的渲染通道或子通道",
+        "english_terms": "render pass Integration：考虑是否为 GUI 使用单独的 render pass 或 subpass"
+      },
+      {
+        "cache_key": "a3a406cb5ce5ba24a4040ca144994467b8c064fdc34b6901cbce5e4c2b3204ed",
+        "reason": "“分配一组”未明确表达英文所指的 descriptor set，可能被理解为分配一组纹理。",
+        "status": "needs_review",
+        "english": "Allocate one set per texture you want to show in ImGui.",
+        "current": "为每个要在 ImGui 中显示的纹理分配一组。",
+        "proposed": "为每个要在 ImGui 中显示的纹理分配一个描述符集。",
+        "english_terms": "为每个要在 ImGui 中显示的 texture 分配一组。"
+      },
+      {
+        "cache_key": "1a05c25223eabf0dc13f0fad6f646c948262a8c8a541b170b11880d6ac1a8249",
+        "reason": "中文中“纹理 ImGui 管理器”的词序与英文“Texture Manager for ImGui”不符。",
+        "status": "needs_review",
+        "english": "Complete Example: Texture Manager for ImGui",
+        "current": "完整示例：纹理 ImGui 管理器",
+        "proposed": "完整示例：ImGui 纹理管理器",
+        "english_terms": "完整示例：texture ImGui 管理器"
+      },
+      {
+        "cache_key": "54727119d0dfec7db3cf0ecffd06ee4e8c6d41bad5ee9f2adfa8087df9976084",
+        "reason": "中文术语显示为“纹理 Size”，Size 未译，标题与正文词组不自然。",
+        "status": "needs_review",
+        "english": "Texture Size : Consider using smaller preview versions of textures for the UI",
+        "current": "纹理 Size：考虑为 UI 使用较小的纹理预览版本",
+        "proposed": "纹理尺寸：考虑为 UI 使用较小的纹理预览版本",
+        "english_terms": "texture Size：考虑为 UI 使用较小的 texture 预览版本"
+      },
+      {
+        "cache_key": "c058141afa4d7290c71243d3b9c5a937b4159b503185307fb6407800139ac211",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "For object picking to work, you need to implement ray-object intersection tests. Here’s a simple example for sphere intersection:",
+        "current": "为了使对象拾取起作用，您需要实现光线与对象的相交测试。这是球体相交的一个简单示例：",
+        "proposed": "要使对象拾取功能正常工作，您需要实现光线与对象的相交测试。这是球体相交的一个简单示例："
+      },
+      {
+        "cache_key": "baca2bcb29d1d8b0036d5d6782567c9e33b9704da758b649860e3b6bdc6289eb",
+        "reason": "“可视化选择”搭配不自然，未清楚表达将已选对象的选中状态可视化。",
+        "status": "needs_review",
+        "english": "Once an object is selected, you can visualize the selection:",
+        "current": "选择对象后，您可以可视化选择：",
+        "proposed": "选择对象后，您可以将选中状态可视化："
+      },
+      {
+        "cache_key": "b9de4d16934ea78b431369d251445b671ba6f100d6bac5dfdaea83756d8c6c02",
+        "reason": "当前词序形成“对 使用 3D 交互”，不符合英文列表标题“Use 3D Interaction for”。",
+        "status": "needs_review",
+        "english": "Use 3D Interaction for :",
+        "current": "对  使用 3D 交互：",
+        "proposed": "适用于 3D 交互的场景："
+      },
+      {
+        "cache_key": "9f2462a1a42c85eba5275c68fa7e71dbf369703afaf4a8f2c58aeac77e337477",
+        "reason": "“小玩意”不适合表达 3D 变换用的 gizmos，术语含义不准确。",
+        "status": "needs_review",
+        "english": "Gizmos for 3D transformation with precise control",
+        "current": "用于精确控制的 3D 变换的小玩意",
+        "proposed": "用于精确控制的 3D 变换操纵器"
       }
     ],
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480": [
@@ -2244,6 +2334,59 @@
         "english": "Because handling resized windows takes special care that we’ll look into later,\ndisable it for now with another window hint call:",
         "current": "因为处理调整大小的窗口需要特别小心，我们稍后会研究这一点，所以现在使用另一个窗口提示调用禁用它：",
         "proposed": "因为处理窗口大小调整需要特别小心，我们稍后会研究这一点，所以现在使用另一个窗口提示调用禁用它："
+      }
+    ],
+    "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9": [
+      {
+        "cache_key": "a0cec2e5c5f0da34ec9448d01711ebdd1c623aee6970cc264b22c538d0066308",
+        "reason": "“Dear ImGui”是项目名称的一部分，不应将 Dear 译成“亲爱的”；现有译法会被理解为称呼。",
+        "status": "needs_review",
+        "english": "In this section, we’ll explore how to properly integrate ImGui rendering with the Vulkan rendering pipeline. While we’ve already covered the basic setup in the \"Setting Up Dear ImGui\" section, here we’ll dive deeper into the technical details of how ImGui works with Vulkan and how to optimize the integration.",
+        "current": "在本节中，我们将探讨如何将 ImGui 渲染与 Vulkan 渲染管线正确集成。虽然我们已经在“设置亲爱的 ImGui”部分中介绍了基本设置，但在这里我们将更深入地了解 ImGui 如何与 Vulkan 配合使用以及如何优化集成的技术细节。",
+        "proposed": "在本节中，我们将探讨如何将 ImGui 渲染与 Vulkan 渲染管线正确集成。虽然我们已经在“设置 Dear ImGui”部分中介绍了基本设置，但在这里我们将更深入地了解 ImGui 如何与 Vulkan 配合使用以及如何优化集成的技术细节。",
+        "english_terms": "在本节中，我们将探讨如何将 ImGui rendering 与 Vulkan rendering pipeline 正确集成。虽然我们已经在“设置亲爱的 ImGui”部分中介绍了基本设置，但在这里我们将更深入地了解 ImGui 如何与 Vulkan 配合使用以及如何优化集成的技术细节。"
+      },
+      {
+        "cache_key": "c6f155d50aa529bb4531eb0c58d9acd258c6c19826b71531809faced57233e8e",
+        "reason": "Frame 在此处指图形渲染帧，而不是“框架”；“准备框架”这一受保护短语无法在编辑中修正。",
+        "status": "needs_review",
+        "english": "Prepare Frame : Begin a new frame in ImGui and create UI elements",
+        "current": "准备框架：在 ImGui 中开始一个新框架并创建 UI 元素",
+        "proposed": "准备帧：在 ImGui 中开始一个新帧并创建 UI 元素"
+      },
+      {
+        "cache_key": "97793640607c75fc4229bf8bad712e4629115cbafe4a54e8192e0fedf75cea5a",
+        "reason": "“以任何格式排列图像数据”容易被理解为任意格式；英文指驱动程序采用能为预期用途提供最佳性能的格式。",
+        "status": "needs_review",
+        "english": "Image layout transitions happen automatically based on our specifications, with the GPU driver handling the necessary memory barriers and cache flushes to ensure data coherency. The optimal layouts we specify here tell the driver to arrange the image data in whatever format provides the best performance for the intended usage, rather than forcing a specific memory organization.",
+        "current": "图像布局转换根据我们的规范自动发生，GPU 驱动程序处理必要的内存屏障和缓存刷新以确保数据一致性。我们在这里指定的最佳布局告诉驱动程序以任何格式排列图像数据，为预期用途提供最佳性能，而不是强制特定的内存组织。",
+        "proposed": "图像布局转换会根据我们的规范自动进行，GPU 驱动程序负责处理必要的内存屏障和缓存刷新，以确保数据一致性。我们在此指定的最佳布局会告知驱动程序以能为预期用途提供最佳性能的格式排列图像数据，而不是强制采用特定的内存组织方式。",
+        "english_terms": "image layout transition 根据我们的规范自动发生，GPU 驱动程序处理必要的 memory barrier 和缓存刷新以确保数据一致性。我们在这里指定的最佳布局告诉驱动程序以任何格式排列 image 数据，为预期用途提供最佳性能，而不是强制特定的内存组织。"
+      },
+      {
+        "cache_key": "03ee33f0525218ca821cfa2e0c57cab14a107c14f7348d121ae7fb9e66342ea8",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The scene rendering phase operates within the rendering context we established, with the GPU automatically handling depth testing, color blending, and other rasterization operations according to our pipeline configurations. All draw commands issued between beginRendering and endRendering will target our configured attachments with the specified clear and store behaviors.",
+        "current": "场景渲染阶段在我们建立的渲染上下文中运行，GPU 根据我们的管线配置自动处理深度测试、颜色混合和其他光栅化操作。在 beginRendering 和 endRendering 之间发出的所有绘制命令都将以指定的清除和存储行为为目标配置附件。",
+        "proposed": "场景渲染阶段在我们建立的渲染上下文中运行，GPU 根据我们的管线配置自动处理深度测试、颜色混合和其他 光栅化 操作。在 beginRendering 和 endRendering 之间发出的所有绘制命令都将针对已配置的附件，并采用指定的清除和存储行为。",
+        "english_terms": "场景 rendering 阶段在我们建立的 rendering 上下文中运行，GPU 根据我们的 pipeline 配置自动处理深度测试、color blending 和其他 rasterization 操作。在 beginRendering 和 endRendering 之间发出的所有绘制命令都将以指定的清除和存储行为为目标配置 attachment。"
+      },
+      {
+        "cache_key": "926129ff9a4de0a0b88816cfe2a5d7765fa2c91f6960a13e2a9a4501156ed378",
+        "reason": "句式“将所有内容放在一个将……集成的完整示例中”不通顺，需调整句子结构，超过允许的局部编辑范围。",
+        "status": "needs_review",
+        "english": "Let’s put everything together in a complete example that integrates ImGui with a Vulkan application:",
+        "current": "让我们将所有内容放在一个将 ImGui 与 Vulkan 应用程序集成的完整示例中：",
+        "proposed": "让我们通过一个完整示例，将 ImGui 与 Vulkan 应用程序集成起来："
+      },
+      {
+        "cache_key": "51006098cbc7886a16b9f0e2a2456f2a31212e37f10f5fcf51459e19f27576d7",
+        "reason": "“以一种跨不同平台工作的方式”表达生硬，需重组句子才能自然表达跨平台封装的意思，超过允许的局部编辑范围。",
+        "status": "needs_review",
+        "english": "To encapsulate all the ImGui functionality in a way that works across different platforms, let’s create a utility class similar to the one mentioned in the Vulkan-Samples repository:",
+        "current": "为了以一种跨不同平台工作的方式封装所有 ImGui 功能，让我们创建一个类似于 Vulkan-Samples 存储库中提到的实用程序类：",
+        "proposed": "为了跨平台封装 ImGui 的所有功能，让我们创建一个类似于 Vulkan-Samples 存储库中提到的实用程序类："
       }
     ],
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb": [
@@ -3093,6 +3236,17 @@
         "proposed": "如果在 macOS 上使用最新的 MoltenVK SDK，vk::raii::createInstance 或 vk::raii::Instance 构造函数可能会抛出 vk::Result::eErrorIncompatibleDriver。根据《入门说明》，从 Vulkan SDK 1.3.216 开始，VK_KHR_PORTABILITY_subset 扩展是强制性的。"
       }
     ],
+    "eabd9fdb23125219d58ec9972098aecdf4c787c689a6093f0abcb7ccf488adc6": [
+      {
+        "cache_key": "1c10094a480a1019f8d9693caa7ea91396fa556f2936d14b44658e7a00f1ad98",
+        "reason": "“每个顶点工作”不够通顺；英文指避免为坐标变换执行逐顶点处理，受修改字符数限制无法安全改成自然表述。",
+        "status": "needs_review",
+        "english": "This keeps the shader simple and avoids per-vertex work for coordinate transforms.",
+        "current": "这使着色器保持简单，并避免了坐标变换的每个顶点工作。",
+        "proposed": "这使着色器保持简单，并避免对每个顶点执行坐标变换。",
+        "english_terms": "这使 shader 保持简单，并避免了坐标变换的每个 vertex 工作。"
+      }
+    ],
     "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4": [
       {
         "cache_key": "c15721e8535c3e38b23eced53d4006341837ee162ca72f31b6b19be182b973cb",
@@ -3240,9 +3394,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 73,
-  "pending": 372,
-  "priority_pending": 372,
+  "processed": 78,
+  "pending": 367,
+  "priority_pending": 367,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
