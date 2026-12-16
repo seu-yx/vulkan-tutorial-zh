@@ -937,10 +937,13 @@
     "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940",
     "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
     "8d789ab46e3507db8de2c7ddd1bf3df6e3944ffc6df76f6436b49350c12b8aff",
+    "8df56acd3250e897d73e1ab4ac1afd11e7d7b2ef38d027b2f9e205767f349fa7",
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9",
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
+    "9f96c120d765b7719c53f4c95343d128a55e9c7d002e45718c2bc5f7a7292bde",
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
+    "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "acee64e1f6f96374edd17ed40f0b9a4b70754a18ccb53a458c22ba2a66d057a4",
@@ -951,6 +954,7 @@
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
+    "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
     "d3d7fed2a73907e8b4cca61e808dd15ce9618bab07a602b723a58bf71f798c24",
     "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
@@ -962,7 +966,8 @@
     "f4d99b2d84ccc884c9079138f5eb4dbf643aaaa07b9573f3bb3c81acd50cf1a0",
     "f5a40da79c78a610c784fe11c7cf46d0c4877e1ade44ec79a4709e095129b968",
     "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
-    "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b"
+    "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b",
+    "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb"
   ],
   "priority": [
     "0024a23a59222910182f1c8a9c5a10718f3690733bff9856b7d20545928737f1",
@@ -1162,7 +1167,6 @@
     "8c73aeb49cb0e4ed7c0fd6e86b9992fc550a028278fbe5621b3dc7992c8ed9d7",
     "8d19e56eca45bdb612955eb806a4ed01930a9bf4f954b701b5b1c313af3ec9c2",
     "8dae7be7cb2dd54de110bf268ec5c942b11caef2b4c478dbfb27073fe3d9dc1c",
-    "8df56acd3250e897d73e1ab4ac1afd11e7d7b2ef38d027b2f9e205767f349fa7",
     "8eb903a7e6ef5a1e097aa99eec4212c51569e7b23f599447ab1a6110b1493457",
     "8f4f3161e9b953a3f167ba8fd0e0af04cc64a47238eabc317ea1aca60fd6c988",
     "90c24e85bf9e2f00c42451860a805a8706f2f1c7d2a866a9c7f4a3d169cc750d",
@@ -1186,7 +1190,6 @@
     "9ba2c8a841c1e0d98b34657f9bb2ad868cd68bebf29d8f00c2cae03a5763f1ec",
     "9f242d995641ed71fadcc053f69743e401b3c007d8482c86a19effba8f0636b0",
     "9f6474e886662663d720b1eac3fec3106be1183949f9baeb2e93b2faedb800b7",
-    "9f96c120d765b7719c53f4c95343d128a55e9c7d002e45718c2bc5f7a7292bde",
     "a0f30855699f5a8adb77d22d99490ffb18e6147d31f30eb6ba2ac3ac034b364b",
     "a1faefe801e5c6af9e97d85a271e324eab94b701d615fec9faffc9e81ee85f18",
     "a2ba7b4b7db856512541d59dbeea4e95dac0bdbe75375504cb8c595e13ade410",
@@ -1195,7 +1198,6 @@
     "a4685fc8595464d5efbf99805c1e35b215f1a25b7c5a2e757f320614927b10ee",
     "a4a5b00df1d5f842bd25dde706fa1d5296e0bcd23a02c4d23bf42f61ca3434b7",
     "a5518a7cc3867107c11bc9990ae4f226595d327db8bab22cd483cfab9864487e",
-    "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
     "a5cdbc8ad4e6ec89a1411e52202353dbc241d3cd48fb9da35c8a82028424e14d",
     "a62fba85fb9e24773daea2d0688584fbeb92c5041713810d02afab8ab297fec0",
     "a6f65f9b30746ddcc560da748b6045d639855da60657cf9df449b15cfabe8372",
@@ -1260,7 +1262,6 @@
     "cec6edd984de09b805fceacf7cf9db428ef7b9ab2c210c6619ed88c703bc5c8d",
     "cf104ac5287e5c6c1c796886640576d84d2433f15465c9207d72a848ab2823e3",
     "cf3241811fe1981555fb747996811a90cfc567047680f1a9aed1447efe1ddb87",
-    "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
     "d12fdb0ee95232b9ef0a089d328337e4b5d56f63b25e58ef037b956e85db714c",
     "d1527f7fafcc2bb324b37d680e6acd277fce30177b764aeebb82dfe0481cbef9",
     "d1ca7e02b19d10b3f9dda627171ccdce471329d78be3d091eac65ee4d5be70be",
@@ -1335,7 +1336,6 @@
     "fbb82e054031c3e861d3eb39ee3e696e2c97b258bbb34e29a72c5bc19b1b7f72",
     "fc2b4de32a40e75a69555857aaf2a97640e548d44c6482f080887606ac8eaf6c",
     "fda7c5ee9608b2831e75bd8e924028a66ff9f785f25ffb7f630999bb65a0ec69",
-    "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb",
     "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4",
     "fe85c1f66f3b64d361188e4b8fde2132eb86f8242fde1b5e323a8e409c44cde3",
     "fedf33ea0048f3c3bae6aff11c03cde3f3c6b0f9ad055dadce5446132280f7b5",
@@ -2421,6 +2421,43 @@
         "proposed": "公共界面设计平衡了易用性和强大的功能，提供了适合常见第三人称场景的合理默认值，同时允许在需要时进行完全自定义。默认值是根据常见的第三人称游戏要求选择的：中等距离用于良好的角色可视性，适中的高度便于观察周围环境，适度的平滑则兼顾响应速度与运动稳定性。"
       }
     ],
+    "8df56acd3250e897d73e1ab4ac1afd11e7d7b2ef38d027b2f9e205767f349fa7": [
+      {
+        "cache_key": "0e9cd02ad77d6165b9e17977cc2777ac1cb3140dcceef37bc972dc8b65ac260c",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Use push constants for tiny, per‑draw parameters that change frequently—exactly the kind of material knobs (base color, metallic, roughness) we tweak per object. If the data is larger than the device’s push‑constant limit or doesn’t change often, prefer a uniform buffer instead.",
+        "current": "对经常变化的微小的每次绘制参数使用推送常量 - 正是我们为每个对象调整的材质旋钮类型（基色、金属、粗糙度）。如果数据大于设备的推送常数限制或不经常更改，则首选统一缓冲区。",
+        "proposed": "对每次绘制时频繁变化的微小参数使用推送常量 - 正是我们为每个对象调整的材质旋钮类型（基色、金属度、粗糙度）。如果数据大于设备的推送常量限制或不经常更改，则首选 统一缓冲区。",
+        "english_terms": "对经常变化的微小的每次绘制参数使用 push constant - 正是我们为每个对象调整的材质旋钮类型（基色、金属、粗糙度）。如果数据大于设备的推送常数限制或不经常更改，则首选 uniform buffer。"
+      },
+      {
+        "cache_key": "087c97d57a6bebe9b616632758a2d5017462aa425234b3bed49c0b95a42f6a51",
+        "reason": "“使用 vk::raii 的推送常量”容易理解为推送常量属于 vk::raii，未准确表达通过 vk::raii 在 Vulkan 中使用推送常量；受限于允许修改字符数，无法安全局部修正。",
+        "status": "needs_review",
+        "english": "To use push constants in Vulkan with vk::raii, we need to:",
+        "current": "要在 Vulkan 中使用 vk::raii 的推送常量，我们需要：",
+        "proposed": "要在 Vulkan 中通过 vk::raii 使用推送常量，我们需要：",
+        "english_terms": "要在 Vulkan 中使用 vk::raii 的 push constant，我们需要："
+      },
+      {
+        "cache_key": "facb318ac5b7f4853ce0a804b2dedc950653eab4431922b5f5894531c417b404",
+        "reason": "Unexpected paragraph length",
+        "status": "rejected",
+        "english": "Fast",
+        "current": "快速地",
+        "proposed": "快"
+      },
+      {
+        "cache_key": "9af5a31abe6dfff4df475130eb698f8579f6da5785435be467ccb8b16b21eb68",
+        "reason": "“使用材质属性的推送常量”关系表达不清，英文明确是用推送常量传递材质属性；受限于允许修改字符数，无法安全局部修正。",
+        "status": "needs_review",
+        "english": "In the next section, we’ll implement a basic lighting shader that uses push constants for material properties.",
+        "current": "在下一节中，我们将实现一个基本照明着色器，它使用材质属性的推送常量。",
+        "proposed": "在下一节中，我们将实现一个使用推送常量传递材质属性的基本照明着色器。",
+        "english_terms": "在下一节中，我们将实现一个基本照明 shader，它使用材质属性的 push constant。"
+      }
+    ],
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9": [
       {
         "cache_key": "1b6d8367295daba2de9b6eda16baf6cdfcbf51512ca00da3aa735130f4e0663f",
@@ -2494,6 +2531,50 @@
         "reason": "Technical assertion, condition, or step order changed"
       }
     ],
+    "9f96c120d765b7719c53f4c95343d128a55e9c7d002e45718c2bc5f7a7292bde": [
+      {
+        "cache_key": "7aa72c70139cd4430c54f604b18afbc54c1d0f4ddb4c42305c8b5ad9508a0148",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Understanding the \"Why\" behind the shader",
+        "current": "  了解着色器背后的“原因”_",
+        "proposed": " 了解着色器背后的“原因”_",
+        "english_terms": "  了解 shader 背后的“原因”_"
+      },
+      {
+        "cache_key": "8227b65ac8d249c061d92424d64d754d137cccd7ec5cd73ace9848e1ee6ea175",
+        "reason": "“in the highlights”指高光；现译为“亮点”，且“并在我们在……中观察到的亮点中产生自然的长尾”结构生硬，超过局部修改范围。",
+        "status": "needs_review",
+        "english": "The Normal Distribution Function (D) serves as the statistical heart of our microfacet model, determining how many surface microfacets are oriented to reflect light directly toward the viewer. This function explains why rough surfaces produce broader, dimmer highlights while smooth surfaces create tight, bright reflections. We chose the GGX distribution because it matches measured material data remarkably well and produces the natural long tails in highlights that we observe in real-world materials, avoiding the artificial cutoff that plagued older distribution functions like Blinn-Phong.",
+        "current": "正态分布函数 (D) 是我们微面模型的统计核心，确定有多少表面微面可以将光线直接反射向观察者。此函数解释了为什么粗糙的表面会产生更宽、更暗的高光，而光滑的表面会产生紧密、明亮的反射。我们选择 GGX 分布是因为它与测量的材料数据非常匹配，并在我们在现实世界材料中观察到的亮点中产生自然的长尾，避免了困扰 Blinn-Phong 等旧分布函数的人为截止。",
+        "proposed": "正态分布函数 (D) 是我们微面模型的统计核心，决定有多少表面微面朝向观察者，从而将光线直接反射给观察者。此函数解释了为什么粗糙表面会产生更宽、更暗的高光，而光滑表面会形成集中、明亮的反射。我们选择 GGX 分布，因为它与测得的材质数据非常吻合，并能使高光呈现出现实材质中常见的自然长尾，从而避免 Blinn-Phong 等旧分布函数中令人不自然的截断。",
+        "english_terms": "正态分布函数 (D) 是我们微面模型的统计核心，确定有多少 surface 微面可以将光线直接反射向观察者。此函数解释了为什么粗糙的 surface 会产生更宽、更暗的高光，而光滑的 surface 会产生紧密、明亮的反射。我们选择 GGX 分布是因为它与测量的材料数据非常匹配，并在我们在现实世界材料中观察到的亮点中产生自然的长尾，避免了困扰 Blinn-Phong 等旧分布函数的人为截止。"
+      },
+      {
+        "cache_key": "4c9378a74d7f5e1e96fbcaba7032f494afbd64036ea919b792cd8c03a7b53070",
+        "reason": "“Filmic with good color preservation across extremes”指电影感色调映射在极端情况下也能较好保留色彩；现译成“电影”导致句意不通，超出局部修改范围。",
+        "status": "needs_review",
+        "english": "ACES (RRT/ODT): Filmic with good color preservation across extremes; widely used.",
+        "current": "ACES (RRT/ODT)：在极端情况下具有良好色彩保留的电影；广泛使用。",
+        "proposed": "ACES (RRT/ODT)：电影感色调映射，在极端情况下也能较好地保留色彩；应用广泛。"
+      },
+      {
+        "cache_key": "b34d7b7924c4b8bb2ef2b2aa348ff6134c25c49e3a4081e1e54609bbd7bb2a57",
+        "reason": "“Reinhard with exposure”是带曝光控制的 Reinhard 色调映射；现译“莱因哈德曝光”不准确。",
+        "status": "needs_review",
+        "english": "Reinhard with exposure: Multiply color by an exposure before compressing to shift middle gray.",
+        "current": "莱因哈德曝光：在压缩之前将颜色乘以曝光以移动中间灰色。",
+        "proposed": "带曝光控制的 Reinhard 色调映射：在压缩之前将颜色乘以曝光值，以调整中间灰度。"
+      },
+      {
+        "cache_key": "c813ce367b4c1776baa243f7b072dee058533d15cc949d803af81fb5e2b8d3a3",
+        "reason": "“midtones sit well under your chosen tone mapper”意为让中间调在所选色调映射器下呈现合适效果；现译“位于……下方”不准确。",
+        "status": "needs_review",
+        "english": "Exposure parameter (ubo.exposure): Conceptually shifts scene brightness so midtones sit well under your chosen tone mapper. Even if the snippet shows a fixed operator, you can pre-scale color by exposure to support dynamic auto-exposure.",
+        "current": "曝光参数 (ubo.exposure)：从概念上改变场景亮度，使中间色调位于您选择的色调映射器下方。即使代码片段显示固定运算符，您也可以通过曝光预先缩放颜色以支持动态自动曝光。",
+        "proposed": "曝光参数 (ubo.exposure)：从概念上调整场景亮度，使中间调在所选色调映射器下呈现合适效果。即使代码片段显示的是固定运算符，也可以通过曝光预先缩放颜色，以支持动态自动曝光。"
+      }
+    ],
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e": [
       {
         "cache_key": "5ab28b9c0031a696c9140bcb8b8ba2918826c6a13e853034d012d4eced2a3256",
@@ -2502,6 +2583,67 @@
         "english": "Since all the structures in our feature chain are already connected (thanks to vk::StructureChain ), Vulkan will be able to see all the features we want to enable by following the chain of pNext pointers.",
         "current": "由于我们的功能链中的所有结构都已连接（这要归功于 vk::StructureChain），Vulkan 将能够通过沿着 pNext 指针链查看我们想要启用的所有功能。",
         "proposed": "由于我们的功能链中的所有结构都已连接（这要归功于 vk::StructureChain），Vulkan 将能够通过沿着 pNext 指针链发现我们想要启用的所有功能。"
+      }
+    ],
+    "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531": [
+      {
+        "cache_key": "76bb85bc9e5ed1108e278bf60ea9b444c54dcd3103ac230077fa08dfd3a4da49",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "In the physical world, shadows occur when an opaque object obstructs the path of light from a source to a surface. To simulate this in computer graphics, we must solve the visibility problem : for any given point on a surface, is there an unobstructed line of sight to the light source?",
+        "current": "在物理世界中，当不透明物体阻挡从光源到表面的光路时，就会出现阴影。为了在计算机图形学中模拟这一点，我们必须解决可见性问题：对于表面上的任何给定点，是否存在到光源的无障碍视线？",
+        "proposed": "在物理世界中，当不透明物体阻挡从光源到表面的光路时，就会出现阴影。为了在计算机图形学中模拟这一点，我们必须解决可见性问题：对于表面上的任何给定点，是否存在一条无遮挡的视线通往光源？",
+        "english_terms": "在物理世界中，当不透明物体阻挡从光源到 surface 的光路时，就会出现阴影。为了在计算机图形学中模拟这一点，我们必须解决可见性问题：对于 surface 上的任何给定点，是否存在到光源的无障碍视线？"
+      },
+      {
+        "cache_key": "634b75b00cdf4aa5731b195c4ff819d33d85c879c08f1d0696b5805f65228f5c",
+        "reason": "“更快，以实现简单的可见性”误将比较范围写成目的；原文限定为简单可见性测试场景。",
+        "status": "needs_review",
+        "english": "Performance : Ray tracing is expensive. While Ray Query is faster than a full ray tracing pipeline for simple visibility, it still adds cost. For high-performance scenarios, consider:",
+        "current": "性能：光线追踪很昂贵。虽然光线查询比完整的光线追踪 管道更快，以实现简单的可见性，但它仍然增加了成本。对于高性能场景，请考虑：",
+        "proposed": "性能：光线追踪开销很大。虽然光线查询在简单可见性测试方面比完整的光线追踪管线更快，但仍会增加开销。对于高性能场景，请考虑：",
+        "english_terms": "性能：ray tracing 很昂贵。虽然 ray query 比完整的 ray tracing pipeline 更快，以实现简单的可见性，但它仍然增加了成本。对于高性能场景，请考虑："
+      },
+      {
+        "cache_key": "fb3663001360024f4dd172aebaf4c455687ef5db71f7537d8c86c4cc2ac92454",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Pixel-perfect (geometric intersection)",
+        "current": "像素完美（几何交叉）",
+        "proposed": "像素完美（几何相交）"
+      },
+      {
+        "cache_key": "37a1735314d9ebfa0b916ee1b572b45ff518b7aabe8cd41b9517ac487e874a00",
+        "reason": "“能见度测试”不符合此处图形学术语；改为“可见性测试”至少需替换两个字符，超出编辑上限。",
+        "status": "needs_review",
+        "english": "Low (direct visibility test)",
+        "current": "低（直接能见度测试）",
+        "proposed": "低（直接可见性测试）"
+      },
+      {
+        "cache_key": "7ef9fe84a56af695e7151f876346c056961f1955000cf47a6b7dae333a2d6910",
+        "reason": "“Native”在此处表达原生支持，当前保留英文导致表格译文不完整；该词受保护，不能在编辑中替换。",
+        "status": "needs_review",
+        "english": "Native (area light sampling)",
+        "current": "Native（区域光采样）",
+        "proposed": "原生支持（区域光采样）"
+      },
+      {
+        "cache_key": "47310a6356af1b4feab916a50e7843aae8a955c8fc58fb9ee30cd52679f9ebc5",
+        "reason": "PCSS 的展开名称“Percentage Closer Soft Shadows”译为“百分比接近软阴影”不准确，且该词组受保护，不能在编辑中替换。",
+        "status": "needs_review",
+        "english": "PCSS (Percentage Closer Soft Shadows) : A raster-based technique for variable-penumbra shadows (where shadows get softer as the distance from the occluder increases).",
+        "current": "PCSS（百分比接近软阴影）：一种基于光栅的可变半影阴影技术（随着与遮挡物的距离增加，阴影变得更柔和）。",
+        "proposed": "PCSS（百分比渐近软阴影）：一种基于光栅的可变半影阴影技术（随着与遮挡物的距离增加，阴影变得更柔和）。"
+      },
+      {
+        "cache_key": "12265ad0e89a0459527f3ea455bda9eb52f3251def1eefa9afa0a9f29cd6ed3b",
+        "reason": "“场景中每个像素的每个三角形”容易误读为三角形属于像素；原文指对每个像素遍历场景中的所有三角形。",
+        "status": "needs_review",
+        "english": "To perform ray tracing efficiently, we can’t just loop through every triangle in the scene for every pixel. Instead, we use Acceleration Structures .",
+        "current": "为了有效地执行光线追踪，我们不能只循环遍历场景中每个像素的每个三角形。相反，我们使用 加速结构。",
+        "proposed": "为了高效执行光线追踪，我们不能针对每个像素都遍历场景中的每个三角形。相反，我们使用加速结构。",
+        "english_terms": "为了有效地执行 ray tracing，我们不能只循环遍历场景中每个像素的每个三角形。相反，我们使用 acceleration structure。"
       }
     ],
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d": [
@@ -2754,6 +2896,42 @@
         "current": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAD。TLAS 已准备好用于片元着色器中的光线查询。",
         "proposed": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAS。TLAS 已准备好用于片元着色器中的光线查询。",
         "english_terms": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAD。TLAS 已准备好用于 fragment shader 中的 ray query。"
+      }
+    ],
+    "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce": [
+      {
+        "cache_key": "3e78af7901a350af19b27ce0805c87348f8e15e5a59a0a6f7318675e3d4e464a",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Inputs in linear space: lights with intensities in physical-ish units, baseColor/metallic/roughness from material, and normal/AO/emissive maps. The work is done in linear HDR so you don’t lose headroom.",
+        "current": "线性空间中的输入：具有物理单位强度的灯光、材质的基色/金属/粗糙度以及法线/AO/发射贴图。该工作在线性 HDR 中完成，因此不会损失高光动态范围余量。",
+        "proposed": "线性空间中的输入：强度以近似物理单位表示的灯光、材质的基色/金属/粗糙度以及法线/AO/发射贴图。该工作在线性 HDR 中完成，因此不会损失高光动态范围余量。"
+      },
+      {
+        "cache_key": "7b8cc1f17bcc137ac99f4d1847c3cd72500df15dd7bd68cb6fe8ef6afbd57f71",
+        "reason": "“旋钮材料”语序不通，且在字符限制内无法修成自然表达。",
+        "status": "needs_review",
+        "english": "Material knobs as levers:",
+        "current": "作为杠杆的旋钮材料：",
+        "proposed": "材料参数如同调节杠杆："
+      },
+      {
+        "cache_key": "2271d980f1bf8bfad6fd7c62fb3f962198725987f37c245eba41ced690476347",
+        "reason": "“阻尼间接/环境”“平坦的缝隙”和“发射添加”等译法不自然，需整体调整才能准确表达原意。",
+        "status": "needs_review",
+        "english": "Normal/AO/emissive context: normal maps perturb local orientation to add detail, AO damps indirect/ambient to avoid flat crevices, emissive adds light-independent glow.",
+        "current": "法线/AO/发射上下文：法线贴图扰乱局部方向以添加细节，AO 阻尼间接/环境以避免平坦的缝隙，发射添加与光无关的发光。",
+        "proposed": "法线/AO/发射上下文：法线贴图扰动局部方向以增加细节，AO 会削弱间接光/环境光，以免凹处显得平坦；自发光则添加与光照无关的辉光。",
+        "english_terms": "法线/AO/发射上下文：normal map 扰乱局部方向以添加细节，AO 阻尼间接/环境以避免平坦的缝隙，发射添加与光无关的发光。"
+      },
+      {
+        "cache_key": "b31bb265cb3b9580ae19ff240ed327d42a8205894b9f1acd4743223b5e515d23",
+        "reason": "“PBR 通过”“向前集群”等译法不准确，且环境光照、色调映射器等处也有明显语病，建议整体复核。",
+        "status": "needs_review",
+        "english": "Our PBR pass is a solid baseline. The most impactful upgrades are image‑based lighting (environment maps for ambient/indirect) and a few material extensions (e.g., clear coat or anisotropy). On the performance side, consider clustered forward or a deferred path when light counts grow. If you build an HDR chain, bloom and a more filmic tone mapper (ACES/Hable) round out the presentation.",
+        "current": "我们的 PBR 通过是坚实的基线。最有影响力的升级是基于图像的照明（环境/间接的环境图）和一些材质扩展（例如透明涂层或各向异性）。在性能方面，当光数量增加时，请考虑向前集群或延迟路径。如果您构建 HDR 链，则需要使用 Bloom 和更具电影色调映射器 (ACES/Hable) 来完善呈现。",
+        "proposed": "我们的 PBR 渲染通道是一个可靠的基线。最有影响力的升级是基于图像的照明（用于环境光/间接光的环境贴图）和一些材质扩展（例如清漆层或各向异性）。在性能方面，当光源数量增加时，请考虑集群式前向渲染或延迟渲染路径。如果您构建 HDR 链，则需要使用 Bloom 和更具电影感的色调映射器（ACES/Hable）来完善画面呈现。",
+        "english_terms": "我们的 PBR 通过是坚实的基线。最有影响力的升级是基于 image 的照明（环境/间接的环境图）和一些材质扩展（例如透明涂层或各向异性）。在性能方面，当光数量增加时，请考虑向前集群或延迟路径。如果您构建 HDR 链，则需要使用 Bloom 和更具电影色调映射器 (ACES/Hable) 来完善 presentation。"
       }
     ],
     "d3d7fed2a73907e8b4cca61e808dd15ce9618bab07a602b723a58bf71f798c24": [
@@ -3048,12 +3226,23 @@
         "proposed": "此结构指定我们将使用一个颜色附件，其格式与 交换链图像 的格式相同。然后，我们将该结构包含在 vk::StructureChain 中，从 vk::GraphicsPipelineCreateInfo 结构开始：",
         "english_terms": "此结构指定我们将使用一个 color attachment，其格式为 swapchain image。然后，我们将该结构包含在 vk::StructureChain 中，从 vk::GraphicsPipelineCreateInfo 结构开始："
       }
+    ],
+    "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb": [
+      {
+        "cache_key": "4c334ccd418bdfafba4b8ac4a0de34dae52bdf23ae3fa00c6eef3f3f969072ec",
+        "reason": "原译将英文的“fits into”误译为“将插槽传递到”，改变了 PBR pass 与图形管线的关系。",
+        "status": "needs_review",
+        "english": "The PBR pass slots into the graphics pipeline as shown below:",
+        "current": "PBR 将插槽传递到图形管线中，如下所示：",
+        "proposed": "如下图所示，PBR 渲染阶段位于图形管线中：",
+        "english_terms": "PBR 将插槽传递到 graphics pipeline 中，如下所示："
+      }
     ]
   },
   "eligible": 445,
-  "processed": 68,
-  "pending": 377,
-  "priority_pending": 377,
+  "processed": 73,
+  "pending": 372,
+  "priority_pending": 372,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
