@@ -141,6 +141,7 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         run: |
           python scripts/ci_gate.py --record
+          python scripts/search_index.py
           python tests/check_site.py
           python scripts/audit_terminology.py
           python scripts/audit_translation_quality.py

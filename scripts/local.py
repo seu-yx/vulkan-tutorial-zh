@@ -84,6 +84,7 @@ def build_site(cache, no_fetch=False):
     run(command)
     if (ROOT / "translations" / "polish.json").is_file():
         run([virtual_python(), ROOT / "scripts" / "polish.py", "--apply"])
+    run([virtual_python(), ROOT / "scripts" / "search_index.py"])
 
 
 def validate_site(directory):

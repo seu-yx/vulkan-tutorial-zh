@@ -145,7 +145,7 @@
     const compact = query.replace(/[\s_\-]/g, '');
     const matches = node => {
       const text = `${node.title || ''} ${node.titleZh || ''} ${translatedTitle(node) || ''} ${groupTranslations[node.title] || ''} ${node.children.length ? '' : `${node.page?.title || ''} ${node.page?.titleZh || ''} ${node.page ? displayTitle(node.page) : ''} ${node.page?.id || ''}`}`.toLocaleLowerCase();
-      return text.includes(query) || text.replace(/[\s_\-]/g, '').includes(compact);
+      return text.includes(query) || !!compact && text.replace(/[\s_\-]/g, '').includes(compact);
     };
     function visit(node, parentMatches) {
       const matched = parentMatches || matches(node);
@@ -276,6 +276,83 @@
     if (state.catalog) renderNavigation();
     if (state.page) { updatePageHeading(); buildToc(); updatePageLinks(); }
   }
+  let searchIndex, searchLoading = false, searchFailed = false;
+  async function loadSearchIndex() {
+    if (searchIndex || searchLoading) return;
+    searchLoading = true;
+    searchFailed = false;
+    try {
+      const data = await fetchDocument(siteHref('data/search.json'));
+      searchIndex = state.catalog.pages.flatMap(page => (data[page.id] || []).map(section => ({
+        page, section, headings: [section.zh, section.en].map(s => s.toLowerCase()),
+        body: section.body.toLowerCase()
+      })));
+    } catch {
+      searchFailed = true;
+    } finally {
+      searchLoading = false;
+      if (state.query.trim()) renderNavigation();
+    }
+  }
+
+  function renderMatches(nav, query, count) {
+    const matches = [];
+    for (const row of searchIndex || []) {
+      const heading = row.headings.findIndex(title => title.includes(query));
+      const offset = row.body.indexOf(query);
+      if (heading < 0 && offset < 0) continue;
+      const score = heading < 0 ? 0 : row.headings.includes(query) ? 2 : 1;
+      matches.push({row, heading, offset, score});
+    }
+    matches.sort((a, b) => b.score - a.score);
+    const status = searchFailed ? '正文暂不可用' : !searchIndex ? '正在加载正文…' : matches.length + ' 个正文结果';
+    $('#search-summary').textContent = count + ' 个目录结果 · ' + status;
+    if (!count && !matches.length && searchIndex) {
+      const empty = document.createElement('p');
+      empty.className = 'empty-search';
+      empty.textContent = '没有找到结果，试试更短的术语或 API 名称。';
+      nav.append(empty);
+    }
+    if (searchFailed) {
+      const retry = document.createElement('button');
+      retry.className = 'search-more';
+      retry.textContent = '重新加载正文索引';
+      retry.onclick = () => { loadSearchIndex(); renderNavigation(); };
+      nav.append(retry);
+    }
+    let shown = 0;
+    function appendBatch() {
+      for (const {row, heading, offset} of matches.slice(shown, shown + 25)) {
+        const {page, section} = row;
+        const link = document.createElement('a');
+        link.className = 'search-hit';
+        link.href = pageHref(page.id) + (section.anchor ? '#' + encodeURIComponent(section.anchor) : '');
+        link.dataset.page = page.id;
+        const title = state.mode === 'en' ? section.en : section.zh || section.en;
+        link.append(displayTitle(page) + (title ? ' › ' + title : ''));
+        const snippet = document.createElement('span');
+        const source = offset >= 0 ? section.body : heading === 0 ? section.zh : section.en;
+        const at = offset >= 0 ? offset : row.headings[heading].indexOf(query);
+        const start = Math.max(0, at - 24), end = at + query.length;
+        const mark = document.createElement('mark');
+        mark.textContent = source.slice(at, end);
+        snippet.append((start ? '…' : '') + source.slice(start, at), mark,
+          source.slice(end, end + 48) + (source.length > end + 48 ? '…' : ''));
+        link.append(snippet);
+        nav.append(link);
+        shown++;
+      }
+      if (shown < matches.length) {
+        const more = document.createElement('button');
+        more.className = 'search-more';
+        more.textContent = '显示更多结果';
+        more.onclick = () => { more.remove(); appendBatch(); };
+        nav.append(more);
+      }
+    }
+    appendBatch();
+  }
+
   function renderNavigation() {
     const nav = $('#chapter-nav'); let scrollTop = nav.scrollTop; nav.replaceChildren();
     const pages = state.catalog.pages || [];
@@ -285,8 +362,8 @@
     if ($('#search-clear')) $('#search-clear').hidden = !state.query.length;
     const nodes = filterNavigationTree(state.navigation, query);
     const matchedIds = new Set(nodes.flatMap(node => [...node.ids]));
-    $('#search-summary').textContent = query ? `${matchedIds.size} 个匹配章节` : `${pages.length} 篇教程`;
-    if (!nodes.length) { const message = document.createElement('p'); message.className = 'empty-search'; message.textContent = '没有找到匹配章节，试试英文术语。'; nav.append(message); nav.scrollTop = scrollTop; return; }
+    if (query && !searchFailed) loadSearchIndex();
+    if (!query) $('#search-summary').textContent = pages.length + ' 篇教程';
     const initialPage = state.page?.id || new URLSearchParams(location.search).get('page') || pages.find(page => page.id === '00_Introduction')?.id || pages[0]?.id;
     function renderNodes(items, depth = 0) {
       const list = document.createElement('ul'); list.className = depth ? 'nav-children' : 'nav-tree';
@@ -314,7 +391,8 @@
       });
       return list;
     }
-    nav.append(renderNodes(nodes));
+    if (nodes.length) nav.append(renderNodes(nodes));
+    if (query) renderMatches(nav, query, matchedIds.size);
     nav.scrollTop = scrollTop;
   }
   function updatePageHeading() {
@@ -462,7 +540,14 @@
     $$('.mode-button').forEach(button => button.addEventListener('click', () => setMode(button.dataset.mode)));
     $('#english-terms').addEventListener('change', event => { setEnglishTerms(event.target.checked); storage.set('vt-terms', String(state.terms)); });
     $('#theme-toggle').addEventListener('click', () => { const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = theme; storage.set('vt-theme', theme); $('#theme-toggle').setAttribute('aria-label', `切换${theme === 'dark' ? '浅色' : '深色'}模式`); });
-    $('#chapter-search').addEventListener('input', event => { state.query = event.target.value; if (state.catalog) renderNavigation(); if (state.query.trim()) revealSidebar(); });
+    $('#chapter-search').addEventListener('input', event => {
+      state.query = event.target.value;
+      if (state.catalog) {
+        renderNavigation();
+        if (state.query.trim()) $('#chapter-nav').scrollTop = 0;
+      }
+      if (state.query.trim()) revealSidebar();
+    });
     $('#search-toggle')?.addEventListener('click', () => { const open = !document.body.classList.contains('search-open'); setSearchOpen(open, open); });
     $('#search-clear')?.addEventListener('click', () => { clearSearch(); $('#chapter-search').focus({ preventScroll: true }); });
     $('#nav-expand-all')?.addEventListener('click', () => setAllGroups(true)); $('#nav-collapse-all')?.addEventListener('click', () => setAllGroups(false)); $('#nav-current')?.addEventListener('click', locateCurrentChapter);
