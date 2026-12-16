@@ -29,7 +29,7 @@
     } catch {}
     return preferences;
   }
-  const state = { catalog: null, navigation: null, page: null, mode: ['zh', 'en', 'dual'].includes(storage.get('vt-mode', 'zh')) ? storage.get('vt-mode', 'zh') : 'zh', terms: storage.get('vt-terms', 'false') === 'true', sidebarCollapsed: storage.get('vt-sidebar-collapsed', 'false') === 'true', navGroups: readGroupPreferences(), navDefaults: new Map(), navSearchScroll: null, query: '', request: 0 };
+  const state = { catalog: null, navigation: null, page: null, mode: ['zh', 'en', 'dual'].includes(storage.get('vt-mode', 'zh')) ? storage.get('vt-mode', 'zh') : 'zh', terms: storage.get('vt-terms', 'false') === 'true', sidebarCollapsed: storage.get('vt-sidebar-collapsed', 'false') === 'true', navGroups: readGroupPreferences(), navDefaults: new Map(), request: 0 };
   let observer;
   let toastTimer;
   async function fetchDocument(url) {
@@ -179,23 +179,9 @@
     syncSidebarAccess();
   }
   function revealSidebar() { if (matchMedia('(max-width: 999px)').matches) setMenu(true); else setSidebarCollapsed(false); }
-  function setSearchOpen(open, focus = false) {
-    const compact = matchMedia('(max-width: 1100px)').matches;
-    if (compact && !open && $('#header-search')?.contains(document.activeElement)) $('#search-toggle')?.focus({preventScroll: true});
-    document.body.classList.toggle('search-open', compact && open);
-    $('#search-toggle')?.setAttribute('aria-expanded', String(compact && open));
-    if (focus) $('#chapter-search').focus({preventScroll: true});
-  }
   function saveGroupPreferences() { storage.set('vt-nav-groups', JSON.stringify(state.navGroups)); }
-  function clearSearch(render = true) {
-    state.query = ''; $('#chapter-search').value = '';
-    if ($('#search-clear')) $('#search-clear').hidden = true;
-    if (render && state.catalog) renderNavigation();
-  }
   function setAllGroups(open) {
     if (!state.catalog) return;
-    // Search only changes the temporary results view, never saved group choices.
-    if (state.query.trim()) { $$('.nav-group', $('#chapter-nav')).forEach(section => { section.open = open; }); return; }
     visitNavigation(state.navigation, node => { if (node.children.length) state.navGroups[node.key] = open; });
     saveGroupPreferences(); renderNavigation();
   }
@@ -203,7 +189,7 @@
     if (!state.page || !state.catalog) return;
     const current = state.catalog.pages.find(page => page.id === state.page.id);
     if (!current) return;
-    clearSearch(false); visitNavigation(state.navigation, node => { if (node.children.length && node.ids.has(current.id)) state.navGroups[node.key] = true; }); saveGroupPreferences(); revealSidebar(); renderNavigation();
+    visitNavigation(state.navigation, node => { if (node.children.length && node.ids.has(current.id)) state.navGroups[node.key] = true; }); saveGroupPreferences(); revealSidebar(); renderNavigation();
     requestAnimationFrame(() => {
       const nav = $('#chapter-nav'), active = $('a[aria-current="page"]', nav);
       if (!active) return;
@@ -276,6 +262,85 @@
     if (state.catalog) renderNavigation();
     if (state.page) { updatePageHeading(); buildToc(); updatePageLinks(); }
   }
+  const searchDialog = $('#search-dialog');
+  const searchInput = $('#chapter-search');
+  const results = $('#search-results');
+
+  function openSearch() {
+    if (!state.catalog) return;
+    searchDialog.showModal();
+    searchInput.select();
+    renderSearch();
+  }
+  function closeSearch() {
+    if (searchDialog.open) searchDialog.close();
+  }
+  function resultGroup(title, parent) {
+    const group = document.createElement('section');
+    const heading = document.createElement('h2');
+    heading.textContent = title;
+    group.append(heading);
+    parent.append(group);
+    return group;
+  }
+  function renderSearch() {
+    const query = searchInput.value.trim().toLocaleLowerCase();
+    $('#search-clear').hidden = !searchInput.value;
+    results.replaceChildren();
+    results.scrollTop = 0;
+    if (!query) {
+      $('#search-status').textContent = '试试这些关键词';
+      for (const term of ['交换链', 'Render Pass', 'vkCmdDraw']) {
+        const button = document.createElement('button');
+        button.className = 'search-suggestion';
+        button.textContent = term;
+        button.onclick = () => setQuery(term);
+        results.append(button);
+      }
+      return;
+    }
+    if (!searchFailed) loadSearchIndex();
+    const nodes = filterNavigationTree(state.navigation, query);
+    const ids = new Set(nodes.flatMap(node => [...node.ids]));
+    renderMatches(results, query, state.catalog.pages.filter(page => ids.has(page.id)));
+  }
+  function setQuery(value) {
+    searchInput.value = value;
+    searchInput.focus();
+    renderSearch();
+  }
+  function bindSearch() {
+    $('#header-search').addEventListener('click', openSearch);
+    $('#search-toggle').addEventListener('click', openSearch);
+    $('#search-close').addEventListener('click', closeSearch);
+    $('#search-clear').addEventListener('click', () => setQuery(''));
+    searchInput.addEventListener('input', renderSearch);
+    searchDialog.addEventListener('click', event => {
+      if (event.target !== searchDialog) return;
+      const rect = searchDialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right ||
+          event.clientY < rect.top || event.clientY > rect.bottom) closeSearch();
+    });
+    searchDialog.addEventListener('keydown', event => {
+      if (event.isComposing) return;
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        closeSearch();
+        return;
+      }
+      const items = $$('a, button', results);
+      if (event.key === 'Enter' && event.target === searchInput && searchInput.value.trim()) {
+        event.preventDefault();
+        items[0]?.click();
+      }
+      if (!['ArrowDown', 'ArrowUp'].includes(event.key) || !items.length) return;
+      event.preventDefault();
+      const index = items.indexOf(document.activeElement);
+      const next = event.key === 'ArrowDown' ? index + 1 : index < 0 ? items.length - 1 : index - 1;
+      (items[next] || searchInput).focus();
+    });
+  }
+
   let searchIndex, searchLoading = false, searchFailed = false;
   async function loadSearchIndex() {
     if (searchIndex || searchLoading) return;
@@ -291,11 +356,11 @@
       searchFailed = true;
     } finally {
       searchLoading = false;
-      if (state.query.trim()) renderNavigation();
+      if (searchDialog.open) renderSearch();
     }
   }
 
-  function renderMatches(nav, query, count) {
+  function renderMatches(nav, query, chapters) {
     const matches = [];
     for (const row of searchIndex || []) {
       const heading = row.headings.findIndex(title => title.includes(query));
@@ -306,8 +371,32 @@
     }
     matches.sort((a, b) => b.score - a.score);
     const status = searchFailed ? '正文暂不可用' : !searchIndex ? '正在加载正文…' : matches.length + ' 个正文结果';
-    $('#search-summary').textContent = count + ' 个目录结果 · ' + status;
-    if (!count && !matches.length && searchIndex) {
+    $('#search-status').textContent = chapters.length + ' 个章节 · ' + status;
+    if (chapters.length) {
+      const group = resultGroup('章节', nav);
+      const appendChapter = page => {
+        const link = document.createElement('a');
+        link.className = 'search-hit';
+        link.href = pageHref(page.id);
+        link.dataset.page = page.id;
+        link.textContent = displayTitle(page);
+        group.append(link);
+      };
+      chapters.slice(0, 3).forEach(appendChapter);
+      if (chapters.length > 3) {
+        const more = document.createElement('button');
+        more.className = 'search-more';
+        more.textContent = '展开其余 ' + (chapters.length - 3) + ' 个章节';
+        more.onclick = () => {
+          more.remove();
+          chapters.slice(3).forEach(appendChapter);
+          group.querySelectorAll('a')[3].focus();
+        };
+        group.append(more);
+      }
+    }
+    if (matches.length) nav = resultGroup('正文与代码', nav);
+    if (!chapters.length && !matches.length && searchIndex) {
       const empty = document.createElement('p');
       empty.className = 'empty-search';
       empty.textContent = '没有找到结果，试试更短的术语或 API 名称。';
@@ -317,7 +406,7 @@
       const retry = document.createElement('button');
       retry.className = 'search-more';
       retry.textContent = '重新加载正文索引';
-      retry.onclick = () => { loadSearchIndex(); renderNavigation(); };
+      retry.onclick = () => { loadSearchIndex(); renderSearch(); };
       nav.append(retry);
     }
     let shown = 0;
@@ -346,7 +435,7 @@
         const more = document.createElement('button');
         more.className = 'search-more';
         more.textContent = '显示更多结果';
-        more.onclick = () => { more.remove(); appendBatch(); };
+        more.onclick = () => { const first = shown; more.remove(); appendBatch(); nav.querySelectorAll('a')[first].focus(); };
         nav.append(more);
       }
     }
@@ -356,28 +445,21 @@
   function renderNavigation() {
     const nav = $('#chapter-nav'); let scrollTop = nav.scrollTop; nav.replaceChildren();
     const pages = state.catalog.pages || [];
-    const query = state.query.trim().toLocaleLowerCase();
-    if (query && state.navSearchScroll === null) state.navSearchScroll = scrollTop;
-    if (!query && state.navSearchScroll !== null) { scrollTop = state.navSearchScroll; state.navSearchScroll = null; }
-    if ($('#search-clear')) $('#search-clear').hidden = !state.query.length;
-    const nodes = filterNavigationTree(state.navigation, query);
-    const matchedIds = new Set(nodes.flatMap(node => [...node.ids]));
-    if (query && !searchFailed) loadSearchIndex();
-    if (!query) $('#search-summary').textContent = pages.length + ' 篇教程';
+    const nodes = state.navigation;
+    $('#search-summary').textContent = pages.length + ' 篇教程';
     const initialPage = state.page?.id || new URLSearchParams(location.search).get('page') || pages.find(page => page.id === '00_Introduction')?.id || pages[0]?.id;
     function renderNodes(items, depth = 0) {
       const list = document.createElement('ul'); list.className = depth ? 'nav-children' : 'nav-tree';
       items.forEach(node => {
         const li = document.createElement('li');
         if (node.children.length) {
-          if (!query && !state.navDefaults.has(node.key)) state.navDefaults.set(node.key, node.ids.has(initialPage));
+          if (!state.navDefaults.has(node.key)) state.navDefaults.set(node.key, node.ids.has(initialPage));
           const preferredOpen = Object.hasOwn(state.navGroups, node.key) ? state.navGroups[node.key] : state.navDefaults.get(node.key) || false;
-          const section = document.createElement('details'); section.className = 'nav-group'; section.dataset.group = node.key; section.dataset.depth = String(depth); section.open = !!query || preferredOpen;
+          const section = document.createElement('details'); section.className = 'nav-group'; section.dataset.group = node.key; section.dataset.depth = String(depth); section.open = preferredOpen;
           let displayedOpen = section.open;
           section.addEventListener('toggle', event => {
             if (event.target !== section || !section.isConnected || section.open === displayedOpen) return;
             displayedOpen = section.open;
-            if (state.query.trim()) return;
             state.navGroups[node.key] = section.open; saveGroupPreferences();
           });
           const summary = document.createElement('summary'); const label = document.createElement('span'); label.className = 'nav-label'; label.textContent = state.mode === 'en' ? node.title : translatedTitle(node) || groupTitle(node.title); label.title = node.title; summary.append(label);
@@ -392,7 +474,6 @@
       return list;
     }
     if (nodes.length) nav.append(renderNodes(nodes));
-    if (query) renderMatches(nav, query, matchedIds.size);
     nav.scrollTop = scrollTop;
   }
   function updatePageHeading() {
@@ -507,7 +588,7 @@
     const token = ++state.request;
     const pageInfo = state.catalog.pages.find(page => page.id === id);
     if (!pageInfo) { showError('没有找到这个章节', '该章节可能已更名或被上游移除，请从左侧目录选择章节。'); return; }
-    setMenu(false); setSearchOpen(false); $('#article-content').setAttribute('aria-busy', 'true'); $('#article-content').classList.add('is-loading');
+    setMenu(false); closeSearch(); $('#article-content').setAttribute('aria-busy', 'true'); $('#article-content').classList.add('is-loading');
     try {
       const path = id.split('/').map(encodeURIComponent).join('/');
       const page = await fetchDocument(siteHref(`data/pages/${path}.json`)); if (token !== state.request) return;
@@ -536,29 +617,28 @@
   }
   async function init() {
     setEnglishTerms(state.terms); setMode(state.mode); setSidebarCollapsed(state.sidebarCollapsed, false); setMenu(false); $('#english-terms').checked = state.terms;
-    window.addEventListener('resize', () => { if (!matchMedia('(max-width: 999px)').matches && document.body.classList.contains('menu-open')) setMenu(false); else syncSidebarAccess(); if (!matchMedia('(max-width: 1100px)').matches) setSearchOpen(false); else if ($('#header-search')?.contains(document.activeElement)) setSearchOpen(true); });
+    window.addEventListener('resize', () => { if (!matchMedia('(max-width: 999px)').matches && document.body.classList.contains('menu-open')) setMenu(false); else syncSidebarAccess(); });
     $$('.mode-button').forEach(button => button.addEventListener('click', () => setMode(button.dataset.mode)));
     $('#english-terms').addEventListener('change', event => { setEnglishTerms(event.target.checked); storage.set('vt-terms', String(state.terms)); });
     $('#theme-toggle').addEventListener('click', () => { const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = theme; storage.set('vt-theme', theme); $('#theme-toggle').setAttribute('aria-label', `切换${theme === 'dark' ? '浅色' : '深色'}模式`); });
-    $('#chapter-search').addEventListener('input', event => {
-      state.query = event.target.value;
-      if (state.catalog) {
-        renderNavigation();
-        if (state.query.trim()) $('#chapter-nav').scrollTop = 0;
-      }
-      if (state.query.trim()) revealSidebar();
-    });
-    $('#search-toggle')?.addEventListener('click', () => { const open = !document.body.classList.contains('search-open'); setSearchOpen(open, open); });
-    $('#search-clear')?.addEventListener('click', () => { clearSearch(); $('#chapter-search').focus({ preventScroll: true }); });
+    bindSearch();
     $('#nav-expand-all')?.addEventListener('click', () => setAllGroups(true)); $('#nav-collapse-all')?.addEventListener('click', () => setAllGroups(false)); $('#nav-current')?.addEventListener('click', locateCurrentChapter);
     $('#menu-toggle').addEventListener('click', () => { if (matchMedia('(max-width: 999px)').matches) setMenu(!document.body.classList.contains('menu-open')); else setSidebarCollapsed(!state.sidebarCollapsed); }); $('#menu-scrim').addEventListener('click', () => setMenu(false));
     const dialog = $('#about-dialog'); [$('#about-open'), $('#about-footer')].forEach(button => button.addEventListener('click', () => dialog.showModal())); $('#about-close').addEventListener('click', () => dialog.close()); dialog.addEventListener('click', event => { if (event.target === dialog) { const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close(); } });
     $('#back-top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-    document.addEventListener('keydown', event => { if (event.key === 'Escape') { setMenu(false); setSearchOpen(false); } if (event.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName) && !document.activeElement?.isContentEditable && !dialog.open) { event.preventDefault(); setSearchOpen(true, true); } });
+    document.addEventListener('keydown', event => {
+      if (searchDialog.open || dialog.open || event.isComposing) return;
+      if (event.key === 'Escape') setMenu(false);
+      if (event.key === '/' && !event.ctrlKey && !event.altKey && !event.metaKey &&
+          !document.activeElement?.matches('input, textarea, select, [contenteditable]')) {
+        event.preventDefault();
+        openSearch();
+      }
+    });
     document.addEventListener('click', event => {
       const link = event.target.closest('a'); if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 || link.target === '_blank') return;
       const url = new URL(link.href, location.href); if (url.origin !== location.origin) return;
-      const id = link.dataset.page || url.searchParams.get('page'); if (id && state.catalog) { event.preventDefault(); if (id === state.page?.id) { if (url.hash) { history.pushState({}, '', `${pageHref(id)}${url.hash}`); document.getElementById(decodeURIComponent(url.hash.slice(1)))?.scrollIntoView(); } else window.scrollTo({ top: 0 }); setMenu(false); setSearchOpen(false); return; } loadPage(id, { push: true, hash: url.hash }); }
+      const id = link.dataset.page || url.searchParams.get('page'); if (id && state.catalog) { event.preventDefault(); if (id === state.page?.id) { if (url.hash) { history.pushState({}, '', `${pageHref(id)}${url.hash}`); document.getElementById(decodeURIComponent(url.hash.slice(1)))?.scrollIntoView(); } else window.scrollTo({ top: 0 }); setMenu(false); closeSearch(); return; } loadPage(id, { push: true, hash: url.hash }); }
     });
     window.addEventListener('popstate', () => { if (state.catalog) loadPage(new URLSearchParams(location.search).get('page') || state.catalog.pages[0]?.id); });
     try {
