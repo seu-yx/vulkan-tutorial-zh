@@ -46,7 +46,8 @@ class LocalEntryTests(unittest.TestCase):
             cache.write_text("{}\n", encoding="utf-8")
             with patch.object(local, "ROOT", root), patch.object(local, "virtual_python", return_value=interpreter), patch.object(local, "run") as run:
                 local.build_site(cache, no_fetch=True)
-            command = run.call_args.args[0]
+            command = run.call_args_list[0].args[0]
+            self.assertEqual(run.call_args.args[0], [interpreter, root / "scripts" / "search_index.py"])
             self.assertIn("--skip-translate", command)
             self.assertIn("--no-fetch", command)
             self.assertEqual(command[command.index("--import-cache") + 1], cache)

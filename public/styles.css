@@ -96,3 +96,9 @@ body.sidebar-resizing main,body.sidebar-resizing .sidebar{transition:none}
     filter: invert(1);
   }
 }
+
+.search-hit,.search-more{display:block;width:100%;padding:9px 10px;border:0;border-radius:6px;background:transparent;text-align:left;color:var(--text);font-size:14px;line-height:1.5;overflow-wrap:anywhere;cursor:pointer}
+.search-hit:hover,.search-hit:focus-visible,.search-more:hover{background:var(--surface-hover)}
+.search-hit span{display:block;margin-top:4px;font-size:13px;color:var(--muted)}
+.search-hit mark{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.search-more{color:var(--accent);text-align:center}
