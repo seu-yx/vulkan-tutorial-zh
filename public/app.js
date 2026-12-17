@@ -284,6 +284,7 @@
   function renderSearch() {
     const query = searchInput.value.trim().toLocaleLowerCase();
     $('#search-clear').hidden = !searchInput.value;
+    currentSearch = null;
     results.replaceChildren();
     results.scrollTop = 0;
     if (!query) {
@@ -297,10 +298,12 @@
       }
       return;
     }
-    if (!searchFailed) loadSearchIndex();
     const nodes = filterNavigationTree(state.navigation, query);
     const ids = new Set(nodes.flatMap(node => [...node.ids]));
-    renderMatches(results, query, state.catalog.pages.filter(page => ids.has(page.id)));
+    const chapters = state.catalog.pages.filter(page => ids.has(page.id));
+    currentSearch = {query, chapterCount: chapters.length};
+    renderChapters(chapters);
+    renderBodyMatches();
   }
   function setQuery(value) {
     searchInput.value = value;
@@ -342,11 +345,11 @@
     });
   }
 
+  let currentSearch = null;
   let searchIndex, searchLoading = false, searchFailed = false;
   async function loadSearchIndex() {
     if (searchIndex || searchLoading) return;
     searchLoading = true;
-    searchFailed = false;
     try {
       const data = await fetchDocument(siteHref('data/search.json'));
       searchIndex = state.catalog.pages.flatMap(page => (data[page.id] || []).map(section => ({
@@ -357,13 +360,61 @@
       searchFailed = true;
     } finally {
       searchLoading = false;
-      if (searchDialog.open) renderSearch();
+      // Keep the chapter nodes (including focus and expanded links) intact.
+      if (searchDialog.open && currentSearch) renderBodyMatches();
     }
   }
 
-  function renderMatches(nav, query, chapters) {
+  function renderChapters(chapters) {
+    if (!chapters.length) return;
+    const group = resultGroup('章节', results);
+    const appendChapter = page => {
+      const link = document.createElement('a');
+      link.className = 'search-hit';
+      link.href = pageHref(page.id);
+      link.dataset.page = page.id;
+      link.textContent = displayTitle(page);
+      group.append(link);
+    };
+    chapters.slice(0, 3).forEach(appendChapter);
+    if (chapters.length > 3) {
+      const more = document.createElement('button');
+      more.className = 'search-more';
+      more.textContent = '展开其余 ' + (chapters.length - 3) + ' 个章节';
+      more.onclick = () => {
+        more.remove();
+        chapters.slice(3).forEach(appendChapter);
+        group.querySelectorAll('a')[3].focus();
+      };
+      group.append(more);
+    }
+  }
+
+  function renderBodyMatches() {
+    const {query, chapterCount} = currentSearch;
+    const status = $('#search-status');
+    const prefix = chapterCount + ' 个章节 · ';
+    if (searchFailed) {
+      status.textContent = prefix + '正文暂不可用';
+      const retry = document.createElement('button');
+      retry.className = 'search-more';
+      retry.textContent = '重新加载正文索引';
+      retry.onclick = () => {
+        retry.remove();
+        searchInput.focus();
+        searchFailed = false;
+        renderBodyMatches();
+      };
+      results.append(retry);
+      return;
+    }
+    if (!searchIndex) {
+      status.textContent = prefix + '正在加载正文…';
+      loadSearchIndex();
+      return;
+    }
     const matches = [];
-    for (const row of searchIndex || []) {
+    for (const row of searchIndex) {
       const heading = row.headings.findIndex(title => title.includes(query));
       const offset = row.body.indexOf(query);
       if (heading < 0 && offset < 0) continue;
@@ -371,45 +422,15 @@
       matches.push({row, heading, offset, score});
     }
     matches.sort((a, b) => b.score - a.score);
-    const status = searchFailed ? '正文暂不可用' : !searchIndex ? '正在加载正文…' : matches.length + ' 个正文结果';
-    $('#search-status').textContent = chapters.length + ' 个章节 · ' + status;
-    if (chapters.length) {
-      const group = resultGroup('章节', nav);
-      const appendChapter = page => {
-        const link = document.createElement('a');
-        link.className = 'search-hit';
-        link.href = pageHref(page.id);
-        link.dataset.page = page.id;
-        link.textContent = displayTitle(page);
-        group.append(link);
-      };
-      chapters.slice(0, 3).forEach(appendChapter);
-      if (chapters.length > 3) {
-        const more = document.createElement('button');
-        more.className = 'search-more';
-        more.textContent = '展开其余 ' + (chapters.length - 3) + ' 个章节';
-        more.onclick = () => {
-          more.remove();
-          chapters.slice(3).forEach(appendChapter);
-          group.querySelectorAll('a')[3].focus();
-        };
-        group.append(more);
-      }
-    }
-    if (matches.length) nav = resultGroup('正文与代码', nav);
-    if (!chapters.length && !matches.length && searchIndex) {
+    status.textContent = prefix + matches.length + ' 个正文结果';
+    if (!chapterCount && !matches.length) {
       const empty = document.createElement('p');
       empty.className = 'empty-search';
       empty.textContent = '没有找到结果，试试更短的术语或 API 名称。';
-      nav.append(empty);
+      results.append(empty);
     }
-    if (searchFailed) {
-      const retry = document.createElement('button');
-      retry.className = 'search-more';
-      retry.textContent = '重新加载正文索引';
-      retry.onclick = () => { loadSearchIndex(); renderSearch(); };
-      nav.append(retry);
-    }
+    if (!matches.length) return;
+    const nav = resultGroup('正文与代码', results);
     let shown = 0;
     function appendBatch() {
       for (const {row, heading, offset} of matches.slice(shown, shown + 25)) {
