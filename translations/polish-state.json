@@ -938,6 +938,7 @@
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
     "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9",
+    "7a06f868641b775c2a63796f6c3a430b91e00eb548938089f3138987383fb1c5",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
     "819fe254dcc9702d8dbbc00c1a51fd18c4fa6ce06c8b25ac27bb51cc35c7b58e",
     "852c5b3cab84878022d68149815a3be75cf8e8f69568c0114445ed9e026efbef",
@@ -954,6 +955,7 @@
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
+    "a817da6da3555a9ea13395361b09d7bc271c38ecb8a51db1163b1647d11f1863",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "aac87860514a3fb61879bc6a18e71baed1c17f9be9e42b72cb0feafe716104cf",
     "aba866ff73b737085f1c992307409a6c2f7cb9b9509128cc817b119368219e30",
@@ -961,6 +963,7 @@
     "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
     "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
+    "b7fe0d09ae778a742b68402e42bca214069f613ed2011671a6639d68a5ec1ac0",
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
     "c06e1fc562a4bc56e0d52aeadf5567af6156e8070c18d6d815fc1e5f14d544e5",
     "c0c239dac74159eca3fddd18e5f6075a2110a47f8bacf9d9ad292b2a2e8e467e",
@@ -971,6 +974,7 @@
     "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
     "d7e6a146ebb9425a7f7e668e19718d5757ef5c47ee98be3d3b6dda0b90087ef8",
+    "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848",
     "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
     "eabd9fdb23125219d58ec9972098aecdf4c787c689a6093f0abcb7ccf488adc6",
@@ -980,6 +984,7 @@
     "f5a40da79c78a610c784fe11c7cf46d0c4877e1ade44ec79a4709e095129b968",
     "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
     "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b",
+    "fc2b4de32a40e75a69555857aaf2a97640e548d44c6482f080887606ac8eaf6c",
     "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb",
     "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4"
   ],
@@ -1151,7 +1156,6 @@
     "796ba100b1007aa3da3a7116e77d8fc36049f64f11c5430474511745177c3945",
     "7979f0ab7c8d0f1b473f9c57b1435ccfe4e3dad749aecf56cfcbd529fb8dfd93",
     "79bd00cfceb8f5cf14f94b401f153c8c47b1d353f59eb7c2ed25f862b84adac3",
-    "7a06f868641b775c2a63796f6c3a430b91e00eb548938089f3138987383fb1c5",
     "7c4d28b1572f357f61f2a84e9678c7170fcbfe4b525c98d07d1880c0d480e369",
     "7d945a42b39afd7d0ee5c1418762dba8f8ffaace6f9405a969f63c076538846e",
     "7dc95c1ce42dba674b963f744c1df8910bc7b03b4e69785082064f91bafb128e",
@@ -1210,7 +1214,6 @@
     "a7201bff025dc3c03710441f707b23e235ebbaac5c4ec8dab595c451419b464c",
     "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d",
     "a7e54d83ddb5b2315d9d4f4faea95ecaccd66cf4bcdb070352c65ac13b1bc968",
-    "a817da6da3555a9ea13395361b09d7bc271c38ecb8a51db1163b1647d11f1863",
     "a91ff9a87935b4d10b0c248ba06d6f4151f0b7ca25529a9905c36cf8a0b06433",
     "a99297b13df2fd8fbded0aced0d37cc524a3c6daea90369407ad8db21973b7ac",
     "aace81151052b364f80aa822aa5c3b5fc4ac1766826731e9e4615010cb76eef1",
@@ -1236,7 +1239,6 @@
     "b6bfeeb2d42f7ca5430abee23a4332c70743f536a6d0bb43b2e44880257b210f",
     "b6dfce5e2b6f25e035e6e5cd96392e867c259929338d1e885828de63d9d8c09d",
     "b72b43e7d8eb28b82731cd41d2b1acf228a16296922b83e36668a6f438717d94",
-    "b7fe0d09ae778a742b68402e42bca214069f613ed2011671a6639d68a5ec1ac0",
     "b9b4d8984ed4bbcae09e0941b5dac0b8dd265432309658e2a21d6dabbb03bcc4",
     "ba513444ba503cb3cc855439811be015901d36bb7543586b8929c74b2965ffb5",
     "ba5c03ef8cfb052e6e05ca3aed8c8edc88ae5392428e50fd3c4ab10f49f91275",
@@ -1288,7 +1290,6 @@
     "daf97d06d8c3927d7f80d433521b7e9b428ab85276e610f9e5993cc57f160e26",
     "dbd82f5c22ceb348fa276b9aea872bec932b851ae0019d7fdeeb8faae799c05c",
     "dbead8fa832b9488a52488221b635a7d3f350a8c14e370fcc5e663fe42fd60a5",
-    "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848",
     "dd0ea2a78a79da147fdbdb47ef70739580cd4e98587d25a068559b89f58829c2",
     "dd856356f7107b427318b0fd1fd00e35638ee521d400542541fd2d69c3283d6b",
     "de333421d3f82e80ff9df8fc8e1195994b07f54ce6e32445c38e460c47f9a646",
@@ -1335,7 +1336,6 @@
     "fafe9df54e32e698610492546d12de6ddbb2f72382b47f57e8b67bb945e044bf",
     "fb53540003954ecb4a71f64625c460b19e11666dac9c458f8e4dd86295679808",
     "fbb82e054031c3e861d3eb39ee3e696e2c97b258bbb34e29a72c5bc19b1b7f72",
-    "fc2b4de32a40e75a69555857aaf2a97640e548d44c6482f080887606ac8eaf6c",
     "fda7c5ee9608b2831e75bd8e924028a66ff9f785f25ffb7f630999bb65a0ec69",
     "fe85c1f66f3b64d361188e4b8fde2132eb86f8242fde1b5e323a8e409c44cde3",
     "fedf33ea0048f3c3bae6aff11c03cde3f3c6b0f9ad055dadce5446132280f7b5",
@@ -3265,6 +3265,17 @@
         "proposed": "  资源流式加载"
       }
     ],
+    "b7fe0d09ae778a742b68402e42bca214069f613ed2011671a6639d68a5ec1ac0": [
+      {
+        "cache_key": "f5fa197df7d3bb02c27f1cbed59e1d5e88ce2b3e994fa3ead98b1e74a79246cd",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Vulkan’s unified memory model creates opportunities for efficiency that traditional separated approaches cannot match. When graphics, audio, and physics processing share memory spaces, we eliminate the costly data transfers that would otherwise shuttle information between CPU and GPU repeatedly. This shared memory architecture enables sophisticated interactions—physics simulations can directly influence particle systems, audio processing can respond to visual effects, and all systems can work together seamlessly.",
+        "current": "Vulkan 的统一内存模型创造了传统分离方法无法比拟的效率机会。当图形、音频和物理处理共享内存空间时，我们消除了昂贵的数据传输，否则会在 CPU 和 GPU 之间重复传输信息。这种共享内存架构实现了复杂的交互——物理模拟可以直接影响粒子系统，音频处理可以响应视觉效果，并且所有系统可以无缝地协同工作。",
+        "proposed": "Vulkan 的统一内存模型创造了传统分离方法无法比拟的效率优势。当图形、音频和物理处理共享内存空间时，我们消除了昂贵的数据传输，否则就需要在 CPU 和 GPU 之间重复传输信息。这种共享内存架构实现了复杂的交互——物理模拟可以直接影响粒子系统，音频处理可以响应视觉效果，并且所有系统可以无缝地协同工作。",
+        "english_terms": "Vulkan 的统一 memory model 创造了传统分离方法无法比拟的效率机会。当图形、音频和物理处理 shared memory 空间时，我们消除了昂贵的数据传输，否则会在 CPU 和 GPU 之间重复传输信息。这种共享内存架构实现了复杂的交互——物理模拟可以直接影响粒子系统，音频处理可以响应视觉效果，并且所有系统可以无缝地协同工作。"
+      }
+    ],
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64": [
       {
         "cache_key": "88c014b94a0614069756b6570318b7b23f273e03d8387bfe1c757a3b51882956",
@@ -3496,6 +3507,24 @@
         "current": "compositeAlpha 字段指定 Alpha 通道是否应用于与窗口系统中的其他窗口混合。您几乎总是想简单地忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。",
         "proposed": "compositeAlpha 字段指定是否使用 Alpha 通道与窗口系统中的其他窗口进行混合。您几乎总是只需忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。",
         "english_terms": "compositeAlpha 字段指定 Alpha 通道是否应用于与窗口系统中的其他窗口 blending。您几乎总是想简单地忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。"
+      }
+    ],
+    "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848": [
+      {
+        "cache_key": "e419be577ba1d07dee6a7b5c97efc8c4fa99bead2b02731353081581a7d73eaa",
+        "reason": "“成为许多对象的瓶颈”误表达为对象本身是瓶颈；英文指对象较多时，碰撞检测会成为瓶颈。超出允许编辑字符数。",
+        "status": "needs_review",
+        "english": "Performance : The O(n²) collision detection becomes a bottleneck with many objects.",
+        "current": "性能：O(n²) 碰撞检测成为许多对象的瓶颈。",
+        "proposed": "性能：O(n²) 碰撞检测在对象较多时会成为瓶颈。"
+      },
+      {
+        "cache_key": "98a29c3e432e6f729bb83e1accf82819b7ca8c92b99ed9b9936a1724a06ff707",
+        "reason": "受保护标签“CPU 限制处理”不自然，未能在不改动受保护内容的情况下修正。",
+        "status": "needs_review",
+        "english": "CPU-Bound Processing : All calculations are performed on the CPU, limiting scalability.",
+        "current": "CPU 限制处理：所有计算都在 CPU 上执行，限制了可扩展性。",
+        "proposed": "受 CPU 限制的处理：所有计算都在 CPU 上执行，因此可扩展性受限。"
       }
     ],
     "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07": [
@@ -3750,9 +3779,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 87,
-  "pending": 358,
-  "priority_pending": 358,
+  "processed": 92,
+  "pending": 353,
+  "priority_pending": 353,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
