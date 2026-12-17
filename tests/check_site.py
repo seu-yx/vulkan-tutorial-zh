@@ -1,5 +1,6 @@
 """Check content completeness, preserved code, local assets and mirror links."""
 import json
+import re
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
 
@@ -23,14 +24,21 @@ for metadata in catalog['pages']:
     expected = BeautifulSoup(original[page['id']]['html'], 'html.parser')
     if [block.get_text() for block in soup.select('pre')] != [block.get_text() for block in expected.select('pre')]:
         errors.append((page['id'], 'Code listing changed'))
-    for node in soup.select('[src], a[href]'):
-        address = node.get('src') or node.get('href')
-        if address.startswith('/assets/') and not (root / 'public' / unquote(address.lstrip('/'))).is_file():
-            errors.append((page['id'], 'Missing asset', address))
-        if address.startswith('/?page='):
-            linked = parse_qs(urlsplit(address).query).get('page', [''])[0]
-            if linked not in ids:
-                errors.append((page['id'], 'Missing internal chapter', linked))
+    for node in soup.select('[src], [href], [poster]'):
+        for attr in ('src', 'href', 'poster'):
+            address = node.get(attr)
+            if not address:
+                continue
+            if re.match(r'^(?:\./|/)?(?:ROOT:|:)?(?:attachment|image)\$', unquote(address)):
+                errors.append((page['id'], 'Unresolved Antora resource', address))
+            if address.startswith('/assets/'):
+                path = unquote(urlsplit(address).path.lstrip('/'))
+                if not (root / 'public' / path).is_file():
+                    errors.append((page['id'], 'Missing asset', address))
+            if address.startswith('/?page='):
+                linked = parse_qs(urlsplit(address).query).get('page', [''])[0]
+                if linked not in ids:
+                    errors.append((page['id'], 'Missing internal chapter', linked))
     if soup.select('td.vt-en,th.vt-en,dt.vt-en'):
         errors.append((page['id'], 'Translation cell hidden by English wrapper'))
     if soup.select('script,iframe,object,embed,[onclick],[onerror]'):

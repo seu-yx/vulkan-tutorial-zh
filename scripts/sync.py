@@ -129,8 +129,13 @@ def navigation_metadata(entries, known_ids, cache, glossary_version, terminology
 
 def route_link(href: str, page_id: str, known_ids: set[str]):
     """Rewrite local chapter, image and attachment targets; never rewrite external sites."""
-    if href.startswith(("http://", "https://", "mailto:", "data:", "#", "javascript:")):
+    if href.lower().startswith(("//", "http://", "https://", "mailto:", "data:", "#", "javascript:")):
         return href
+    # Standalone Asciidoctor leaves Antora resource IDs in the rendered URL.
+    resource = re.match(r"^(?:\./|/)?(?:ROOT:|:)?(attachment|image)(?:\$|%24)", href)
+    if resource:
+        folder = "attachments" if resource[1] == "attachment" else "images"
+        return f"/assets/{folder}/" + href[resource.end():].lstrip("/")
     decoded = unquote(href)
     for segment in ("images/", "attachments/"):
         position = decoded.find(segment)
