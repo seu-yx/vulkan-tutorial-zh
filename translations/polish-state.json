@@ -271,6 +271,7 @@
     "a1faefe801e5c6af9e97d85a271e324eab94b701d615fec9faffc9e81ee85f18",
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a2ba7b4b7db856512541d59dbeea4e95dac0bdbe75375504cb8c595e13ade410",
+    "a2fd3a279ab0b2898cddcbe708b4e46d6af3a56e09a36918ad8ac2b0d9f97af9",
     "a41f025bb19cdc9094649a337b011f2c89c617e2870165cd1af4daa68be2c604",
     "a43e35c8c2523e57025d6c74b099cf31b792f4c2d35632eed502e0918fcb228c",
     "a4685fc8595464d5efbf99805c1e35b215f1a25b7c5a2e757f320614927b10ee",
@@ -303,7 +304,6 @@
     "b00374256ff12a22a0908f4095c1c0470f942432f2dcaaa0e9ec3910b5c003fb",
     "b0416a8d0974a548933fd3466a2bf538940dfdc6490fc774a9da0d32f3ca7632",
     "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
-    "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
     "b1779af75c95d5a0e6c2c657ecb48875fbb38ae401cce7315bb5b163009a958e",
     "b1a023bb9f3ee67d3af8fc03d8a5e1ecb481ae22823aec07a93bf3b50fec40d6",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
@@ -479,7 +479,7 @@
     "06_Texture_mapping/01_Image_view_and_sampler": "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
     "06_Texture_mapping/02_Combined_image_sampler": "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc",
     "07_Depth_buffering": "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
-    "08_Loading_models": "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
+    "08_Loading_models": "a2fd3a279ab0b2898cddcbe708b4e46d6af3a56e09a36918ad8ac2b0d9f97af9",
     "09_Generating_Mipmaps": "f4d99b2d84ccc884c9079138f5eb4dbf643aaaa07b9573f3bb3c81acd50cf1a0",
     "10_Multisampling": "eae35ab71280a2be504bfe0ac5cf975b29130ff09d27455b5555d0eddee496a9",
     "11_Compute_Shader": "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449",
@@ -896,6 +896,7 @@
   },
   "completed": [
     "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa",
+    "042c450efcb67b6ed3575672c75813142160b981195b1b0205988991e4f79c8c",
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
     "07539db02bfc12b91c6abb3e1677d3ab4b4bd34718aee064911d3d6dba66ad01",
     "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993",
@@ -920,6 +921,7 @@
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "4dfb09bedcb6602a612668d1d86c006563fa3eaef39012099eb9d442b93833b5",
     "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532",
+    "5117625a85c61bb2b0c345bbd7241aa098eb2653d13a40b448b991d855fd509b",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293",
     "5d0a407592554d9347ecf442f0eeb93f130a3c67c726a3b4fe2a735e4247c357",
@@ -948,14 +950,15 @@
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
     "9f96c120d765b7719c53f4c95343d128a55e9c7d002e45718c2bc5f7a7292bde",
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
+    "a2fd3a279ab0b2898cddcbe708b4e46d6af3a56e09a36918ad8ac2b0d9f97af9",
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
+    "aac87860514a3fb61879bc6a18e71baed1c17f9be9e42b72cb0feafe716104cf",
     "aba866ff73b737085f1c992307409a6c2f7cb9b9509128cc817b119368219e30",
     "acee64e1f6f96374edd17ed40f0b9a4b70754a18ccb53a458c22ba2a66d057a4",
     "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
-    "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
     "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
@@ -977,7 +980,8 @@
     "f5a40da79c78a610c784fe11c7cf46d0c4877e1ade44ec79a4709e095129b968",
     "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
     "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b",
-    "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb"
+    "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb",
+    "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4"
   ],
   "priority": [
     "0024a23a59222910182f1c8a9c5a10718f3690733bff9856b7d20545928737f1",
@@ -987,7 +991,6 @@
     "01f252e6fd295f05d0bca86d85d59fcbe0a61ccc7856a20ff26d313b0cd8c670",
     "0368993c7fb0a3b57b5156d4415bb5ec4059cd9c67971052a15cb2c57b5a4439",
     "03bbe0bef4a72c4a97c774531d20083ff41a49eaef3c51a813903b19835132b2",
-    "042c450efcb67b6ed3575672c75813142160b981195b1b0205988991e4f79c8c",
     "04fd26224ef0874a9feb0f4b83c900eec47b7fd8c29b35b699889c0fc0e3178c",
     "053113d5c436b96872844f885bdffbf88040e81496a6103be3393c3544f9cf31",
     "06fdfc17739f0ab03516d2ef944117023b2d3201fed879183533ab43494a2f7b",
@@ -1087,7 +1090,6 @@
     "5092470f304ee0084c4d6d4939137aa8ddcd2900e99aead1df3a680c75b6b49c",
     "50f56965948d61e48c0644d6cb5f58c96c94ae5356b532fec744a9136ba8262a",
     "5107049df7fa024de2cfe7eb413e0467f1fafa61dc068f21994db0e4e03f22e1",
-    "5117625a85c61bb2b0c345bbd7241aa098eb2653d13a40b448b991d855fd509b",
     "5237333959a8fd495c060e5b0efaacfc0e99e9022eb820cce6ad9224392caf5d",
     "523a99c20b5aad7b5932c638ef5da87a8f15698fca3c1a8f8206bb2d158f60e9",
     "52a23a655dcc5cd5148cf1f346f311179d5726a58f20931f1210e3e5a4f0895f",
@@ -1211,7 +1213,6 @@
     "a817da6da3555a9ea13395361b09d7bc271c38ecb8a51db1163b1647d11f1863",
     "a91ff9a87935b4d10b0c248ba06d6f4151f0b7ca25529a9905c36cf8a0b06433",
     "a99297b13df2fd8fbded0aced0d37cc524a3c6daea90369407ad8db21973b7ac",
-    "aac87860514a3fb61879bc6a18e71baed1c17f9be9e42b72cb0feafe716104cf",
     "aace81151052b364f80aa822aa5c3b5fc4ac1766826731e9e4615010cb76eef1",
     "ac700a23c98329e5451ce974c86f93efaf36159ddbaf80d77e1011d8085efa86",
     "ad6388baa213f236d86282f3a6b5df0c6d76bf30e0c896eff3ce2aedfcc9a00c",
@@ -1336,7 +1337,6 @@
     "fbb82e054031c3e861d3eb39ee3e696e2c97b258bbb34e29a72c5bc19b1b7f72",
     "fc2b4de32a40e75a69555857aaf2a97640e548d44c6482f080887606ac8eaf6c",
     "fda7c5ee9608b2831e75bd8e924028a66ff9f785f25ffb7f630999bb65a0ec69",
-    "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4",
     "fe85c1f66f3b64d361188e4b8fde2132eb86f8242fde1b5e323a8e409c44cde3",
     "fedf33ea0048f3c3bae6aff11c03cde3f3c6b0f9ad055dadce5446132280f7b5",
     "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b",
@@ -1503,6 +1503,16 @@
         "english": "Next, take advantage of the install_dependencies_* scripts to ensure you have all necessary dependencies.",
         "current": "接下来，利用 install_dependency_* 脚本确保您拥有所有必要的依赖项。",
         "proposed": "接下来，利用 install_dependencies_* 脚本确保您拥有所有必要的依赖项。"
+      }
+    ],
+    "042c450efcb67b6ed3575672c75813142160b981195b1b0205988991e4f79c8c": [
+      {
+        "cache_key": "d94a3a4e1ff09d0abf86e40d3bdf07572c95aa7f7dbac68e35f6559d43fbb6ca",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Metallic factor",
+        "current": "金属因子",
+        "proposed": "金属度系数"
       }
     ],
     "07539db02bfc12b91c6abb3e1677d3ab4b4bd34718aee064911d3d6dba66ad01": [
@@ -2026,6 +2036,66 @@
         "current": "顶点 和  索引缓冲区",
         "proposed": "中文显示：顶点和索引缓冲区；保留英文术语显示：vertex 和 index buffer",
         "english_terms": "vertex 和  index buffer"
+      }
+    ],
+    "5117625a85c61bb2b0c345bbd7241aa098eb2653d13a40b448b991d855fd509b": [
+      {
+        "cache_key": "94b4735e7156a28fb623965a418e0fd5181a77c637900c2793957c9e0704aa74",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Advanced Blending Techniques",
+        "current": "  先进的混合技术",
+        "proposed": "  高级混合技术",
+        "english_terms": "  先进的 blending 技术"
+      },
+      {
+        "cache_key": "a0d616f6cefd8968b9ae6a34a5d142a09c5efc268b407b5c44f4dd95c524e3eb",
+        "reason": "“英国允许”误译了 English 的 allows us to generate，与英国无关；需重译整句，超出局部修改限制。",
+        "status": "needs_review",
+        "english": "Procedural Animation : IK allows us to generate new animations on-the-fly based on environmental constraints",
+        "current": " 程序动画 ：英国允许我们根据环境限制即时生成新动画",
+        "proposed": "程序动画：允许我们根据环境约束即时生成新动画"
+      },
+      {
+        "cache_key": "a1a7ead3a6b596e6c573445e77b7c6b94c347f83ff0c4c3a656ecdd513d558ba",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Analytical Methods : For simple cases like two-bone chains (arm or leg), we can use closed-form mathematical solutions - similar to how we directly interpolate between two keyframes",
+        "current": "分析方法：对于像双骨链（手臂或腿）这样的简单情况，我们可以使用封闭形式的数学解——类似于我们直接在两个关键帧之间进行插值的方式",
+        "proposed": "分析方法：对于像双骨链（手臂或腿）这样的简单情况，我们可以使用闭式数学解——类似于我们直接在两个关键帧之间进行插值的方式"
+      },
+      {
+        "cache_key": "ce22c65a49d564bee50f6ce7d65837006c73fe60199546fae9c6d97831f21057",
+        "reason": "FABRIK 名称中的 Forward And Backward Reaching 被直译为“向前和向后到达”，表达生硬且不准确；该名称位于受保护字段，无法修改。",
+        "status": "needs_review",
+        "english": "FABRIK (Forward And Backward Reaching Inverse Kinematics) : Works by iteratively adjusting the entire chain, often converging faster than CCD",
+        "current": "FABRIK（向前和向后到达逆运动学）：通过迭代调整整个链来工作，通常比 CCD 收敛得更快",
+        "proposed": "FABRIK（前向与后向可达逆运动学）：通过迭代调整整个链来工作，通常比 CCD 收敛得更快",
+        "english_terms": "FABRIK（向前和向后到达 inverse kinematics）：通过迭代调整整个链来工作，通常比 CCD 收敛得更快"
+      },
+      {
+        "cache_key": "ebcaff3105a9f649cac8a8ca63751fd4941b10efecc72f3f658dbf29d3d4c82a",
+        "reason": "FABRIK 全称中的 Forward And Backward Reaching 被直译为“向前和向后到达”，表达生硬且不准确；相关文本位于受保护字段，无法修改。",
+        "status": "needs_review",
+        "english": "Implementing FABRIK (Forward And Backward Reaching IK)",
+        "current": "实现FABRIK（向前和向后到达IK）",
+        "proposed": "实现 FABRIK（前向与后向可达逆运动学）"
+      },
+      {
+        "cache_key": "d7c107b0fc412b429bb5c69eeee8d72b4a27693f8ecc045e4230cae4f37d9ce1",
+        "reason": "原译“它定位从末端执行器向根部工作的关节”句意不清；英文指在反向过程中从末端执行器朝根部依次定位关节。",
+        "status": "needs_review",
+        "english": "In the backward pass, it positions joints working from the end effector toward the root",
+        "current": "在向后传递中，它定位从末端执行器向根部工作的关节",
+        "proposed": "在反向过程中，从末端执行器向根部依次定位关节"
+      },
+      {
+        "cache_key": "69d787dbb131c55f66c87d0d4bec67d98dd9278cf4d7fde60472e3f56fe4e24c",
+        "reason": "受保护字段将 Procedural Animation 译为“过程动画”，术语不准确，无法在不改动受保护内容的情况下修正。",
+        "status": "needs_review",
+        "english": "Procedural Animation : Generating animations that respond to dynamic conditions",
+        "current": "过程动画：生成响应动态条件的动画",
+        "proposed": "程序动画：生成响应动态条件的动画"
       }
     ],
     "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293": [
@@ -3003,6 +3073,49 @@
         "english_terms": "正如您所看到的，您应该使用颜色通道数量与 shader 数据类型中的分量数量相匹配的格式。允许使用多于 shader 中分量数量的通道，但它们会被直接丢弃。如果通道数小于分量数，则 BGA 分量将使用默认值 (0, 0, 1)。颜色类型（Sfloat、Uint、Sint）和位宽度也应与 shader 输入的类型匹配。请参阅以下示例："
       }
     ],
+    "aac87860514a3fb61879bc6a18e71baed1c17f9be9e42b72cb0feafe716104cf": [
+      {
+        "cache_key": "9905909fd08aee9452f0524a828e48f9314a5c74267afcb4f38320a3c27bd3d0",
+        "reason": "属性名大小写与英文不符：英文为 metallicFactor、roughnessFactor 和 metallicRoughnessTexture，中文占位符显示为 MetallicFactor、roughnessFactor 和 MetallicRoughnessTexture。",
+        "status": "needs_review",
+        "english": "Metallic and Roughness : Defined by metallicFactor, roughnessFactor, and metallicRoughnessTexture",
+        "current": "金属和粗糙度：由MetallicFactor、roughnessFactor和MetallicRoughnessTexture定义",
+        "proposed": "金属和粗糙度：由 metallicFactor、roughnessFactor 和 metallicRoughnessTexture 定义"
+      },
+      {
+        "cache_key": "90a6dbfec4d2ae202a688e2cdca800ee4902221dc014c8e508793847b3f8015a",
+        "reason": "标题译成了“在您的引擎中”，但英文是“我们的引擎”；将“您的”改为“我们的”超出此块的修改字符限制。",
+        "status": "needs_review",
+        "english": "Implementing PBR in Our Engine",
+        "current": "  在您的引擎中实施 PBR",
+        "proposed": "在我们的引擎中实现 PBR"
+      },
+      {
+        "cache_key": "38d3b6ee8a6565cc68998586bcd8943dd44610736c9769037ddb3cb7ecd4371f",
+        "reason": "“需要依赖于视图的效果”误译了 Needed for view-dependent effects，句意关系不通；受修改字符限制，无法安全局部修正。",
+        "status": "needs_review",
+        "english": "Camera Position : Needed for view-dependent effects like Fresnel",
+        "current": "相机位置：需要依赖于视图的效果，例如菲涅尔",
+        "proposed": "相机位置：这是实现菲涅尔等视图相关效果所必需的"
+      },
+      {
+        "cache_key": "0e20c8a857e78fcdd4ebf4d9cdbdd242e82ed2f0439a08d9744f0d80d6d1d246",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "We introduced push constants earlier in push constants ; here we focus on how the same mechanism carries glTF metallic‑roughness material knobs efficiently per draw.",
+        "current": "我们之前在推送常量中介绍了推送常量；在这里，我们重点关注相同的机制如何在每次绘制时有效地承载glTF金属粗糙度材质参数。",
+        "proposed": "我们之前在推送常量中介绍了推送常量；在这里，我们重点关注相同的机制如何在每次绘制时高效传递glTF金属粗糙度材质参数。",
+        "english_terms": "我们之前在 push constant 中介绍了 push constant；在这里，我们重点关注相同的机制如何在每次绘制时有效地承载glTF金属粗糙度材质参数。"
+      },
+      {
+        "cache_key": "6b9b9739ab93dbe645655a8daf57bd210a049950d34c5e473696e2b1460a250d",
+        "reason": "镜面 IBL 的中文短语把“用于反射”放进了“预过滤环境贴图”的定语中，表达不清；英文指使用预过滤环境贴图和 BRDF 积分贴图进行反射。",
+        "status": "needs_review",
+        "english": "IBL uses environment maps to simulate global illumination:\n* Diffuse IBL : Uses irradiance maps for ambient lighting\n* Specular IBL : Uses pre-filtered environment maps and BRDF integration maps for reflections",
+        "current": "IBL 使用环境贴图来模拟全局照明： * 漫反射 IBL：使用 辐照度贴图 用于环境照明 * 镜面 IBL：使用 预过滤环境用于反射的映射 和 BRDF 积分映射",
+        "proposed": "IBL 使用环境贴图来模拟全局照明：* 漫反射 IBL：使用辐照度贴图进行环境照明 * 镜面 IBL：使用预过滤环境贴图和 BRDF 积分贴图进行反射"
+      }
+    ],
     "aba866ff73b737085f1c992307409a6c2f7cb9b9509128cc817b119368219e30": [
       {
         "cache_key": "d6412cbc9bcb7ee1f2c725b79410fc06da8fef22be329b59adff345606e9a213",
@@ -3087,34 +3200,6 @@
         "status": "needs_review",
         "english": "You can get CLion from there.  We recommend installing\nfrom the jetbrains toolbox so it can keep CLion up to date automatically.  To\n use an IDE like CLion, we have to setup the environment variables that are\n otherwise setup by when the terminal executes",
         "current": "您可以从那里获取 CLion 。我们建议从 jetbrains 工具箱进行安装，以便它可以自动使 CLion 保持最新状态。要使用像 CLion 这样的 IDE，我们必须设置环境变量，否则在终端执行时设置"
-      }
-    ],
-    "b137e0af3f57afa43ab755737d7c2bdf517f714e11585480fc2250707468b969": [
-      {
-        "cache_key": "4336890e4993480ee4a33f056d9694cfbd7df7d28faf883873f53948d63bfe24",
-        "reason": "Technical assertion, condition, or step order changed",
-        "status": "rejected",
-        "english": "Back in the combined image sampler chapter , we multiplied the sampled texture color by the interpolated per-vertex color to demonstrate that both were being combined:",
-        "current": "回到  组合图像 采样器章节 ，我们将采样的纹理颜色乘以插值的每顶点颜色，以证明两者正在组合：",
-        "proposed": "回到  组合图像 采样器 章节 ，我们将采样的 纹理 颜色乘以插值的每个顶点颜色，以证明两者正在组合：",
-        "english_terms": "回到  combined image sampler 章节 ，我们将采样的 texture 颜色乘以插值的每 vertex 颜色，以证明两者正在组合："
-      },
-      {
-        "cache_key": "7760ec18618545eec82718146ae955a0da8c8886ed1952a8c037c0f323379f6a",
-        "reason": "Edit exceeds the local correction budget",
-        "status": "rejected",
-        "english": "As the model rotates you may notice that the rear (backside of the walls) looks a bit funny.\nThis is normal and is simply because the model is not really designed to be viewed from that side.",
-        "current": "当模型旋转时，您可能会注意到后面（墙壁的背面）看起来有点怪异。这是正常现象，只是因为该模型并不是真正设计用于从该侧面查看的。",
-        "proposed": "当模型旋转时，您可能会注意到后面（墙壁的背面）看起来有点怪异。这是正常现象，只是因为该模型并不是为从该侧面观看而设计的。"
-      },
-      {
-        "cache_key": "db19c3c81df14871d635121048abe91a43416c5d180062d24c8db0f35b91079d",
-        "reason": "“inserted”占位内容作为英文分词嵌入中文条件句，导致表达不自然；此处需要将“新插入”译出。",
-        "status": "needs_review",
-        "english": "Every time we read a vertex from the OBJ file, we insert the { vertex, index } pair, where the index is the current size of the vertices array.\nOnly if the vertex is actually inserted , the index value is set as well. Otherwise the index for the vertex is in the map is not changed.\nAnd if the vertex is inserted , we store it in the vertices .\nIn any case, the index of that vertex in the vertices vector is added to the indices vector.",
-        "current": "每次从 OBJ 文件中读取顶点时，我们都会插入 { vertex, index } 键值对，其中索引是 vertices 数组的当前大小。仅当顶点确实是 inserted 时，才会设置索引值；否则，映射中该vertex的索引不会更改。如果顶点是 inserted，我们会将其存储在 vertices 中。在任何情况下，该vertices向量中该顶点的索引都会添加到 indices 向量中。",
-        "proposed": "每次从 OBJ 文件中读取顶点时，我们都会插入 { vertex, index } 键值对，其中 index 是 vertices 数组的当前大小。仅当顶点是新插入的时，才会设置索引值；否则，映射中该顶点的索引不会更改。如果顶点是新插入的，我们会将其存储在 vertices 中。在任何情况下，vertices 向量中该顶点的索引都会添加到 indices 向量中。",
-        "english_terms": "每次从 OBJ 文件中读取 vertex 时，我们都会插入 { vertex, index } 键值对，其中索引是 vertices 数组的当前大小。仅当 vertex 确实是 inserted 时，才会设置索引值；否则，映射中该vertex的索引不会更改。如果 vertex 是 inserted，我们会将其存储在 vertices 中。在任何情况下，该vertices向量中该 vertex 的索引都会添加到 indices 向量中。"
       }
     ],
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a": [
@@ -3606,12 +3691,68 @@
         "proposed": "如下图所示，PBR 渲染阶段位于图形管线中：",
         "english_terms": "PBR 将插槽传递到 graphics pipeline 中，如下所示："
       }
+    ],
+    "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4": [
+      {
+        "cache_key": "57defa229e55846a3022dc1a1e373c55a3ff221765547ad085a8c211aa931274",
+        "reason": "“渲染对象”容易被理解为待渲染的对象，未清楚表达跳过对视野之外对象的渲染。",
+        "status": "needs_review",
+        "english": "Frustum Culling : Skip rendering objects outside the camera’s view",
+        "current": "视锥剔除：跳过相机视图之外的渲染对象",
+        "proposed": "视锥剔除：跳过对相机视野之外对象的渲染",
+        "english_terms": "frustum culling：跳过相机视图之外的 rendering 对象"
+      },
+      {
+        "cache_key": "e290c5e56b589240cdd5c426f961d36b806ff517e45f395b42f7fe10a0c2cdf8",
+        "reason": "“渲染对象”容易被理解为待渲染的对象，未清楚表达跳过对被遮挡对象的渲染。",
+        "status": "needs_review",
+        "english": "Occlusion Culling : Skip rendering objects hidden behind other objects",
+        "current": " 遮挡剔除 ：跳过隐藏在其他对象后面的渲染对象",
+        "proposed": "遮挡剔除：跳过对隐藏在其他对象后面的对象进行渲染",
+        "english_terms": " occlusion culling ：跳过隐藏在其他对象后面的 rendering 对象"
+      },
+      {
+        "cache_key": "1f6da391f9a2394226a51f982309680ca0e59543d63bffc76d75e6c34f088da2",
+        "reason": "“渲染对象”容易被理解为待渲染的对象，未清楚表达跳过对距离相机过远对象的渲染。",
+        "status": "needs_review",
+        "english": "Distance Culling : Skip rendering objects too far from the camera",
+        "current": "距离剔除：跳过距离相机太远的渲染对象",
+        "proposed": "距离剔除：跳过对距离相机过远的对象进行渲染",
+        "english_terms": "距离剔除：跳过距离相机太远的 rendering 对象"
+      },
+      {
+        "cache_key": "46674b13b3521e3431226a7832c1f0c7cf5a477977b967d559349394de060e0f",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "For more efficient rendering of many similar objects, we can use hardware instancing. This allows us to draw multiple instances of the same model with a single draw call:",
+        "current": "为了更有效地渲染许多相似的对象，我们可以使用硬件实例。这允许我们通过一次绘制调用绘制同一模型的多个实例：",
+        "proposed": "为了更有效地渲染许多相似的对象，我们可以使用硬件实例化。这使我们能够通过一次绘制调用绘制同一模型的多个实例：",
+        "english_terms": "为了更有效地 rendering 许多相似的对象，我们可以使用硬件 instance。这允许我们通过一次绘制调用绘制同一模型的多个实例："
+      },
+      {
+        "cache_key": "860ed842909b57f07b48cc924378d103fc9dbc0b96bfc726ac76fdfb4bac6e34",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "With hardware instancing set up, we can modify our rendering loop to draw all instances in a single call:",
+        "current": "设置硬件实例后，我们可以修改渲染循环，以便通过一次调用绘制所有实例：",
+        "proposed": "设置硬件实例化后，我们可以修改渲染循环，以便通过一次调用绘制所有实例：",
+        "english_terms": "设置硬件 instance 后，我们可以修改 rendering 循环，以便通过一次调用绘制所有实例："
+      },
+      {
+        "cache_key": "2e0ee995134b5abcc7fe50690834c4277d138da44a1a9e32f3210593fbdf3ef0",
+        "reason": "“绘制实例”未准确表达 draw instanced，即执行实例化绘制；在字符数限制内无法安全改写。",
+        "status": "needs_review",
+        "english": "Bind per‑mesh vertex + index buffers and a per‑mesh instance buffer, then draw instanced",
+        "current": "绑定每网格顶点 + 索引缓冲区和每网格实例缓冲区，然后绘制实例",
+        "proposed": "绑定每个网格的顶点缓冲区和索引缓冲区，以及每个网格的实例缓冲区，然后执行实例化绘制",
+        "english_terms": "绑定每网格 vertex + index buffer 和每网格 instance buffer，然后绘制实例"
+      }
     ]
   },
   "eligible": 445,
-  "processed": 83,
-  "pending": 362,
-  "priority_pending": 362,
+  "processed": 87,
+  "pending": 358,
+  "priority_pending": 358,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
