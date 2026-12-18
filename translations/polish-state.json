@@ -938,8 +938,10 @@
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
     "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9",
+    "785cbbfa9d7ccb7c956b6cf735977f166d16b9cbab1f00f68efa13b50e1b1261",
     "7a06f868641b775c2a63796f6c3a430b91e00eb548938089f3138987383fb1c5",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
+    "81970770d7dbd0d5e9792b7d95c31affcf7a14570a3ae05a53dc726dc71e5674",
     "819fe254dcc9702d8dbbc00c1a51fd18c4fa6ce06c8b25ac27bb51cc35c7b58e",
     "852c5b3cab84878022d68149815a3be75cf8e8f69568c0114445ed9e026efbef",
     "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940",
@@ -970,10 +972,13 @@
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
+    "d1ca7e02b19d10b3f9dda627171ccdce471329d78be3d091eac65ee4d5be70be",
     "d3d7fed2a73907e8b4cca61e808dd15ce9618bab07a602b723a58bf71f798c24",
     "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
     "d7e6a146ebb9425a7f7e668e19718d5757ef5c47ee98be3d3b6dda0b90087ef8",
+    "d89657742b56c8827134f3242c895d7059b6db4156c563c3de0c181ee229e3e7",
+    "da55616df400a365b38f06dadab35063e84235d469ed25b89cc3ee5e2626baee",
     "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848",
     "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
@@ -1151,7 +1156,6 @@
     "7520769bb9284e9b5ff79464a95059b941e3d7e1ac9e69c6e5d89120a726657a",
     "758375008c1e5c445970eb7239a49ca5ea76d6cf05069e6bcee1f16c6aa28ac1",
     "781c00f13d10d8b5ee981169be2c943cc1a4554fa9a141b7a2a21f47af6d22c1",
-    "785cbbfa9d7ccb7c956b6cf735977f166d16b9cbab1f00f68efa13b50e1b1261",
     "78da99f34ebac46bea5b13dd8a41c85cb0371f205316462f1d1c5ef5a6e4e76b",
     "796ba100b1007aa3da3a7116e77d8fc36049f64f11c5430474511745177c3945",
     "7979f0ab7c8d0f1b473f9c57b1435ccfe4e3dad749aecf56cfcbd529fb8dfd93",
@@ -1164,7 +1168,6 @@
     "7e3e430a7b8069255344b3e2db3579e18c2c4dc65ab87019b406164242443cf6",
     "7fa92d8ed16dab034cec5851ff872166228707806f35f9ee992bd3891e61bc77",
     "805e82c99181db513e1553012de5c9e721fb3a9ea6c524ce34ebb71d224d7f5e",
-    "81970770d7dbd0d5e9792b7d95c31affcf7a14570a3ae05a53dc726dc71e5674",
     "824576dd28b0ba9e181a97e562bc918ef575befb513accb3f9344b89d48bfa4a",
     "82f68d3c07afddb6497a402705956373c8fa1367df641e6cbce8970c31fda1ca",
     "8437a27ed3846847504c114525a591c93bf3757d30776b8962218ed9e36d2e06",
@@ -1268,7 +1271,6 @@
     "cf3241811fe1981555fb747996811a90cfc567047680f1a9aed1447efe1ddb87",
     "d12fdb0ee95232b9ef0a089d328337e4b5d56f63b25e58ef037b956e85db714c",
     "d1527f7fafcc2bb324b37d680e6acd277fce30177b764aeebb82dfe0481cbef9",
-    "d1ca7e02b19d10b3f9dda627171ccdce471329d78be3d091eac65ee4d5be70be",
     "d2007a2a73605eeb2abaf43a66f9632bbfb10708f7f398180be5ef97a2b4d927",
     "d2a7d535433a9a6bdd0e508205e3cd4c3f5d563873405d0dd232d83b04a604e7",
     "d334b32eb684db02265603a584a85d189b73b567581b54bb32360abd75917d2f",
@@ -1280,13 +1282,11 @@
     "d7c7aa93d2e427e025f10f5019143eb584e184396c9f9bf883ca8c76d9b2cfc5",
     "d88511ca63b10ba6fa69094c56a3eb0d19719d0f585bc645fc6d9764c3429bd6",
     "d88a6dce40ab68128c4d21f2e08cb3b4899fa2d465a2565191a8d4f1fea3932c",
-    "d89657742b56c8827134f3242c895d7059b6db4156c563c3de0c181ee229e3e7",
     "d8a045e8af9ca815531ed0c3164b9a198e25d7c695c472ad1b810d7a915a839e",
     "d8e0a5bec101f223d211a994d91fa0e70b80dd3ba955700bbac6e065d9e1efc9",
     "d9480e9380485c4b5c497a3013ff57917fa1362e8bce1d622510a19d04f0d489",
     "d9ae7ca8ae87dab2b19f5a82c1cb132609e0e6d20bc7e570eff20be4860a7f65",
     "da0752365a73d1a7814a030f43c406fc4dd092e79366be13622f3918f3ec72c4",
-    "da55616df400a365b38f06dadab35063e84235d469ed25b89cc3ee5e2626baee",
     "daf97d06d8c3927d7f80d433521b7e9b428ab85276e610f9e5993cc57f160e26",
     "dbd82f5c22ceb348fa276b9aea872bec932b851ae0019d7fdeeb8faae799c05c",
     "dbead8fa832b9488a52488221b635a7d3f350a8c14e370fcc5e663fe42fd60a5",
@@ -2470,6 +2470,33 @@
         "proposed": "为了跨平台封装 ImGui 的所有功能，让我们创建一个类似于 Vulkan-Samples 存储库中提到的实用程序类："
       }
     ],
+    "785cbbfa9d7ccb7c956b6cf735977f166d16b9cbab1f00f68efa13b50e1b1261": [
+      {
+        "cache_key": "2a7eab378fb0edf69b54a8d48d0194ea918a6412acbf2a89b6443cfff1fc8e4e",
+        "reason": "标题中的“物理性能”会把原文的 physics 误解为性能；改为“物理模拟”至少需要替换两个字符，超过允许的编辑数。",
+        "status": "needs_review",
+        "english": "Enhancing Physics with Vulkan",
+        "current": "使用 Vulkan 增强物理性能",
+        "proposed": "使用 Vulkan 增强物理模拟"
+      },
+      {
+        "cache_key": "93018fdee0c8193c2e3adda6fce6afff442c9ea0875ed25be4500a7cd429d16c",
+        "reason": "“基于 Vulkan 的物理的优点”结构不通顺；补出“模拟”才能自然表达原意，但超过允许的编辑数。",
+        "status": "needs_review",
+        "english": "Advantages of Vulkan-Based Physics",
+        "current": "基于 Vulkan 的物理的优点",
+        "proposed": "基于 Vulkan 的物理模拟的优点"
+      },
+      {
+        "cache_key": "81f540ce94539ec845b262adccab2925fba7fcf1555bc1a6293f8333475a0a44",
+        "reason": "Bullet Physics 是产品名称；译为“子弹物理”容易被理解为普通名词，建议保留英文专名。",
+        "status": "needs_review",
+        "english": "Bullet Physics : Has experimental GPU acceleration using compute shaders.",
+        "current": "子弹物理：使用计算着色器进行实验性 GPU 加速。",
+        "proposed": "Bullet Physics：使用计算着色器进行实验性 GPU 加速。",
+        "english_terms": "子弹物理：使用 compute shader 进行实验性 GPU 加速。"
+      }
+    ],
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb": [
       {
         "cache_key": "b6582d8ba78c0bcb34a986014d2c95cfc5df7423b6243166adf8da48612457ab",
@@ -2511,6 +2538,34 @@
         "english": "Note that severity is comparable with == here rather than needing a\nbitwise & . It’s typed as vk::DebugUtilsMessageSeverityFlagBitsEXT , not vk::DebugUtilsMessageSeverityFlagsEXT : the FlagBits suffix marks it as an\nenum whose values are individual bits, and Vulkan invokes the callback once\nper severity bit, so severity always holds exactly one of those bits on any\ngiven call. A Flags value, by contrast, is a plain integer that can hold\nseveral FlagBits combined together, which is when you’d need & to test\nwhether one of them is set.",
         "current": "请注意，此处 severity 与 == 相当，而不需要按位 &。它的类型为 vk::DebugUtilsMessageSeverityFlagBitsEXT，而不是 vk::DebugUtilsMessageSeverityFlagsEXT：FlagBits 后缀将其标记为一个枚举，其值是各个位，并且 Vulkan 对每个严重性位调用一次回调，因此 severity 在任何给定调用中始终准确地保存这些位之一。相比之下，Flags 值是一个普通整数，可以将多个 FlagBits 组合在一起，此时您需要 & 来测试其中一个是否已设置。",
         "proposed": "请注意，此处可以直接用 == 比较严重级别，而不必使用按位运算符 &。该字段的类型是 vk::DebugUtilsMessageSeverityFlagBitsEXT，而不是 vk::DebugUtilsMessageSeverityFlagsEXT：FlagBits 后缀表示它是一个枚举，其各个值分别对应单个位；Vulkan 每个严重性位都会调用一次回调，因此每次调用时 severity 都恰好只包含其中一个位。相比之下，Flags 值是一个普通整数，可以包含多个组合在一起的 FlagBits，此时需要用 & 检查其中某个位是否已设置。"
+      }
+    ],
+    "81970770d7dbd0d5e9792b7d95c31affcf7a14570a3ae05a53dc726dc71e5674": [
+      {
+        "cache_key": "6e87c72fedf36b8b56d21399b2ffb57a3ff3de1cfc584e222b22f24951694002",
+        "reason": "受保护词组“着色器 调试”中间有多余空格，导致显示为“着色器 调试”。",
+        "status": "needs_review",
+        "english": "Shader Debugging : Step through shader execution for specific pixels",
+        "current": "着色器调试：针对特定像素单步执行着色器",
+        "proposed": "着色器调试：针对特定像素单步执行着色器",
+        "english_terms": "shader 调试：针对特定像素单步执行 shader"
+      },
+      {
+        "cache_key": "6445a8705c2b80351a68614378968658ec22a4bc7828e8e2caf30d239f9c2504",
+        "reason": "受保护词组“使用 命令缓冲区 标签”含有多余空格，显示标题不自然。",
+        "status": "needs_review",
+        "english": "Use Command Buffer Labels : These appear in RenderDoc’s Event Browser and help you navigate to the relevant draw/dispatch quickly.",
+        "current": "使用命令缓冲区标签：这些出现在 RenderDoc 的事件浏览器中，并帮助您快速导航到相关的绘制/调度。",
+        "proposed": "使用命令缓冲区标签：这些出现在 RenderDoc 的事件浏览器中，并帮助您快速导航到相关的绘制/调度调用。",
+        "english_terms": "使用 command buffer 标签：这些出现在 RenderDoc 的事件浏览器中，并帮助您快速导航到相关的绘制/调度。"
+      },
+      {
+        "cache_key": "ade7867fba87f98379b41d74855a9bfbec05e7450ecfdd3083b36097e7ed844d",
+        "reason": "受保护标题“最小化到重现”译义不准确；正文“顺序/时间”也未准确表达 ordering/timing。",
+        "status": "needs_review",
+        "english": "Minimize to a Repro : Create a minimal reproducible scene or toggle features off to isolate the problem. If you reduce resolution, make sure it doesn’t alter ordering/timing in a way that hides the bug.",
+        "current": "最小化到重现：创建最小的可重现场景或关闭功能以隔离问题。如果降低分辨率，请确保它不会以隐藏错误的方式改变顺序/时间。",
+        "proposed": "缩减为可复现案例：创建最小的可重现场景或关闭功能以隔离问题。如果降低分辨率，请确保不会以掩盖错误的方式改变顺序或时序。"
       }
     ],
     "819fe254dcc9702d8dbbc00c1a51fd18c4fa6ce06c8b25ac27bb51cc35c7b58e": [
@@ -3509,6 +3564,35 @@
         "english_terms": "compositeAlpha 字段指定 Alpha 通道是否应用于与窗口系统中的其他窗口 blending。您几乎总是想简单地忽略 Alpha 通道，因此 vk::CompositeAlphaFlagBitsKHR::eOpaque。"
       }
     ],
+    "d89657742b56c8827134f3242c895d7059b6db4156c563c3de0c181ee229e3e7": [
+      {
+        "cache_key": "c7345a6d787c408d605a242395c5977522c4a6be98030f85009702f76bf61f0c",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Multi-stage physics processing (integration, broad phase, narrow phase, resolution)",
+        "current": "多级物理处理（积分、宽相、窄相、分辨率）",
+        "proposed": "多阶段物理处理（积分、宽相、窄相、求解）"
+      }
+    ],
+    "da55616df400a365b38f06dadab35063e84235d469ed25b89cc3ee5e2626baee": [
+      {
+        "cache_key": "ea1574125c4ae37d56ea2d98159c94ceb62fa19176069226c35c804a85748f47",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Package shader files or pre-compiled SPIR-V",
+        "current": "包着色器文件或预编译的 SPIR-V",
+        "proposed": "打包着色器 文件或预编译的 SPIR-V",
+        "english_terms": "包 shader 文件或预编译的 SPIR-V"
+      },
+      {
+        "cache_key": "5c4f96141c392bd0976df41acc2aed0f4d4ef42c9657ece3dbca3d77c03ab102",
+        "reason": "“Vulkan 加载程序”不够准确，易被理解为加载程序；这里应指 Vulkan loader，即“Vulkan 加载器”。",
+        "status": "needs_review",
+        "english": "Vulkan loader (or instructions to install it)",
+        "current": "Vulkan 加载程序（或安装说明）",
+        "proposed": "Vulkan 加载器（或安装说明）"
+      }
+    ],
     "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848": [
       {
         "cache_key": "e419be577ba1d07dee6a7b5c97efc8c4fa99bead2b02731353081581a7d73eaa",
@@ -3779,9 +3863,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 92,
-  "pending": 353,
-  "priority_pending": 353,
+  "processed": 97,
+  "pending": 348,
+  "priority_pending": 348,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
