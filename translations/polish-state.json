@@ -916,9 +916,11 @@
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
     "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
+    "3973123169e85d3cd046b5378000f6ec4e2893ace03e646d2aaf9a9cd1b32c58",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "4a311916afeda792270980e3a705331c81d7ecc8ae6c86c321b54c801235eb3e",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
+    "4bfa6e6045ec84a9729abd35a32a283476c1b89ccc89aa3cd31bae2d8275be51",
     "4dfb09bedcb6602a612668d1d86c006563fa3eaef39012099eb9d442b93833b5",
     "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532",
     "5117625a85c61bb2b0c345bbd7241aa098eb2653d13a40b448b991d855fd509b",
@@ -969,8 +971,10 @@
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
     "c06e1fc562a4bc56e0d52aeadf5567af6156e8070c18d6d815fc1e5f14d544e5",
     "c0c239dac74159eca3fddd18e5f6075a2110a47f8bacf9d9ad292b2a2e8e467e",
+    "c1ed23ee96b145e1bec897059a204f1d64e48cac8d488015a9ff5ec9a81f8841",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
+    "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af",
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
     "d1ca7e02b19d10b3f9dda627171ccdce471329d78be3d091eac65ee4d5be70be",
     "d3d7fed2a73907e8b4cca61e808dd15ce9618bab07a602b723a58bf71f798c24",
@@ -981,6 +985,7 @@
     "da55616df400a365b38f06dadab35063e84235d469ed25b89cc3ee5e2626baee",
     "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848",
     "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
+    "e385ac2e0dbe765a4d412780d41213b3c7119a8bfe38ae128dcdab43e4cec067",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
     "eabd9fdb23125219d58ec9972098aecdf4c787c689a6093f0abcb7ccf488adc6",
     "eae35ab71280a2be504bfe0ac5cf975b29130ff09d27455b5555d0eddee496a9",
@@ -1067,7 +1072,6 @@
     "37dccd205ebbbc0f500b5b60c29712a8a03afac1df8155901da6432d6ce41ea2",
     "38323aa414e49bc4ac7223f4d89f2864f37ff8d96c30a7bd95a59ff984bfdc1b",
     "38c2fa4f1113d5d1bf33302582fd273830c111b11d63e5acd25f2876efbc9792",
-    "3973123169e85d3cd046b5378000f6ec4e2893ace03e646d2aaf9a9cd1b32c58",
     "39f9c3ed4e8a681cb913dfa79da0134faafd261602ec6fe5ef19e21a12d84e7d",
     "3a23c8b520883de5cac92857207c300223b12d8b81ba457e658ca26b61d8b178",
     "3a28dabca348d216e8ba1954fff923414df30dd7fd692e593841d8a9bc394ff4",
@@ -1091,7 +1095,6 @@
     "489f39ce5eaffc142488f791b973667fee7edb8c8263f1bc0f8f605ca4e599bd",
     "49e461167f9a292637de8a004fc37479090d7b48b43528dae8cb2fcc44a11ea9",
     "4b2e3c50e60410af746fcda3aa136173eb7a907a85470bf2fa63753ebf9ac7b4",
-    "4bfa6e6045ec84a9729abd35a32a283476c1b89ccc89aa3cd31bae2d8275be51",
     "4d0cb1ad276b4eb999c626f75783dc6cc718ebd60fe8408daf3774fa3c330b77",
     "4d9464ecd24da062d67e627c590b183513b24ce14c25229df21b027e27c9cf46",
     "4dcf9cea1730488fe6e9add1cd81c7100c2a90a0ffda24303cb92887d2164630",
@@ -1251,7 +1254,6 @@
     "be946f2bc997a2716cde294a8ea9702ab6c575ce0ab001a0bdb121c6ef4cc857",
     "bee9827679c64e704d0333d0d192de057b46a426e1e68536f3b9e650369a1f64",
     "bee9923382754f85858d0ddfae3650b0db84b7a2a228521ff6124350e77957c8",
-    "c1ed23ee96b145e1bec897059a204f1d64e48cac8d488015a9ff5ec9a81f8841",
     "c2c633f0c303e78818c8a037de6d738a8352ab1e9e7c6c8523f77911364d9c2d",
     "c2e865bb6155add16ab76605b12d116b5bd8c7833e73b6eb01ef63e4f12c145b",
     "c4a8739e850ef8dab1196ccf8197e93e6555243562907ddc5863d81fb59a1fbf",
@@ -1259,7 +1261,6 @@
     "c8baf3dc06f0a0af4d35e6958192e6a5b3fcc7a4bb39c3d950936b19d8c3ba55",
     "c8ceb8a4a82a1b9d57a4dbf6350acc0b57faa9a9c8c9e24cce7245bfd8318ef5",
     "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14",
-    "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af",
     "cb9c19f42ed6e081cc992876282d9beef1e38af1894a6921d89934bd8a2d705d",
     "cbd380b3d921b7283b1c65c3a5945f8e2a5479883ad482e01d22c517a4ee8638",
     "cbe707121397e533d8025d10061d8c133e39f2e2cbbb51336dd69ed963e2cb60",
@@ -1300,7 +1301,6 @@
     "e1535115c5388a0031228b1464226263c1027914abbab32191b2a6d3845fa722",
     "e227923ba4f88f0f149d533d74dbfd8f2b7777389153b18127d32b367344cd44",
     "e25317c3fcf1359596ff1fe422b112dfd34863e94d0e5793319f48689908ca00",
-    "e385ac2e0dbe765a4d412780d41213b3c7119a8bfe38ae128dcdab43e4cec067",
     "e3d31fb1fbe5a268fd7f3f37ae4c453ed9d231aaaf7f7bc867cab0f705473cfd",
     "e4d0e2bd50869f28bccace8543681a10729ab13813e5cacf1bfb716d41f50037",
     "e567f4e661c47d5ddfa248846d6529a79807b26044e3b29d8a92db97c8abeb8f",
@@ -2015,6 +2015,58 @@
       {
         "cache_key": "e405d823adeda78ad92dcabdbbe3e5f7985fc92b46107dfc35c5d06813952543",
         "reason": "Edit exceeds the local correction budget"
+      }
+    ],
+    "4bfa6e6045ec84a9729abd35a32a283476c1b89ccc89aa3cd31bae2d8275be51": [
+      {
+        "cache_key": "ac901f0c97fbce5755ee56c0d6d1f520af04b5c91a6ad2409e7500a592fcc2c2",
+        "reason": "现有译文“验证层在调试版本中捕获的 Vulkan API 的错误使用”结构不顺，且在 max_edit_chars 限制内无法自然表达验证层会捕获的 API 使用错误。",
+        "status": "needs_review",
+        "english": "API Usage Errors : Incorrect use of the Vulkan API that validation layers would catch in debug builds",
+        "current": "API 使用错误：验证层在调试版本中捕获的 Vulkan API 的错误使用",
+        "proposed": "API 使用错误：在调试版本中会被验证层捕获的 Vulkan API 使用错误",
+        "english_terms": "API 使用错误：validation layer 在调试版本中捕获的 Vulkan API 的错误使用"
+      },
+      {
+        "cache_key": "2edbab30a288f3f63eaaffe2f89a59d889166e63a4288038a17198189c571d23",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Add frame/work markers",
+        "current": "添加框架/工作标记",
+        "proposed": "添加帧/工作标记"
+      },
+      {
+        "cache_key": "77fc5c736f701af337f5de0fa54301fa2247a8fd813eb0b5f7ab5b82aa0b5be9",
+        "reason": "“Visual Studio”被误译为“视觉工作室”；按 max_edit_chars 限制无法修正。",
+        "status": "needs_review",
+        "english": "Open Visual Studio",
+        "current": "打开视觉工作室",
+        "proposed": "打开 Visual Studio"
+      },
+      {
+        "cache_key": "8532a307d78041d882ef665a6597ecd971a10bf0f93f537e9288661b9fc96e82",
+        "reason": "“使构建对符号友好”是生硬直译；按 max_edit_chars 限制无法自然改写。",
+        "status": "needs_review",
+        "english": "Make builds symbol-friendly",
+        "current": "使构建对符号友好",
+        "proposed": "生成便于符号分析的构建"
+      },
+      {
+        "cache_key": "69d712f04d2ddc8d2e21bc9e22c673065425c3d04b228af83ca85b8a4abe481e",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Keep a mapping from pipeline/shader hashes to source/IR/SPIR-V and build IDs. Enable shader debug info where feasible for diagnosis builds.",
+        "current": "保留从管线/着色器哈希到源/IR/SPIR-V 和构建 ID 的映射。在诊断构建可行的情况下启用着色器调试信息。",
+        "proposed": "保留从 管线/着色器 哈希到源/IR/SPIR-V 和构建 ID 的映射。在诊断构建中尽可能启用 着色器 调试信息。",
+        "english_terms": "保留从 pipeline/shader 哈希到源/IR/SPIR-V 和构建 ID 的映射。在诊断构建可行的情况下启用 shader 调试信息。"
+      },
+      {
+        "cache_key": "09b898cd248b7a737b77a05e18f8cb65d2bd709d95e297092fe63647d246ec18",
+        "reason": "“后台可变性”表达不自然，未清楚传达禁用后台活动带来的变化以便确定性复现。",
+        "status": "needs_review",
+        "english": "Provide a way to disable background variability (e.g., async streaming) and to replay a captured sequence of commands/scenes to reproduce the crash locally.",
+        "current": "提供一种方法来禁用后台可变性（例如，异步流）并重播捕获的命令/场景序列以在本地重现崩溃。",
+        "proposed": "提供一种方法来禁用后台活动带来的变化（例如异步流式加载），并重放捕获的命令/场景序列，以便在本地复现崩溃。"
       }
     ],
     "4dfb09bedcb6602a612668d1d86c006563fa3eaef39012099eb9d442b93833b5": [
@@ -3379,6 +3431,26 @@
         "english_terms": "轴对齐 bounding box (AABB) 树：根据 bounding box 组织对象，创建一个允许高效碰撞检查的层次结构。"
       }
     ],
+    "c1ed23ee96b145e1bec897059a204f1d64e48cac8d488015a9ff5ec9a81f8841": [
+      {
+        "cache_key": "d2950f6fb1ebe64351360b230188aa57b69039203099b5ddb080c1a5c91da404",
+        "reason": "“随应用打包层”作为“Bundle Layers”的标题不够自然，容易误读。",
+        "status": "needs_review",
+        "english": "Bundle Layers : For development tools, consider bundling validation layers",
+        "current": "随应用打包层：对于开发工具，请考虑捆绑验证层",
+        "proposed": "捆绑层：对于开发工具，请考虑捆绑验证层",
+        "english_terms": "随应用打包层：对于开发工具，请考虑捆绑 validation layer"
+      },
+      {
+        "cache_key": "b92a9d35f57f9b23540cb1c3da0e2eed44e70f9be203596b842e8cd43d9c5e68",
+        "reason": "“GLSL 源”表达不完整；原文指 GLSL 源代码。",
+        "status": "needs_review",
+        "english": "Pre-Compile Shaders : Package pre-compiled SPIR-V shaders rather than GLSL source",
+        "current": "预编译着色器：打包预编译的 SPIR-V 着色器而不是 GLSL 源",
+        "proposed": "预编译着色器：打包预编译的 SPIR-V 着色器，而不是 GLSL 源代码",
+        "english_terms": "预编译 shader：打包预编译的 SPIR-V shader 而不是 GLSL 源"
+      }
+    ],
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863": [
       {
         "cache_key": "108dd4c1e9c229802ff704d40359fe582dfe886db169721613b5634d0311c79a",
@@ -3405,6 +3477,34 @@
         "current": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAD。TLAS 已准备好用于片元着色器中的光线查询。",
         "proposed": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAS。TLAS 已准备好用于片元着色器中的光线查询。",
         "english_terms": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAD。TLAS 已准备好用于 fragment shader 中的 ray query。"
+      }
+    ],
+    "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af": [
+      {
+        "cache_key": "4de6af94400663daf6873c27afa8d5a2fe2a41a970e2e79aad26850b0da6c96b",
+        "reason": "英文要求在运行时需要真正的可变长度描述符数组时启用变量描述符计数并使用相应分配信息；译文“还可以”将要求弱化为可选。",
+        "status": "needs_review",
+        "english": "If you need truly variable-length descriptor arrays at runtime, also enable variable descriptor counts and use the corresponding allocate info:",
+        "current": "如果您在运行时需要真正的可变长度描述符数组，还可以启用变量描述符计数并使用相应的分配信息：",
+        "proposed": "如果您在运行时需要真正的可变长度描述符数组，还需启用变量描述符计数并使用相应的分配信息：",
+        "english_terms": "如果您在运行时需要真正的可变长度 descriptor array，还可以启用变量 descriptor 计数并使用相应的分配信息："
+      },
+      {
+        "cache_key": "dd0ff6fae6d41b0ee5f648c8b57b07626c35dfc7e791d74295fa7293c854e7a1",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "For maximum effectiveness, combine robustness extensions with the debugging tools we discussed in previous sections:",
+        "current": "为了获得最大效果，请将鲁棒性扩展与我们在前面章节中讨论的调试工具结合使用：",
+        "proposed": "为了发挥最大效果，请将鲁棒性扩展与我们在前面章节中讨论的调试工具结合使用："
+      },
+      {
+        "cache_key": "911d92000c959b4d668d99e8da9bf6abe032bc5724fe78325456f65f5d276dfb",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Vulkan robustness extensions, particularly VK_EXT_robustness2, provide valuable tools for making your application more resilient to undefined behavior. By combining these extensions with proper error handling, validation layers, and debugging tools, you can create a more stable and reliable Vulkan application.",
+        "current": "Vulkan鲁棒性扩展（特别是 VK_EXT_robustness2）提供了宝贵的工具，可使应用程序对未定义行为更具抵御能力。通过将这些扩展与适当的错误处理、验证层和调试工具相结合，可以创建更稳定、更可靠的Vulkan应用程序。",
+        "proposed": "Vulkan鲁棒性扩展（特别是 VK_EXT_robustness2）提供了宝贵的工具，可使应用程序更能抵御未定义行为。通过将这些扩展与适当的错误处理、验证层和调试工具相结合，可以创建更稳定、更可靠的Vulkan应用程序。",
+        "english_terms": "Vulkan鲁棒性扩展（特别是 VK_EXT_robustness2）提供了宝贵的工具，可使应用程序对未定义行为更具抵御能力。通过将这些扩展与适当的错误处理、validation layer 和调试工具相结合，可以创建更稳定、更可靠的Vulkan应用程序。"
       }
     ],
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce": [
@@ -3620,6 +3720,58 @@
         "current": "现在是时候将顶点数据复制到缓冲区了。这是通过  将缓冲存储器  映射到具有 vk::raii::DeviceMemory::mapMemory 的 CPU 可访问内存中来完成的。",
         "proposed": "现在是时候将顶点数据复制到缓冲区了。我们通过 vk::raii::DeviceMemory::mapMemory 将缓冲区内存映射到 CPU 可访问的内存中来完成这一步。",
         "english_terms": "现在是时候将 vertex 数据复制到 buffer 了。这是通过  将 buffer  映射到具有 vk::raii::DeviceMemory::mapMemory 的 CPU 可访问内存中来完成的。"
+      }
+    ],
+    "e385ac2e0dbe765a4d412780d41213b3c7119a8bfe38ae128dcdab43e4cec067": [
+      {
+        "cache_key": "b541693a0bb33d452182292dce21fd3c3a4614c6fa18389e49f0f3e0c498719d",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "A well-designed CI/CD pipeline helps ensure consistent quality across builds and platforms, catching issues early in the development process.",
+        "current": "精心设计的 CI/CD 流水线有助于确保跨构建和平台的质量一致，并在开发过程的早期发现问题。",
+        "proposed": "精心设计的 CI/CD 流水线有助于确保不同构建版本和平台间的质量一致，并在开发过程的早期发现问题。",
+        "english_terms": "精心设计的 CI/CD pipeline 有助于确保跨构建和平台的质量一致，并在开发过程的早期发现问题。"
+      },
+      {
+        "cache_key": "1b1992fdd8f19c54ebc19dc190d06246209e290c28964679f32299ecd47a0280",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "These extensions provide valuable tools for making your application more robust against common errors, though they should not be seen as a substitute for fixing the underlying issues.",
+        "current": "这些扩展提供了宝贵的工具，可以增强您的应用程序抵御常见错误的能力，但不应将它们视为解决根本问题的替代品。",
+        "proposed": "这些扩展提供了宝贵的工具，可以增强您的应用程序抵御常见错误的能力，但不应将它们视为解决根本问题的替代方案。"
+      },
+      {
+        "cache_key": "68caf9a4f6225f04ca5125f65098e0554a66e5ec601b8fb6d1958a6e6c11362c",
+        "reason": "“把它们放在一起”是对标题的生硬直译，且当前可改字符数不足以安全调整。",
+        "status": "needs_review",
+        "english": "Putting It All Together",
+        "current": "  把它们放在一起",
+        "proposed": "综合运用"
+      },
+      {
+        "cache_key": "51f62612595dddd54e9eee14a5ae78752cea66852fa1a099620efe370aefc9f6",
+        "reason": "现译成“处理异常错误”，未准确表达借助异常改善错误处理；在字符数限制内无法修正。",
+        "status": "needs_review",
+        "english": "Better error handling with exceptions",
+        "current": "更好地处理异常错误",
+        "proposed": "借助异常实现更好的错误处理"
+      },
+      {
+        "cache_key": "c6c5679e4b69deab8adc75ac56f30a248ff0c7335a45957898cbcf470046f359",
+        "reason": "受保护短语显示为“准备崩溃”，意思变成准备去崩溃，与英文“为崩溃做好准备”相反。",
+        "status": "needs_review",
+        "english": "Prepare for Crashes : Implement robust crash handling and reporting mechanisms from the start of your project.",
+        "current": "准备崩溃：从项目一开始就实施健全的崩溃处理和报告机制。",
+        "proposed": "为崩溃做好准备：从项目一开始就实施健全的崩溃处理和报告机制。"
+      },
+      {
+        "cache_key": "2754f019ab8538e8a7763108a3620f8d427fceb104abc5793321944de65a6d45",
+        "reason": "显示短语“光线追踪 管道”中间多余空格，属于显示问题。",
+        "status": "needs_review",
+        "english": "Ray Tracing Tooling : As ray tracing becomes more common, expect more specialized tools for debugging and optimizing ray tracing pipelines.",
+        "current": "光线追踪工具：随着光线追踪变得越来越常见，预计会有更多专门的工具来调试和优化光线追踪 管道。",
+        "proposed": "光线追踪工具：随着光线追踪变得越来越常见，预计会有更多专门的工具来调试和优化光线追踪管道。",
+        "english_terms": "ray tracing 工具：随着 ray tracing 变得越来越常见，预计会有更多专门的工具来调试和优化 ray tracing pipeline。"
       }
     ],
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1": [
@@ -3863,9 +4015,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 97,
-  "pending": 348,
-  "priority_pending": 348,
+  "processed": 102,
+  "pending": 343,
+  "priority_pending": 343,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
