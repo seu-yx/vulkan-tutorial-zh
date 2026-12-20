@@ -906,6 +906,7 @@
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
     "1c129627b8a7e3f4eeba7acbbd4b96a39507bd557607ed9997f3b077488c8249",
     "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397",
+    "2212e46829f7fc452fb799ac76349f16b754a5eda85cd86c7f36d229d3192bac",
     "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562",
     "2676af5a6c88b7540ae6837f946ee7c3b29526e817690e3b2b76daea38d7999c",
     "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
@@ -941,6 +942,7 @@
     "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
     "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9",
     "785cbbfa9d7ccb7c956b6cf735977f166d16b9cbab1f00f68efa13b50e1b1261",
+    "796ba100b1007aa3da3a7116e77d8fc36049f64f11c5430474511745177c3945",
     "7a06f868641b775c2a63796f6c3a430b91e00eb548938089f3138987383fb1c5",
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
     "81970770d7dbd0d5e9792b7d95c31affcf7a14570a3ae05a53dc726dc71e5674",
@@ -950,6 +952,7 @@
     "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
     "8d789ab46e3507db8de2c7ddd1bf3df6e3944ffc6df76f6436b49350c12b8aff",
     "8df56acd3250e897d73e1ab4ac1afd11e7d7b2ef38d027b2f9e205767f349fa7",
+    "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa",
     "95affc6a6cdbb7c3db350c94437744330eecba94c6ef9d7a8e38af3b45f50c8b",
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9",
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
@@ -986,6 +989,7 @@
     "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848",
     "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
     "e385ac2e0dbe765a4d412780d41213b3c7119a8bfe38ae128dcdab43e4cec067",
+    "e3d31fb1fbe5a268fd7f3f37ae4c453ed9d231aaaf7f7bc867cab0f705473cfd",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
     "eabd9fdb23125219d58ec9972098aecdf4c787c689a6093f0abcb7ccf488adc6",
     "eae35ab71280a2be504bfe0ac5cf975b29130ff09d27455b5555d0eddee496a9",
@@ -996,7 +1000,8 @@
     "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b",
     "fc2b4de32a40e75a69555857aaf2a97640e548d44c6482f080887606ac8eaf6c",
     "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb",
-    "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4"
+    "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4",
+    "fedf33ea0048f3c3bae6aff11c03cde3f3c6b0f9ad055dadce5446132280f7b5"
   ],
   "priority": [
     "0024a23a59222910182f1c8a9c5a10718f3690733bff9856b7d20545928737f1",
@@ -1044,7 +1049,6 @@
     "20c93899a412f8af6b2d6d2169aef301afaa595451860d9c43bb34147a783529",
     "216b31cc224b3e0076af49b9354f650af7d23cd8613c8d42e976107cbcd15bc0",
     "21e495c7083f20cdd66beed2ee24a7424f1475f5a406e8044bb9448e1065bb07",
-    "2212e46829f7fc452fb799ac76349f16b754a5eda85cd86c7f36d229d3192bac",
     "2363df42a065124a3e5d8b8582ada0e980143a64886978dc86d3159fa965f2cb",
     "23b66f1d992e45a975c9328265fc50b5ce15f6d6cddf2e810a1282d0e593a541",
     "2413ace5e1e7906b793723124aaf1381db3052603b67714b9f7c3efbe356daf2",
@@ -1160,7 +1164,6 @@
     "758375008c1e5c445970eb7239a49ca5ea76d6cf05069e6bcee1f16c6aa28ac1",
     "781c00f13d10d8b5ee981169be2c943cc1a4554fa9a141b7a2a21f47af6d22c1",
     "78da99f34ebac46bea5b13dd8a41c85cb0371f205316462f1d1c5ef5a6e4e76b",
-    "796ba100b1007aa3da3a7116e77d8fc36049f64f11c5430474511745177c3945",
     "7979f0ab7c8d0f1b473f9c57b1435ccfe4e3dad749aecf56cfcbd529fb8dfd93",
     "79bd00cfceb8f5cf14f94b401f153c8c47b1d353f59eb7c2ed25f862b84adac3",
     "7c4d28b1572f357f61f2a84e9678c7170fcbfe4b525c98d07d1880c0d480e369",
@@ -1189,7 +1192,6 @@
     "90c24e85bf9e2f00c42451860a805a8706f2f1c7d2a866a9c7f4a3d169cc750d",
     "91c8220abed27dc7751e21131e6669ee5f250043e23e5cd98316654ead69e207",
     "91cf199fbe49c77cd042485746c354cb4a69d70f6fedc582f2b5fdf7603e3aaa",
-    "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa",
     "92692f0e462e42c16a562a7830158a1c0aafbdb3214cfb22f1d1ca519ec86186",
     "93a9793b347609696f65c8aa8421dadd0f1d9e285c24ed05fb8268041fd3f556",
     "9519309c1c52b242a5da076a5c948135a8347e5c6f726089213bfade280c58dc",
@@ -1301,7 +1303,6 @@
     "e1535115c5388a0031228b1464226263c1027914abbab32191b2a6d3845fa722",
     "e227923ba4f88f0f149d533d74dbfd8f2b7777389153b18127d32b367344cd44",
     "e25317c3fcf1359596ff1fe422b112dfd34863e94d0e5793319f48689908ca00",
-    "e3d31fb1fbe5a268fd7f3f37ae4c453ed9d231aaaf7f7bc867cab0f705473cfd",
     "e4d0e2bd50869f28bccace8543681a10729ab13813e5cacf1bfb716d41f50037",
     "e567f4e661c47d5ddfa248846d6529a79807b26044e3b29d8a92db97c8abeb8f",
     "e61d098e99e7095570f2da99fe8939b4fdb6bed20d6e3070a8249880a4e0e4e9",
@@ -1338,7 +1339,6 @@
     "fbb82e054031c3e861d3eb39ee3e696e2c97b258bbb34e29a72c5bc19b1b7f72",
     "fda7c5ee9608b2831e75bd8e924028a66ff9f785f25ffb7f630999bb65a0ec69",
     "fe85c1f66f3b64d361188e4b8fde2132eb86f8242fde1b5e323a8e409c44cde3",
-    "fedf33ea0048f3c3bae6aff11c03cde3f3c6b0f9ad055dadce5446132280f7b5",
     "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b",
     "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a",
     "ffaecbd34495d1d76d838f4f5b23c44bf8dc38cc1b1a493bb6923b551ba86ef6"
@@ -1672,6 +1672,66 @@
         "current": "需要注意的一件事是，命令缓冲区提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite 同步。由于 transitionImageLayout 函数仅使用单个命令执行命令缓冲区，因此如果您在布局转换中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式同步并将 srcAccessMask 设置为 0 。如果你想明确或不明确的话，这取决于你，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。",
         "proposed": "需要注意的一件事是，命令缓冲区 提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite 同步 。由于 transitionImageLayout 函数仅使用单个命令执行 命令缓冲区，因此如果您在布局转换中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式 同步 并将 srcAccessMask 设置为 0 。如果您想明确指定，可以这样做；不明确指定也由您决定，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。",
         "english_terms": "需要注意的一件事是，command buffer 提交会在开始时导致隐式 vk::AccessFlagBits::eHostWrite synchronization。由于 transitionImageLayout 函数仅使用单个命令执行 command buffer，因此如果您在 layout transition 中需要 vk::AccessFlagBits::eHostWrite 依赖项，则可以使用此隐式 synchronization 并将 srcAccessMask 设置为 0 。如果你想明确或不明确的话，这取决于你，但我个人不喜欢依赖这些类似 OpenGL 的“隐藏”操作。"
+      }
+    ],
+    "2212e46829f7fc452fb799ac76349f16b754a5eda85cd86c7f36d229d3192bac": [
+      {
+        "cache_key": "bf92f77106cc0e8262bb160fc496a5bd7ae0d682e63e88507667e18f116457b8",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Textures and assets: Use KTX2 as the container; prefer ASTC when available with ETC2/PVRTC fallbacks as needed. Generate mipmaps offline.",
+        "current": "纹理和资源：使用KTX2作为容器；首选 ASTC（如果需要，可使用 ETC2/PVRTC 后备）。离线生成 mipmap。",
+        "proposed": "纹理和资源：使用KTX2作为容器；如果可用，首选 ASTC（如果需要，可使用 ETC2/PVRTC 后备）。离线生成 mipmap。",
+        "english_terms": "texture 和资源：使用KTX2作为容器；首选 ASTC（如果需要，可使用 ETC2/PVRTC 后备）。离线生成 mipmap。"
+      },
+      {
+        "cache_key": "10b0e07908f65efabc36e91b812b051d7940b91c24ae85dd208849962d69ae64",
+        "reason": "“通过后”误译 pass，“重新分配”也未表达 suballocate；需明确在渲染通道结束后判断结果是否还需要，并采用子分配。",
+        "status": "needs_review",
+        "english": "Memory/attachments: Use transient attachments where results aren’t needed after the pass; suballocate to minimize fragmentation.",
+        "current": "内存/附件：在通过后不需要结果的情况下使用临时附件；重新分配以尽量减少碎片。",
+        "proposed": "内存/附件：对于渲染通道结束后不再需要结果的附件，使用临时附件；通过子分配尽量减少碎片。"
+      },
+      {
+        "cache_key": "e8f3e7ce99d739e94c455f09504c607710135926847aef4d312105b8fdf36bd5",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Instrumentation: Add GPU markers/timestamps, frame-time histograms, and bandwidth proxies to track regressions.",
+        "current": "检测：添加GPU标记/时间戳、帧时间直方图和带宽代理，以跟踪回归。",
+        "proposed": "性能监测：添加GPU标记/时间戳、帧时间直方图和带宽代理，以跟踪回归。"
+      },
+      {
+        "cache_key": "6b4cfec6dcdd0c0c191bc699be815a69549a607b3cd6517ad05d76cd786d233d",
+        "reason": "“健全场景”是对 sanity scenes 的生硬直译，无法准确表达用于定期检查的基本场景。",
+        "status": "needs_review",
+        "english": "Device matrix: Maintain a small, representative device lab (different vendors/tiers) and run sanity scenes regularly.",
+        "current": "设备矩阵：维护一个小型、有代表性的设备实验室（不同供应商/层级）并定期运行健全场景。",
+        "proposed": "设备矩阵：维护一个小型、有代表性的设备实验室（涵盖不同供应商和层级），并定期运行基本测试场景。"
+      },
+      {
+        "cache_key": "6a2a550b1b098aee4ccff0d5ffc3fdd25ba92156898edd655ee489574627ddeb",
+        "reason": "“配置文件”误解了 profile efficiently；此处指高效地进行性能分析。",
+        "status": "needs_review",
+        "english": "Profile efficiently:",
+        "current": "高效地配置文件：",
+        "proposed": "高效进行性能分析："
+      },
+      {
+        "cache_key": "427378121a4b115b5b2182700ae1c939736ad9a77770004e59ff8dde6e98f3a2",
+        "reason": "“后续步骤的重要步骤”重复且不自然，未准确表达这些教程是很好的后续学习内容。",
+        "status": "needs_review",
+        "english": "The following short, focused tutorials build directly on the Simple Engine and are great next steps:",
+        "current": "以下简短而集中的教程直接构建在简单引擎上，是后续步骤的重要步骤：",
+        "proposed": "以下简短而集中的教程直接基于简单引擎，是很好的后续学习内容："
+      },
+      {
+        "cache_key": "fac8a8b9796ad025dbe6cfb821c89d2dc11971bbf915f8df7fa0cdc04d80513e",
+        "reason": "中文显示中的“纹理 采样”在“纹理”和“采样”之间有多余空格，导致词组显示不自然。",
+        "status": "needs_review",
+        "english": "Mipmaps and LOD — practical guidance on stable texture sampling and anisotropy.",
+        "current": "Mipmaps 和 LOD — 稳定纹理 采样和各向异性的实用指南。",
+        "proposed": "Mipmaps 和 LOD — 稳定纹理采样和各向异性的实用指南。",
+        "english_terms": "mipmap 和 LOD — 稳定 texture sampling 和各向异性的实用指南。"
       }
     ],
     "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562": [
@@ -2549,6 +2609,60 @@
         "english_terms": "子弹物理：使用 compute shader 进行实验性 GPU 加速。"
       }
     ],
+    "796ba100b1007aa3da3a7116e77d8fc36049f64f11c5430474511745177c3945": [
+      {
+        "cache_key": "b777b3347b147b157bf3928f7c781a704e671960718d6056c1d07b8ff40d8089",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "We first enable the device extension and, if you’re not on Vulkan 1.3 core, load the function pointers.",
+        "current": "我们首先启用设备扩展，如果您不是使用 Vulkan 1.3 核心，则加载函数指针。",
+        "proposed": "我们首先启用 设备扩展，如果您使用的不是 Vulkan 1.3 核心，则加载函数指针。",
+        "english_terms": "我们首先启用 device extension，如果您不是使用 Vulkan 1.3 核心，则加载 function pointer。"
+      },
+      {
+        "cache_key": "5e3b8c235e1f98ca0f3098c701b5110379d4b356978a498540eb93bf22073df5",
+        "reason": "Protected content was omitted, changed, or reordered",
+        "status": "rejected",
+        "english": "With the attachments described, we open the rendering scope, record draws, then close the scope.",
+        "current": "根据描述的附件，我们打开渲染范围，记录绘制，然后关闭范围。",
+        "proposed": "描述好附件后，我们打开附件范围，记录绘制，然后关闭范围。",
+        "english_terms": "根据描述的 attachment，我们打开 rendering 范围，记录绘制，然后关闭范围。"
+      },
+      {
+        "cache_key": "517c97ae91efc899beb93a4332888c528d0ccbf0038a69e195a7212640f3e014",
+        "reason": "“结构总体更符合人体工程学”误把 structure population 译成了结构总体，未表达结构填充方式更便于使用。",
+        "status": "needs_review",
+        "english": "If you’re using vulkan.hpp (vk::), the structure population is more ergonomic but follows the same steps.",
+        "current": "如果您使用 vulkan.hpp (vk::)，结构总体更符合人体工程学，但遵循相同的步骤。",
+        "proposed": "如果您使用 vulkan.hpp (vk::)，填充结构体的方式更方便，但步骤相同。"
+      },
+      {
+        "cache_key": "48df9d636ccdcabdea0d38d97067914318ab5821f3223709b9873bd78f2845c3",
+        "reason": "“电源效率”不是 Power Efficiency 在此语境下的自然译法；应表达能效。",
+        "status": "needs_review",
+        "english": "Power Efficiency : Lower memory bandwidth means lower power consumption.",
+        "current": "电源效率：较低的内存带宽意味着较低的功耗。",
+        "proposed": "能效：较低的内存带宽意味着较低的功耗。"
+      },
+      {
+        "cache_key": "0aa1bc248407380a5013348ee04b018a77c28edcbbfbef9f35d84b34fb749a5f",
+        "reason": "术语中“图像 处理滤镜”多出空格，且“不留下图块内存”不自然；建议改为“不离开图块内存”。",
+        "status": "needs_review",
+        "english": "Image Processing Filters : Applying multiple filters (blur, sharpen, color correction) can be done without leaving tile memory.",
+        "current": " 图像处理滤镜 ：可以在不留下图块内存的情况下应用多个滤镜（模糊、锐化、色彩校正）。",
+        "proposed": "图像处理滤镜：可以在不离开图块内存的情况下应用多个滤镜（模糊、锐化、色彩校正）。",
+        "english_terms": " image 处理滤镜 ：可以在不留下图块内存的情况下应用多个滤镜（模糊、锐化、色彩校正）。"
+      },
+      {
+        "cache_key": "a0847cbd6f3a51ab504585a32d5aaf7c968b7b0ef887491fc51fe1e0f2c46ffe",
+        "reason": "Protected content was omitted, changed, or reordered",
+        "status": "rejected",
+        "english": "Dynamic Rendering Support : Many mobile GPUs support VK_KHR_dynamic_rendering . This simplifies the API surface, but can be slower than using traditional render passes when multiple sub passes are involved, unless one of the following tile-based optimizations is supported.",
+        "current": "动态渲染支持：许多移动GPU支持 VK_KHR_dynamic_rendering。这简化了 API表面，但涉及多个子通道时，其速度可能低于使用传统渲染通道，除非支持以下基于图块的优化之一。",
+        "proposed": "动态渲染 支持：许多移动GPU支持 VK_KHR_dynamic_rendering。这简化了 API 接口，但涉及多个子通道时，其速度可能低于使用传统渲染通道，除非支持以下基于图块的优化之一。",
+        "english_terms": "dynamic rendering 支持：许多移动GPU支持 VK_KHR_dynamic_rendering。这简化了 API surface，但涉及多个子通道时，其速度可能低于使用传统 render pass，除非支持以下基于图块的优化之一。"
+      }
+    ],
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb": [
       {
         "cache_key": "b6582d8ba78c0bcb34a986014d2c95cfc5df7423b6243166adf8da48612457ab",
@@ -2883,6 +2997,111 @@
         "current": "在下一节中，我们将实现一个基本照明着色器，它使用材质属性的推送常量。",
         "proposed": "在下一节中，我们将实现一个使用推送常量传递材质属性的基本照明着色器。",
         "english_terms": "在下一节中，我们将实现一个基本照明 shader，它使用材质属性的 push constant。"
+      }
+    ],
+    "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa": [
+      {
+        "cache_key": "8884fdc3085852db9d3823c0e1f2b44e97707d8f230cc2c5336b3f743fff442d",
+        "reason": "“Power Efficiency”译为“电源效率”不准确，通常指功耗效率或能效；该译文位于受保护字段中，无法局部修改。",
+        "status": "needs_review",
+        "english": "Power Efficiency : Lower memory bandwidth means lower power consumption, which is crucial for battery-powered devices.",
+        "current": "电源效率：较低的内存带宽意味着较低的功耗，这对于电池供电的设备至关重要。",
+        "proposed": "能效：较低的内存带宽意味着较低的功耗，这对于电池供电的设备至关重要。"
+      },
+      {
+        "cache_key": "862bd6825e1a3ef822d5d2850cc7e0638485669cb371af3cc4ad2c06d82f5612",
+        "reason": "“Hidden Surface Removal”直译为“隐藏表面移除”不自然且术语不准确；该译文位于受保护字段中，无法局部修改。",
+        "status": "needs_review",
+        "english": "Hidden Surface Removal : Many TBR GPUs perform early depth testing during the binning phase, reducing overdraw.",
+        "current": "隐藏表面移除：许多 TBR GPU 在分箱阶段执行早期深度测试，以减少过度绘制。",
+        "proposed": "隐藏面消除：许多 TBR GPU 在分箱阶段执行早期深度测试，以减少过度绘制。",
+        "english_terms": "隐藏 surface 移除：许多 TBR GPU 在分箱阶段执行早期深度测试，以减少过度绘制。"
+      },
+      {
+        "cache_key": "4626b3ba2f9c3ab34e81145d4e258eebdfcedb01249d0d17ac5d29db95e924e5",
+        "reason": "标题中的受保护字段含未翻译且不通顺的“Structure”，无法通过可编辑部分修正。",
+        "status": "needs_review",
+        "english": "Render Pass Structure : Design your render passes to take advantage of\ntile-based rendering:",
+        "current": "渲染通道 Structure：设计渲染通道以利用基于图块的渲染：",
+        "proposed": "渲染通道结构：设计渲染通道以利用基于图块的渲染：",
+        "english_terms": "render pass Structure：设计 render pass 以利用基于图块的 rendering："
+      },
+      {
+        "cache_key": "0afb557afce38094e3d3fbcf2bbc1145a7a3567f66db47b486bbd8c97abf0796",
+        "reason": "English API 字段名是小写 finalLayout，但受保护字段写成了大写开头的 FinalLayout，无法在编辑中修正。",
+        "status": "needs_review",
+        "english": "For the swapchain image (or any image you will sample/transfer from later), use storeOp = STORE and set finalLayout appropriately (e.g., PRESENT_SRC_KHR for the swapchain).",
+        "current": "对于交换链图像（或稍后要采样/传输的任何图像），使用 storeOp = STORE 并适当设置 FinalLayout（例如，针对交换链的 PRESENT_SRC_KHR）。",
+        "proposed": "对于交换链图像（或稍后要采样/传输的任何图像），使用 storeOp = STORE 并适当设置 finalLayout（例如，针对交换链的 PRESENT_SRC_KHR）。",
+        "english_terms": "对于 swapchain image（或稍后要采样/传输的任何 image），使用 storeOp = STORE 并适当设置 FinalLayout（例如，针对 swapchain 的 PRESENT_SRC_KHR）。"
+      },
+      {
+        "cache_key": "9a408106310862e2e8ea42b1db895cf2d0311276065b205d075f5981275d2271",
+        "reason": "“scope hazards to the pixel regions”是将同步危害的作用范围限定在像素区域，而不是“确定……危害”；现有句子可能误导技术含义，且需超出局部修改范围。",
+        "status": "needs_review",
+        "english": "Use vk::DependencyFlagBits::eByRegion to scope hazards to the pixel regions actually written/read, avoiding unnecessary tile flushes.",
+        "current": "使用 vk::DependencyFlagBits::eByRegion 来确定对实际写入/读取的像素区域的危害，避免不必要的图块刷新。",
+        "proposed": "使用 vk::DependencyFlagBits::eByRegion 将同步危害的作用范围限定在实际写入/读取的像素区域，避免不必要的图块刷新。"
+      },
+      {
+        "cache_key": "66e9eda9d3056162feb6a74130d289f169e7e7b106572e46052ee7be0a246e44",
+        "reason": "“pipelining with prior pass”指与前一个通道进行流水线处理，现译“使用先前通道进行流水线操作”关系不清，且需超出局部修改范围。",
+        "status": "needs_review",
+        "english": "Example: external dependency to the first subpass of a render pass, allowing pipelining with prior pass while limiting scope by region.",
+        "current": "示例：对渲染通道的第一个子通道的外部依赖，允许使用先前通道进行流水线操作，同时按区域限制范围。",
+        "proposed": "示例：对渲染通道的第一个子通道设置外部依赖，从而允许与前一个通道进行流水线处理，同时按区域限制作用范围。",
+        "english_terms": "示例：对 render pass 的第一个 subpass 的外部依赖，允许使用先前通道进行流水线操作，同时按区域限制范围。"
+      },
+      {
+        "cache_key": "3e0928a4040f4210a098281ffba24b65f1ecde5a8f4c7950f46da2beebc4577c",
+        "reason": "“and friends”指相关命令，而非“朋友”；“capture your hazard”也不是“捕捉危险”。整句需重译，超出局部修改范围。",
+        "status": "needs_review",
+        "english": "With Synchronization2 (vkCmdPipelineBarrier2 and friends) avoid ALL_COMMANDS and prefer the minimal set of stages/access that capture your hazard. Use render pass/subpass structure when possible—it’s the most tiler-friendly way to express pipelining.",
+        "current": "使用 Synchronization2（vkCmdPipelineBarrier2 和朋友）避免 ALL_COMMANDS 并更喜欢捕捉危险的最小阶段/访问集。尽可能使用渲染通道/子通道结构——这是表达管道的最友好的方式。",
+        "proposed": "使用 Synchronization2（vkCmdPipelineBarrier2 等命令）时，避免使用 ALL_COMMANDS，并优先采用能够涵盖相关依赖的最小阶段/访问集合。尽可能使用渲染通道/子通道结构——这是表达流水线的最合适方式。",
+        "english_terms": "使用 Synchronization2（vkCmdPipelineBarrier2 和朋友）避免 ALL_COMMANDS 并更喜欢捕捉危险的最小阶段/访问集。尽可能使用 render pass/subpass 结构——这是表达管道的最友好的方式。"
+      },
+      {
+        "cache_key": "615975aec5a1bd2be7c59bb841f9a0859008c15071a595ddc73614b170451145",
+        "reason": "括号内“GLSL 显式方式打开/关闭特定像素”语序不通，且未准确表达这是 GLSL 中显式开启或关闭特定像素的方式。",
+        "status": "needs_review",
+        "english": "Using gl_SampleMask (GLSL explicit way to turn on/off specific pixels)",
+        "current": "使用 gl_SampleMask （GLSL 显式方式打开/关闭特定像素）",
+        "proposed": "使用 gl_SampleMask（GLSL 中显式开启/关闭特定像素的方式）"
+      },
+      {
+        "cache_key": "5c5d41d17181bf4b3609deb1e97468dda576d3ca09156b003891a211cd82915d",
+        "reason": "“primitive”通常译为“图元”，现有受保护字段将其译作“基元”，无法局部修正。",
+        "status": "needs_review",
+        "english": "Rasterization : Convert primitives to fragments.",
+        "current": "光栅化：将基元转换为片元。",
+        "proposed": "光栅化：将图元转换为片元。",
+        "english_terms": "rasterization：将 primitive 转换为 fragment。"
+      },
+      {
+        "cache_key": "3b48f624e4502de36f9d355dd9d2f9b5c460a290ef92bb2b0b031054f6e4b09d",
+        "reason": "“拒绝管道早期的片元”语序不通，应表达在管线早期拒绝片元；受保护词限制了局部修正。",
+        "status": "needs_review",
+        "english": "Early-Z : Use depth testing to reject fragments early in the pipeline.",
+        "current": "Early-Z：使用深度测试来拒绝管道早期的片元。",
+        "proposed": "Early-Z：使用深度测试在管线早期拒绝片元。",
+        "english_terms": "Early-Z：使用深度测试来拒绝管道早期的 fragment。"
+      },
+      {
+        "cache_key": "3bd6fe690c9273d0d70249e35f488f5cf2771beaaf7df317afb34ec6bc9009e3",
+        "reason": "受保护字段“批相似对象”漏译“处理”，语义不完整，无法通过可编辑部分修正。",
+        "status": "needs_review",
+        "english": "Batch Similar Objects : Use instancing or batching to reduce draw call overhead.",
+        "current": "批相似对象：使用实例化或批处理来减少绘制调用开销。",
+        "proposed": "批处理相似对象：使用实例化或批处理来减少绘制调用开销。"
+      },
+      {
+        "cache_key": "58b1c6d82a02fc3b4aff95c9f90f44d2ed0de6cc2dfb3a6d6d9f7bb8e51178a9",
+        "reason": "“Profile on Target Devices”指在目标设备上进行性能分析，不是“目标设备上的配置文件”；错误位于受保护字段中。",
+        "status": "needs_review",
+        "english": "Profile on Target Devices : Always test your optimizations on actual target devices.",
+        "current": "目标设备上的配置文件：始终在实际目标设备上测试您的优化。",
+        "proposed": "在目标设备上进行性能分析：始终在实际目标设备上测试您的优化。"
       }
     ],
     "95affc6a6cdbb7c3db350c94437744330eecba94c6ef9d7a8e38af3b45f50c8b": [
@@ -3774,6 +3993,17 @@
         "english_terms": "ray tracing 工具：随着 ray tracing 变得越来越常见，预计会有更多专门的工具来调试和优化 ray tracing pipeline。"
       }
     ],
+    "e3d31fb1fbe5a268fd7f3f37ae4c453ed9d231aaaf7f7bc867cab0f705473cfd": [
+      {
+        "cache_key": "8dadf80e3fb49f52d9f2f30723cfad0d78a28856b13f238e1160c5986452ab7e",
+        "reason": "标题中的“金属兼容”把 Metal 误译成了普通金属；该标题受保护，无法直接修改。",
+        "status": "needs_review",
+        "english": "Create a Metal-Compatible Surface : Create a Vulkan surface from a\nCAMetalLayer:",
+        "current": "创建金属兼容表面：从 CAMetalLayer 创建 Vulkan 表面：",
+        "proposed": "创建兼容 Metal 的表面：从 CAMetalLayer 创建 Vulkan 表面：",
+        "english_terms": "创建金属兼容 surface：从 CAMetalLayer 创建 Vulkan surface："
+      }
+    ],
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1": [
       {
         "cache_key": "0f5bbeb9e790a0c78125b01f06e9837ba9638482b25b4e73c00ad149016533c2",
@@ -4012,12 +4242,40 @@
         "proposed": "绑定每个网格的顶点缓冲区和索引缓冲区，以及每个网格的实例缓冲区，然后执行实例化绘制",
         "english_terms": "绑定每网格 vertex + index buffer 和每网格 instance buffer，然后绘制实例"
       }
+    ],
+    "fedf33ea0048f3c3bae6aff11c03cde3f3c6b0f9ad055dadce5446132280f7b5": [
+      {
+        "cache_key": "63e2cd8123b0245ec4aead0b46af81f2f5add0d5d5ad606f5377fa2fe619f431",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Format Selection Based on Content and Support : Choose formats based on the type of texture and what the device reports:",
+        "current": "基于内容和支持的格式选择：根据纹理的类型和设备报告的内容选择格式：",
+        "proposed": "基于内容和支持的格式选择：根据纹理的类型和设备报告的支持情况选择格式：",
+        "english_terms": "基于内容和支持的格式选择：根据 texture 的类型和设备报告的内容选择格式："
+      },
+      {
+        "cache_key": "3e0b201269d9e0bd3f5d6d91c41ff1b497c975804413755c47d26629402e1211",
+        "reason": "“目标设备上的配置文件”误译了 Profile on Target Devices；此处指在目标设备上进行性能分析。",
+        "status": "needs_review",
+        "english": "Profile on Target Devices : Performance characteristics vary widely across mobile devices. Test on a range of hardware from different manufacturers and with different GPU architectures.",
+        "current": "目标设备上的配置文件：移动设备之间的性能特征差异很大。在不同制造商和不同 GPU 架构的一系列硬件上进行测试。",
+        "proposed": "在目标设备上进行性能分析：移动设备之间的性能特征差异很大。应在不同制造商的多种硬件上进行测试，并覆盖不同的 GPU 架构。"
+      },
+      {
+        "cache_key": "9263873a965be3c00dada44943308c944308dc98474c4abc7d017ca6ba5abb3b",
+        "reason": "导航中的 Next 指下一篇/下一节内容，不是“下一步”。",
+        "status": "needs_review",
+        "english": "Previous: Platform Considerations | Next: Rendering Approaches",
+        "current": "上一篇：平台注意事项 |下一步：渲染方法",
+        "proposed": "上一篇：平台注意事项 | 下一篇：渲染方法",
+        "english_terms": "上一篇：平台注意事项 |下一步：rendering 方法"
+      }
     ]
   },
   "eligible": 445,
-  "processed": 102,
-  "pending": 343,
-  "priority_pending": 343,
+  "processed": 107,
+  "pending": 338,
+  "priority_pending": 338,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
