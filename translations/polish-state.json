@@ -901,9 +901,12 @@
     "07539db02bfc12b91c6abb3e1677d3ab4b4bd34718aee064911d3d6dba66ad01",
     "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993",
     "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7",
+    "0bad3bc82855e80dd597f4223bc16e50f1d9834721f2ca46f9e8f5169b0fad72",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
     "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449",
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
+    "1b66a45e1c76708735f5ffa759a33f288901a87edbd3003740987e7b55aa3c72",
+    "1bdf17fac50409c5201e450b02c833bd9cf38c9c9e038305048dc30a56e480e8",
     "1c129627b8a7e3f4eeba7acbbd4b96a39507bd557607ed9997f3b077488c8249",
     "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397",
     "2212e46829f7fc452fb799ac76349f16b754a5eda85cd86c7f36d229d3192bac",
@@ -925,6 +928,7 @@
     "4dfb09bedcb6602a612668d1d86c006563fa3eaef39012099eb9d442b93833b5",
     "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532",
     "5117625a85c61bb2b0c345bbd7241aa098eb2653d13a40b448b991d855fd509b",
+    "52d4f2178c2d73e5c94f200ff372874409c30c751fe8b06d36c4438b26adcda9",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293",
     "5d0a407592554d9347ecf442f0eeb93f130a3c67c726a3b4fe2a735e4247c357",
@@ -938,6 +942,7 @@
     "69f4388d308964c4c879bdd25f58736839731093834df6d2e55943ad37d4ce74",
     "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c",
     "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7",
+    "71bba085a98881c7ed15bd01c5743b410e1532f613f8cc02c84492d0d6425c72",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
     "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9",
@@ -1018,7 +1023,6 @@
     "07a79f3499284af566d8c211ae944c368550a0f9c06bcc8c50a28f32d68702fe",
     "07ebbfebcd4c7441b9dc0ecac9ad019a73ac8fbff6d02f96e0d472b7dc303deb",
     "086f537277459dc036638d6223eeab8ca5d2dc01e095417d22a5397384a99c71",
-    "0bad3bc82855e80dd597f4223bc16e50f1d9834721f2ca46f9e8f5169b0fad72",
     "0bb0d619d51c0123c101f4e6fc930cb1c2fcaf775e1d619c67efc1ef45e57445",
     "0c2a5d6c411d25ccc4e8dba4f548eeae7f2a72942e2b136b3f790b1c416d2d9c",
     "0cb9a76dfd657ebe0480d3b0575f3ef2ee0187f578a7d244eb9bd9f8eb9543ee",
@@ -1038,9 +1042,7 @@
     "1896518720e626cd3b88970c66181235402919bea51739e5194faa50d9f5a407",
     "19da2f3a5fca080d9bba1a09df2acfb16b5427fc409799fee745f3ed3cc77cf2",
     "1b31af6d32c50ef83505b29b04d52ef35fc5d8d474fd98562a84abf0de6d198c",
-    "1b66a45e1c76708735f5ffa759a33f288901a87edbd3003740987e7b55aa3c72",
     "1b9f190ccc3ab7734db40a5107125f068cf5a68eb8132c5825a0b76ef7311cbe",
-    "1bdf17fac50409c5201e450b02c833bd9cf38c9c9e038305048dc30a56e480e8",
     "1c22fc5557be188d350608cf97b511c72c2c33f2dcf11f9a1b0f9a9a2d66db14",
     "1cadfc2b3f2ec9847eb1330208d9a2fcacc1fcfb47f453972ecceac87b83fa0c",
     "1cc426b2fddeb9f48461487e776e3c0274950750f61345c634ae925ad0f02acf",
@@ -1110,7 +1112,6 @@
     "5237333959a8fd495c060e5b0efaacfc0e99e9022eb820cce6ad9224392caf5d",
     "523a99c20b5aad7b5932c638ef5da87a8f15698fca3c1a8f8206bb2d158f60e9",
     "52a23a655dcc5cd5148cf1f346f311179d5726a58f20931f1210e3e5a4f0895f",
-    "52d4f2178c2d73e5c94f200ff372874409c30c751fe8b06d36c4438b26adcda9",
     "52db9d047d007d70c6bedc6147fb491973107268be1bcd0b091e9760a6805a53",
     "537e7bb6792e39a2c1943fc3a4574ca2011ebf6306b61077591cf338a9224c18",
     "5634dc1320e8008f871144590ab972192c082f933a0280d55d39b1caa3367f39",
@@ -1155,7 +1156,6 @@
     "707a228f2f160cc8e78866eee60c6af43fc10f67e669cdb07a48e28e1f4ba57f",
     "710dd74ac5d367c61bd02bc617bfbb86a44712c0a3d4a3c220f138096a6cb540",
     "71b77c63bbdba996d7fcdf48e0664df7b7acd6ff9d7ede997029a323ee48b4bf",
-    "71bba085a98881c7ed15bd01c5743b410e1532f613f8cc02c84492d0d6425c72",
     "7394955c0eefb9935467e534c08cbfc7b37eed98a8481fa866f75cfa02abbe46",
     "74296590ad5e768e5ed67e2d4fde7d1b1b1b285b51a92ff255656ce358186349",
     "74b8d69c0be617f723e48c8d30740b034cc91512ab7bb93b2ccc645bd3be445b",
@@ -1572,6 +1572,34 @@
         "proposed": "这些设置可以应用于整个系统或当前会话"
       }
     ],
+    "0bad3bc82855e80dd597f4223bc16e50f1d9834721f2ca46f9e8f5169b0fad72": [
+      {
+        "cache_key": "a31116b4d43fedb2b9a7187ca871c1791608440d0eff87900fd1fc3728809e02",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "To understand why alpha testing is expensive, you need a mental model of how the GPU finds the triangles that a ray might hit. Checking every triangle in the scene for every ray would be catastrophically slow — a modern scene might have millions of triangles, and a 4K frame has millions of pixels, each casting shadow rays. The brute-force cost would be in the trillions of operations per frame.",
+        "current": "要理解为什么 alpha 测试成本高昂，您需要一个关于 GPU 如何找到光线可能击中的三角形的心理模型。检查场景中每个三角形的每条光线会非常慢 - 现代场景可能有数百万个三角形，而 4K 帧有数百万个像素，每个像素都会投射阴影光线。暴力成本将达到每帧数万亿次操作。",
+        "proposed": "要理解为什么 alpha 测试成本高昂，您需要一个关于 GPU 如何找到光线可能击中的三角形的心智模型。逐条光线检查场景中的每个三角形会慢到灾难性的程度——现代场景可能有数百万个三角形，而 4K 帧有数百万个像素，每个像素都会投射阴影光线。暴力计算的成本将达到每帧数万亿次操作。"
+      },
+      {
+        "cache_key": "162baa08ac77d342f67b9816f6c102631e41524b15292a66fbcb4dc4b60c9329",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "When a ray enters the BVH, it first tests the top-level bounding box. If it misses, done — the ray hits nothing in the entire scene. If it hits, it opens that box and tests the children. It follows the ones it hits and ignores the ones it misses. The traversal narrows geometrically: rather than testing a million triangles, the ray tests perhaps a few dozen bounding boxes and reaches perhaps a handful of candidate triangles. This is why ray traversal is feasible in real time.",
+        "current": "当光线进入 BVH 时，它首先测试顶层边界框。如果未命中，则完成 - 光线不会击中整个场景中的任何物体。如果它击中了，它就会打开那个盒子并测试孩子们。它会跟随它击中的那些，并忽略它错过的那些。遍历以几何方式缩小：光线不是测试一百万个三角形，而是测试可能几十个边界框，并可能到达少数候选三角形。这就是光线遍历实时可行的原因。",
+        "proposed": "当光线进入 BVH 时，它首先测试顶层边界框。如果未命中，则遍历结束 - 光线不会击中整个场景中的任何物体。如果它击中了，它就会打开那个盒子并测试子盒。它会继续遍历命中的子盒，并忽略未命中的子盒。遍历以几何方式缩小：光线不是测试一百万个三角形，而是测试可能几十个边界框，并可能到达少数候选三角形。这就是光线遍历实时可行的原因。",
+        "english_terms": "当光线进入 BVH 时，它首先测试顶层 bounding box。如果未命中，则完成 - 光线不会击中整个场景中的任何物体。如果它击中了，它就会打开那个盒子并测试孩子们。它会跟随它击中的那些，并忽略它错过的那些。遍历以几何方式缩小：光线不是测试一百万个三角形，而是测试可能几十个 bounding box，并可能到达少数候选三角形。这就是光线遍历实时可行的原因。"
+      },
+      {
+        "cache_key": "d302f98912ddcae36ade8cbbc6a1bd771670788795cfaa411803470b26f79ed4",
+        "reason": "“已经知道并直接在加速结构中编码”使“哪些子区域”的句子结构不通，信息编码与 GPU 已知信息之间的关系不清。",
+        "status": "needs_review",
+        "english": "This is the root of the problem, and it points directly to the solution. If the GPU already knew, encoded directly in the acceleration structure, which sub-regions of each triangle are opaque and which are transparent, it could make traversal decisions without running any shader at all — except for the genuinely uncertain edge regions. The any-hit shader would become rare rather than universal.",
+        "current": "这就是问题的根源，也直接指向解决的办法。如果 GPU 已经知道并直接在加速结构中编码，每个三角形的哪些子区域是不透明的，哪些是透明的，则它可以在根本不运行任何着色器的情况下做出遍历决策 - 除了真正不确定的边缘区域。任意命中着色器将变得罕见而不是普遍。",
+        "proposed": "这就是问题的根源，也直接指向解决方案。如果 GPU 已经知道每个三角形中哪些子区域是不透明的、哪些是透明的，并将这些信息直接编码在加速结构中，它就可以完全不运行任何着色器来作出遍历决策——真正不确定的边缘区域除外。任意命中着色器将变得罕见，而不再普遍。",
+        "english_terms": "这就是问题的根源，也直接指向解决的办法。如果 GPU 已经知道并直接在 acceleration structure 中编码，每个三角形的哪些子区域是不透明的，哪些是透明的，则它可以在根本不运行任何 shader 的情况下做出遍历决策 - 除了真正不确定的边缘区域。any-hit shader 将变得罕见而不是普遍。"
+      }
+    ],
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf": [
       {
         "cache_key": "04f3a7a6ce87deb4b25df613897578c4213388d23d8b4ab9861db8a4d3233199",
@@ -1601,6 +1629,54 @@
         "current": "我们在 createSyncObjects 中创建信号量，其类型设置为 eTimeline。我们仍然在每帧飞行中保留一个 栅栏 ，但它发挥了其通常的作用，即限制 CPU 可以领先 GPU 多远——它与对图形进行计算排序无关，这完全是时间线信号量的工作：",
         "proposed": "我们在 createSyncObjects 中创建 信号量，其类型设置为 eTimeline。我们仍然为每个在途帧保留一个 栅栏，但它发挥了其通常的作用，即限制 CPU 可以领先 GPU 多远——它与对图形进行计算排序无关，这完全是 时间线信号量 的工作：",
         "english_terms": "我们在 createSyncObjects 中创建 semaphore，其类型设置为 eTimeline。我们仍然在每帧飞行中保留一个 fence ，但它发挥了其通常的作用，即限制 CPU 可以领先 GPU 多远——它与对图形进行计算排序无关，这完全是 timeline semaphore 的工作："
+      }
+    ],
+    "1b66a45e1c76708735f5ffa759a33f288901a87edbd3003740987e7b55aa3c72": [
+      {
+        "cache_key": "543b16631fb19b057819f63dea54c434c9df79b8325981ad2c4a3124957ae0c3",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "This is not a hypothetical problem. Alpha-tested foliage is one of the most common sources of performance bottlenecks in real-time ray-traced scenes. Profiling tools consistently reveal that any-hit shader invocations — the shader stage responsible for this alpha lookup — dominate the GPU’s time whenever nature appears on screen.",
+        "current": "这不是一个假设的问题。经过 Alpha 测试的树叶是实时光线追踪场景中最常见的性能瓶颈来源之一。分析工具始终显示，每当自然出现在屏幕上时，任何命中的着色器调用（负责此 alpha 查找的着色器阶段）都会主导 GPU 的时间。",
+        "proposed": "这不是一个假设的问题。经过 Alpha 测试的树叶是实时光线追踪场景中最常见的性能瓶颈来源之一。分析工具始终显示，每当自然出现在屏幕上时，任何一次任意命中 着色器 调用（负责此 alpha 查找的 着色器阶段）都会主导 GPU 的时间。",
+        "english_terms": "这不是一个假设的问题。经过 Alpha 测试的树叶是实时光线追踪场景中最常见的性能瓶颈来源之一。分析工具始终显示，每当自然出现在屏幕上时，任何命中的 shader 调用（负责此 alpha 查找的 shader stage）都会主导 GPU 的时间。"
+      },
+      {
+        "cache_key": "67266bbe71a3446ce1697062f2d07f47908465b467fd93336ce1129b89c60b7a",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The result is that the expensive any-hit shader fires dramatically less often — only for that thin ring of edge pixels where certainty is genuinely ambiguous. For the vast majority of a leaf’s surface, the answer is known in advance. The hardware acts on that knowledge in a single cycle.",
+        "current": "结果是，昂贵的任意命中着色器的触发频率大大降低 - 仅适用于确定性真正模糊的边缘像素细环。对于叶子表面的绝大多数，答案是预先知道的。硬件在一个周期内根据该知识进行操作。",
+        "proposed": "结果是，昂贵的任意命中着色器 的触发频率大大降低——仅在确定性确实模糊的那一圈细窄边缘像素处触发。对于叶子表面的绝大多数，答案是预先知道的。硬件在一个周期内根据该知识进行操作。",
+        "english_terms": "结果是，昂贵的 any-hit shader 的触发频率大大降低 - 仅适用于确定性真正模糊的边缘像素细环。对于叶子 surface 的绝大多数，答案是预先知道的。硬件在一个周期内根据该知识进行操作。"
+      }
+    ],
+    "1bdf17fac50409c5201e450b02c833bd9cf38c9c9e038305048dc30a56e480e8": [
+      {
+        "cache_key": "0a6054a21199ff25b4b197deaac68f1d0f12892fa94bf5c046f718a902bca6f3",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The micromap build process has two conceptually distinct phases that can be separated in time:",
+        "current": "微图构建过程有两个概念上不同的阶段，可以在时间上分开：",
+        "proposed": "微图构建过程有两个概念上不同的阶段，可以分时进行："
+      },
+      {
+        "cache_key": "9f5d41be8b9967f6c33493420292f60b773baa0f56030dfdff2a683995e444a2",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The practical implication is nuanced. A lossy build may occasionally promote a micro-triangle from Unknown to either Opaque or Transparent based on compressed state, which means the any-hit shader will not fire for that micro-triangle even though the uncompressed classification was ambiguous. For most foliage and most viewing distances, this is visually imperceptible. For content where precision at the alpha boundary is critical — fine hair, feathers, or close-up leaf geometry — you may prefer to avoid the lossy flag and accept slightly coarser subdivision. The choice belongs to the application.",
+        "current": "实际意义是微妙的。有损构建有时可能会根据压缩状态将微三角形从“未知”提升为“不透明”或“透明”，这意味着即使未压缩的分类不明确，任何命中的着色器也不会针对该微三角形触发。对于大多数树叶和大多数观看距离来说，这是视觉上难以察觉的。对于 alpha 边界的精度至关重要的内容（细发、羽毛或特写叶子几何体），您可能更愿意避免有损标记并接受稍微粗糙的细分。选择属于应用程序。",
+        "proposed": "实际意义是微妙的。有损构建有时可能会根据压缩状态将微三角形从“未知”提升为“不透明”或“透明”，这意味着即使未压缩的分类不明确，着色器也不会为该微三角形触发。对于大多数树叶和大多数观看距离来说，这是视觉上难以察觉的。对于 alpha 边界的精度至关重要的内容（细发、羽毛或特写叶子几何体），您可能更愿意避免有损标记并接受稍微粗糙的细分。选择属于应用程序。",
+        "english_terms": "实际意义是微妙的。有损构建有时可能会根据压缩状态将微三角形从“未知”提升为“不透明”或“透明”，这意味着即使未压缩的分类不明确，任何命中的 shader 也不会针对该微三角形触发。对于大多数树叶和大多数观看距离来说，这是视觉上难以察觉的。对于 alpha 边界的精度至关重要的内容（细发、羽毛或特写叶子几何体），您可能更愿意避免有损标记并接受稍微粗糙的细分。选择属于应用程序。"
+      },
+      {
+        "cache_key": "64eba5bcf4f8894768a9bbf334188931fc2bec418ea4bacadd573de3a90b8a34",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "For most foliage, this means that perhaps 95% of all shadow ray interactions with leaf geometry now cost nothing in shader terms — they are handled entirely by hardware, in the same cycle budget as opaque geometry traversal. Only that thin ring of edge pixels — the 5% that genuinely straddles the alpha boundary — still pays the any-hit shader cost. The improvement is not a rounding error. It is a qualitative change in the nature of the workload.",
+        "current": "对于大多数树叶来说，这意味着也许 95% 的阴影光线与树叶几何体的交互现在在着色器方面不需要任何成本 - 它们完全由硬件处理，与不透明几何体遍历的周期预算相同。只有边缘像素的细环——真正跨越 Alpha 边界的 5%——仍然需要支付任意命中着色器成本。改进不是舍入误差。这是工作量性质的质变。",
+        "proposed": "对于大多数树叶来说，这意味着也许 95% 的阴影光线与树叶几何体的交互现在在 着色器 方面不需要任何成本 - 它们完全由硬件处理，与不透明几何体遍历的周期预算相同。只有边缘像素的细环——真正跨越 Alpha 边界的 5%——仍然需要支付任意命中着色器 成本。改进不是可以忽略的微小差异。这是工作负载性质上的质变。",
+        "english_terms": "对于大多数树叶来说，这意味着也许 95% 的阴影光线与树叶几何体的交互现在在 shader 方面不需要任何成本 - 它们完全由硬件处理，与不透明几何体遍历的周期预算相同。只有边缘像素的细环——真正跨越 Alpha 边界的 5%——仍然需要支付 any-hit shader 成本。改进不是舍入误差。这是工作量性质的质变。"
       }
     ],
     "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397": [
@@ -2210,6 +2286,43 @@
         "proposed": "程序动画：生成响应动态条件的动画"
       }
     ],
+    "52d4f2178c2d73e5c94f200ff372874409c30c751fe8b06d36c4438b26adcda9": [
+      {
+        "cache_key": "e0af465ccdd353f2943b591c82a2364f0622470c8c10c69caf9e8bc1a5e8d42d",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The simplest shadow to reason about is the hard shadow — the kind you see indoors on a bright, sunny day when a window casts a perfectly sharp rectangle of light onto the floor. This sharpness arises from geometry. An ideal point source of light illuminates every surface it can see and leaves everything else in total darkness. There is no ambiguity at the boundary. A surface point either has a line of sight to the light source or it does not. The shadow’s edge is a mathematical curve — the projection of the occluder’s silhouette as seen from the light.",
+        "current": "最简单的阴影是硬阴​​影——这种阴影是你在阳光明媚的日子里在室内看到的，窗户将完美锐利的矩形光线投射到地板上。这种清晰度源自几何形状。理想的点光源照亮它能看到的每个表面，并使其他一切处于完全黑暗中。边界没有任何歧义。表面点要么具有到光源的视线，要么没有。阴影的边缘是一条数学曲线——从光源看去时遮挡物轮廓的投影。",
+        "english_terms": "最简单的阴影是硬阴​​影——这种阴影是你在阳光明媚的日子里在室内看到的，窗户将完美锐利的矩形光线投射到地板上。这种清晰度源自几何形状。理想的点光源照亮它能看到的每个 surface，并使其他一切处于完全黑暗中。边界没有任何歧义。surface 点要么具有到光源的视线，要么没有。阴影的边缘是一条数学曲线——从光源看去时遮挡物轮廓的投影。"
+      },
+      {
+        "cache_key": "70f7641956112aff9795a60f4aa4762beebf4e661dac26597739caa72644fe94",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Now consider a scene with a tree. Not a stylized, cartoon tree — a realistic tree with thousands of leaves. The artist who created this tree did not model each leaf as a three-dimensional solid with thickness and geometry on every face. That would require an unmanageable number of polygons. Instead, they used a technique that has been standard in games and visualization for decades: every cluster of leaves is represented by a small number of large, flat triangles, each carrying a texture that shows the detailed leaf shape.",
+        "current": "现在考虑一个有树的场景。不是一棵程式化的卡通树，而是一棵拥有数千片叶子的逼真树。创造这棵树的艺术家并没有将每片叶子建模为三维实体，每个面上都有厚度和几何形状。这将需要难以管理的多边形数量。相反，他们使用了几十年来游戏和可视化中的标准技术：每簇叶子都由少量大而扁平的三角形表示，每个三角形都带有一个纹理来显示详细的叶子形状。",
+        "proposed": "现在考虑一个有树的场景。不是一棵程式化的卡通树，而是一棵拥有数千片叶子的逼真树。创造这棵树的艺术家并没有将每片叶子建模为具有厚度、且每个面都有几何形状的三维实体。这将需要难以管理的多边形数量。相反，他们使用了几十年来游戏和可视化中的标准技术：每簇叶子都由少量大而扁平的三角形表示，每个三角形都带有一个 纹理 来显示详细的叶子形状。",
+        "english_terms": "现在考虑一个有树的场景。不是一棵程式化的卡通树，而是一棵拥有数千片叶子的逼真树。创造这棵树的艺术家并没有将每片叶子建模为三维实体，每个面上都有厚度和几何形状。这将需要难以管理的多边形数量。相反，他们使用了几十年来游戏和可视化中的标准技术：每簇叶子都由少量大而扁平的三角形表示，每个三角形都带有一个 texture 来显示详细的叶子形状。"
+      },
+      {
+        "cache_key": "9a0674d8087c5bdf16b107821dffbad4cea36ba6f41efcd71dbba2c6a85a1143",
+        "reason": "Protected content was omitted, changed, or reordered",
+        "status": "rejected",
+        "english": "Here is where the trouble begins. When a shadow ray travels through the scene and encounters the tree, the BVH traversal engine identifies candidate triangles whose bounding boxes the ray intersects. For a solid wall, this is the end of the story: the ray hits the triangle, the hit is committed, the surface point is in shadow. Done.",
+        "current": "这就是麻烦开始的地方。当阴影光线穿过场景并遇到树时，BVH 遍历引擎会识别与光线相交的候选三角形及其边界框。对于实心墙，故事就这样结束了：光线击中三角形，击中被提交，表面点处于阴影中。完毕。",
+        "proposed": "这就是麻烦开始的地方。当阴影光线穿过场景并遇到树时，BVH 遍历引擎会识别边界框与光线相交的候选三角形。对于实心墙，故事就这样结束了：光线击中三角形，该命中被提交，表面点处于阴影中。完毕。",
+        "english_terms": "这就是麻烦开始的地方。当阴影光线穿过场景并遇到树时，BVH 遍历引擎会识别与光线相交的候选三角形及其 bounding box。对于实心墙，故事就这样结束了：光线击中三角形，击中被提交，surface 点处于阴影中。完毕。"
+      },
+      {
+        "cache_key": "9537b63b55d0e2fa6c8ce6ade355e7502d15e50a35d349b03e19c70266865a06",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "This lookup is performed by the any-hit shader — a small programmable shader that fires for every candidate hit when the geometry is marked as alpha-tested. And crucially, the ray does not stop at the first candidate. A ray traveling through the canopy of a tree may pass through dozens of leaf triangles. Each one fires the any-hit shader. Each one requires a texture sample. Each one delays the traversal.",
+        "current": "此查找由 any-hit 着色器 执行 - 一个小型可编程着色器，当几何体被标记为经过 alpha 测试时，它会针对每个候选命中触发。至关重要的是，光线并没有停在第一个候选者处。穿过树冠的光线可能会穿过数十个叶子三角形。每一枚都会发射任意命中着色器。每个都需要一个纹理样本。每一个都会延迟遍历。",
+        "proposed": "此查找由 any-hit 着色器 执行 - 一个小型可编程 着色器，当几何体被标记为经过 alpha 测试时，它会针对每个候选命中触发。至关重要的是，光线并没有停在第一个候选者处。穿过树冠的光线可能会穿过数十个叶子三角形。每个三角形都会触发任意命中着色器。每个都需要一个 纹理 样本。每一个都会延迟遍历。",
+        "english_terms": "此查找由 any-hit shader 执行 - 一个小型可编程 shader，当几何体被标记为经过 alpha 测试时，它会针对每个候选命中触发。至关重要的是，光线并没有停在第一个候选者处。穿过树冠的光线可能会穿过数十个叶子三角形。每一枚都会发射 any-hit shader。每个都需要一个 texture 样本。每一个都会延迟遍历。"
+      }
+    ],
     "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293": [
       {
         "cache_key": "9dcf1d335de6b4f946c2556742144b0f6ed46bbb3162ba2078be146923e94d4a",
@@ -2509,6 +2622,43 @@
         "current": "光线查询与光线追踪 管道：请注意我们如何直接在片元着色器中添加光线追踪效果（阴影）。我们不需要单独的光线生成 着色器或任何新的管线。这就是光线查询（也称为内联光线追踪）的强大功能：我们将光线遍历集成到现有的渲染管线中。这可以保持着色器逻辑统一，并避免额外的 GPU 着色器启动。在许多移动 GPU 上，这种方法不仅更方便而且是必要的：如前所述，当前的移动设备大多支持光线查询而不是完整的光线管线，并且它们在片元着色器中高效地运行光线查询。这是我们在本实验室中关注光线查询的一个关键原因。",
         "proposed": "光线查询与光线追踪管线：请注意我们如何直接在片元着色器中添加光线追踪效果（阴影）。我们不需要单独的光线生成着色器或任何新的管线。这就是光线查询（也称为内联光线追踪）的强大功能：我们将光线遍历集成到现有的渲染管线中。这可以保持着色器逻辑统一，并避免额外的 GPU 着色器启动。在许多移动 GPU 上，这种方法不仅更方便而且是必要的：如前所述，当前的移动设备大多支持光线查询而不是完整的光线管线，并且它们在片元着色器中高效地运行光线查询。这是我们在本实验室中关注光线查询的一个关键原因。",
         "english_terms": "ray query 与 ray tracing pipeline：请注意我们如何直接在 fragment shader 中添加 ray tracing 效果（阴影）。我们不需要单独的 ray generation shader 或任何新的 pipeline。这就是 ray query（也称为内联 ray tracing）的强大功能：我们将光线遍历集成到现有的 rendering pipeline 中。这可以保持 shader 逻辑统一，并避免额外的 GPU shader 启动。在许多移动 GPU 上，这种方法不仅更方便而且是必要的：如前所述，当前的移动设备大多支持 ray query 而不是完整的光线 pipeline，并且它们在 fragment shader 中高效地运行 ray query。这是我们在本实验室中关注 ray query 的一个关键原因。"
+      }
+    ],
+    "71bba085a98881c7ed15bd01c5743b410e1532f613f8cc02c84492d0d6425c72": [
+      {
+        "cache_key": "3820cdf750ebcb86addf55fbaab5ba880d5f7af111deb2487e10373a65b784bc",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The any-hit shader runs. It receives the barycentric coordinates of the intersection. It interpolates UV coordinates. It issues a texture sample request. The texture unit processes the request — likely a cache miss, since this is the first frame and the cache is cold. The sample returns. The shader compares the alpha value to the material’s cutoff threshold. The alpha is 0.02 — this is empty space between leaves. Traversal continues.",
+        "current": "任意命中着色器运行。它接收交叉点的重心坐标。它对 UV 坐标进行插值。它发出纹理示例请求。纹理单元处理请求——可能是缓存未命中，因为这是第一帧并且缓存是冷的。样品返回。着色器将 alpha 值与材料的截止阈值进行比较。alpha 为 0.02——这是叶子之间的空白空间。穿越仍在继续。",
+        "proposed": "任意命中着色器 运行。它接收交叉点的重心坐标。它对 UV 坐标进行插值。它发出 纹理 采样请求。纹理 单元处理请求——可能是缓存未命中，因为这是第一帧且缓存尚未预热。采样结果返回。着色器 将 alpha 值与材料的截止阈值进行比较。alpha 为 0.02——这是叶子之间的空白空间。穿越仍在继续。",
+        "english_terms": "any-hit shader 运行。它接收交叉点的重心坐标。它对 UV 坐标进行插值。它发出 texture 示例请求。texture 单元处理请求——可能是缓存未命中，因为这是第一帧并且缓存是冷的。样品返回。shader 将 alpha 值与材料的截止阈值进行比较。alpha 为 0.02——这是叶子之间的空白空间。穿越仍在继续。"
+      },
+      {
+        "cache_key": "9ed2cd75c13a8040b1ab493f20ed2783cbef1f7bc5fbb0de444d7ebdec57fa2f",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The next candidate: another leaf triangle. The any-hit shader fires again. UV interpolation, texture sample (another miss), comparison. Alpha is 0.87 — solid leaf. The hit is committed. The ray is blocked. The shadow query returns \"in shadow.\"",
+        "current": "下一个候选者：另一个叶子三角形。任意命中着色器再次开火。UV 插值，纹理样本（另一个失误），比较。Alpha 值为 0.87 — 实心叶子。命中已完成。射线被阻挡。影子查询返回“在影子中”。",
+        "proposed": "下一个候选者：另一个叶子三角形。任意命中着色器 再次运行。UV 插值，纹理 样本（再次未命中），比较。Alpha 值为 0.87 — 实心叶子。命中已提交。射线被阻挡。阴影查询返回“在影子中”。",
+        "english_terms": "下一个候选者：另一个叶子三角形。any-hit shader 再次开火。UV 插值，texture 样本（另一个失误），比较。Alpha 值为 0.87 — 实心叶子。命中已完成。射线被阻挡。影子查询返回“在影子中”。"
+      },
+      {
+        "cache_key": "edc498254516ac7ab3923fbf531843b3972ad46a226c08328085884115fadbd3",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The Journey With OMMs",
+        "current": "OMM 之旅",
+        "proposed": "使用 OMM 的旅程"
+      },
+      {
+        "cache_key": "a01e547d8fc8b831250f914579f36dadec4b81f42f553916339af7af1c7e7982",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "where N is a specialisation constant ID. This declaration is required by the SPV_KHR_opacity_micromap SPIR-V extension: if a ray query shader traverses acceleration structures that contain opacity micromaps but does not declare OpacityMicromapKHR with a value of true , the SPIR-V specification mandates undefined behavior — not a graceful fallback to the any-hit path. Do not rely on any particular outcome from omitting the declaration. The declaration makes the hardware intent unambiguous and allows drivers and compilers to reason about traversal behavior correctly.",
+        "current": "其中 N 是专门化常量 ID。SPV_KHR_opacity_micromap SPIR-V 扩展需要此声明：如果光线查询 着色器遍历包含不透明微贴图的加速结构，但未声明值为 true 的 OpacityMicromapKHR，则 SPIR-V 规范强制要求 未定义行为  — 不是任意命中的优雅回退路径。不要依赖省略声明的任何特定结果。该声明使硬件意图明确，并允许驱动程序和编译器正确推断遍历行为。",
+        "proposed": "其中 N 是专门化常量 ID。SPV_KHR_opacity_micromap SPIR-V 扩展需要此声明：如果光线查询 着色器 遍历包含不透明微贴图的加速结构，但未声明值为 true 的 OpacityMicromapKHR，则 SPIR-V 规范规定其行为为 未定义行为 ——这不是任意命中路径的优雅回退。不要依赖省略声明会产生任何特定结果。该声明明确表达了硬件意图，并允许驱动程序和编译器正确推断遍历行为。",
+        "english_terms": "其中 N 是专门化常量 ID。SPV_KHR_opacity_micromap SPIR-V 扩展需要此声明：如果 ray query shader 遍历包含不透明微贴图的 acceleration structure，但未声明值为 true 的 OpacityMicromapKHR，则 SPIR-V 规范强制要求 未定义行为  — 不是 any hit 的优雅回退路径。不要依赖省略声明的任何特定结果。该声明使硬件意图明确，并允许驱动程序和编译器正确推断遍历行为。"
       }
     ],
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905": [
@@ -4273,9 +4423,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 107,
-  "pending": 338,
-  "priority_pending": 338,
+  "processed": 112,
+  "pending": 333,
+  "priority_pending": 333,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
