@@ -30,86 +30,112 @@
 
 (() => {
   'use strict';
-  const sidebar = document.getElementById('sidebar');
-  const resizer = document.getElementById('sidebar-resizer');
-  if (!sidebar || !resizer) return;
   const root = document.documentElement;
-  const desktop = matchMedia('(min-width: 1000px)');
-  const storageKey = 'vt-sidebar-width';
-  let preferredWidth = null;
-  let drag = null;
-  try {
-    const saved = Number(localStorage.getItem(storageKey));
-    if (Number.isFinite(saved) && saved >= 220 && saved <= 560) preferredWidth = saved;
-  } catch {}
+  const toggle = document.getElementById('toc-toggle');
+  function updateToggle() {
+    const expanded = root.dataset.toc !== 'collapsed';
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.title = expanded ? '收起本页内容' : '展开本页内容';
+    toggle.setAttribute('aria-label', toggle.title);
+  }
+  if (toggle) {
+    updateToggle();
+    toggle.addEventListener('click', () => {
+      const collapsed = root.dataset.toc !== 'collapsed';
+      root.dataset.toc = collapsed ? 'collapsed' : 'expanded';
+      try { localStorage.setItem('vt-toc-collapsed', String(collapsed)); } catch {}
+      updateToggle();
+    });
+  }
 
-  const maximumWidth = () => Math.min(560, innerWidth - 560);
-  const clampWidth = width => Math.round(Math.max(220, Math.min(maximumWidth(), width)));
-  function persist() {
+  bindResize('sidebar', 1000, 220, 560, 1);
+  bindResize('toc', 1101, 144, 300, -1);
+
+  function bindResize(name, breakpoint, min, max, direction) {
+    const panel = document.querySelector('.' + name);
+    const resizer = document.getElementById(name + '-resizer');
+    if (!panel || !resizer) return;
+    const desktop = matchMedia(`(min-width: ${breakpoint}px)`);
+    const storageKey = `vt-${name}-width`;
+    const property = `--${name}-width`;
+    let preferredWidth = null;
+    let drag = null;
     try {
-      if (preferredWidth === null) localStorage.removeItem(storageKey);
-      else localStorage.setItem(storageKey, String(preferredWidth));
+      const saved = Number(localStorage.getItem(storageKey));
+      if (Number.isFinite(saved) && saved >= min && saved <= max) preferredWidth = saved;
     } catch {}
-  }
-  function update() {
-    resizer.hidden = !desktop.matches;
-    if (desktop.matches && preferredWidth !== null) root.style.setProperty('--sidebar-width', `${clampWidth(preferredWidth)}px`);
-    else root.style.removeProperty('--sidebar-width');
-    if (!desktop.matches) return;
-    const width = Math.round(sidebar.getBoundingClientRect().width);
-    resizer.setAttribute('aria-valuemin', '220');
-    resizer.setAttribute('aria-valuemax', String(maximumWidth()));
-    resizer.setAttribute('aria-valuenow', String(width));
-    resizer.setAttribute('aria-valuetext', `${width} 像素`);
-  }
-  function resize(width) {
-    preferredWidth = clampWidth(width);
+
+    const maximumWidth = () => name === 'sidebar' ? Math.min(max, innerWidth - 560) : max;
+    const clampWidth = width => Math.round(Math.max(min, Math.min(maximumWidth(), width)));
+    function persist() {
+      try {
+        if (preferredWidth === null) localStorage.removeItem(storageKey);
+        else localStorage.setItem(storageKey, String(preferredWidth));
+      } catch {}
+    }
+    function update() {
+      resizer.hidden = !desktop.matches;
+      if (desktop.matches && preferredWidth !== null) root.style.setProperty(property, `${clampWidth(preferredWidth)}px`);
+      else root.style.removeProperty(property);
+      if (!desktop.matches) return;
+      const width = Math.round(panel.getBoundingClientRect().width);
+      resizer.setAttribute('aria-valuemin', String(min));
+      resizer.setAttribute('aria-valuemax', String(maximumWidth()));
+      resizer.setAttribute('aria-valuenow', String(width));
+      resizer.setAttribute('aria-valuetext', `${width} 像素`);
+    }
+    function resize(width) {
+      preferredWidth = clampWidth(width);
+      update();
+    }
+    function finishDrag(cancel = false) {
+      if (!drag) return;
+      const previous = drag;
+      drag = null;
+      document.body.classList.remove('sidebar-resizing');
+      if (cancel) preferredWidth = previous.preferredWidth;
+      if (resizer.hasPointerCapture(previous.pointerId)) resizer.releasePointerCapture(previous.pointerId);
+      update();
+      persist();
+    }
+    resizer.addEventListener('pointerdown', event => {
+      if (!desktop.matches || root.dataset[name] === 'collapsed' || !event.isPrimary || event.button !== 0) return;
+      event.preventDefault();
+      drag = { pointerId: event.pointerId, startX: event.clientX, startWidth: panel.getBoundingClientRect().width, preferredWidth };
+      resizer.focus({ preventScroll: true });
+      resizer.setPointerCapture(event.pointerId);
+      document.body.classList.add('sidebar-resizing');
+    });
+    resizer.addEventListener('pointermove', event => {
+      if (drag && event.pointerId === drag.pointerId) resize(drag.startWidth + direction * (event.clientX - drag.startX));
+    });
+    resizer.addEventListener('pointerup', event => { if (drag?.pointerId === event.pointerId) finishDrag(); });
+    resizer.addEventListener('pointercancel', event => { if (drag?.pointerId === event.pointerId) finishDrag(true); });
+    resizer.addEventListener('lostpointercapture', event => { if (drag?.pointerId === event.pointerId) finishDrag(); });
+    resizer.addEventListener('dblclick', () => {
+      if (!desktop.matches) return;
+      preferredWidth = null;
+      update();
+      persist();
+    });
+    resizer.addEventListener('keydown', event => {
+      if (!desktop.matches) return;
+      if (event.key === 'Escape' && drag) { event.preventDefault(); finishDrag(true); return; }
+      const width = panel.getBoundingClientRect().width;
+      const step = direction * (event.shiftKey ? 40 : 16);
+      const next = { ArrowLeft: width - step, ArrowRight: width + step, Home: min, End: maximumWidth() }[event.key];
+      if (next === undefined) return;
+      event.preventDefault();
+      resize(next);
+      persist();
+    });
+    addEventListener('resize', () => {
+      if (!desktop.matches && drag) finishDrag(true);
+      update();
+    }, { passive: true });
+    if (name === 'toc' && 'ResizeObserver' in window) new ResizeObserver(() => {
+      if (desktop.matches && root.dataset.toc !== 'collapsed' && panel.offsetWidth) update();
+    }).observe(panel);
     update();
   }
-  function finishDrag(cancel = false) {
-    if (!drag) return;
-    const previous = drag;
-    drag = null;
-    document.body.classList.remove('sidebar-resizing');
-    if (cancel) preferredWidth = previous.preferredWidth;
-    if (resizer.hasPointerCapture(previous.pointerId)) resizer.releasePointerCapture(previous.pointerId);
-    update();
-    persist();
-  }
-  resizer.addEventListener('pointerdown', event => {
-    if (!desktop.matches || root.dataset.sidebar === 'collapsed' || !event.isPrimary || event.button !== 0) return;
-    event.preventDefault();
-    drag = { pointerId: event.pointerId, startX: event.clientX, startWidth: sidebar.getBoundingClientRect().width, preferredWidth };
-    resizer.focus({ preventScroll: true });
-    resizer.setPointerCapture(event.pointerId);
-    document.body.classList.add('sidebar-resizing');
-  });
-  resizer.addEventListener('pointermove', event => {
-    if (drag && event.pointerId === drag.pointerId) resize(drag.startWidth + event.clientX - drag.startX);
-  });
-  resizer.addEventListener('pointerup', event => { if (drag?.pointerId === event.pointerId) finishDrag(); });
-  resizer.addEventListener('pointercancel', event => { if (drag?.pointerId === event.pointerId) finishDrag(true); });
-  resizer.addEventListener('lostpointercapture', event => { if (drag?.pointerId === event.pointerId) finishDrag(); });
-  resizer.addEventListener('dblclick', () => {
-    if (!desktop.matches) return;
-    preferredWidth = null;
-    update();
-    persist();
-  });
-  resizer.addEventListener('keydown', event => {
-    if (!desktop.matches) return;
-    if (event.key === 'Escape' && drag) { event.preventDefault(); finishDrag(true); return; }
-    const width = sidebar.getBoundingClientRect().width;
-    const step = event.shiftKey ? 40 : 16;
-    const next = { ArrowLeft: width - step, ArrowRight: width + step, Home: 220, End: maximumWidth() }[event.key];
-    if (next === undefined) return;
-    event.preventDefault();
-    resize(next);
-    persist();
-  });
-  addEventListener('resize', () => {
-    if (!desktop.matches && drag) finishDrag(true);
-    update();
-  }, { passive: true });
-  update();
 })();
