@@ -561,7 +561,7 @@
       usedIds.add(id); heading.id = id;
       const link = document.createElement('a'); link.href = `#${encodeURIComponent(id)}`; link.textContent = heading.textContent; link.className = heading.tagName === 'H3' ? 'toc-nested' : ''; link.dataset.target = id; nav.append(link);
     });
-    $('.toc').classList.toggle('no-headings', !headings.length);
+    $('.reader-toc').classList.toggle('no-headings', !headings.length);
     if ('IntersectionObserver' in window) {
       observer = new IntersectionObserver(entries => {
         const entry = entries.find(item => item.isIntersecting); if (!entry) return;
