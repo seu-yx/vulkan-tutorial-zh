@@ -917,6 +917,7 @@
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
     "2cffdc24697f4a76ecc02101534437edb8be8c1b472699756b9436077785cd4d",
     "30d208d7c03306157aeb58d5d3ddcd871f51f47573599739c9ca61d909f0a5a6",
+    "324641bf37939ec9dcd0ae8650f57a3e8d3f010dc8aa5e2173a0efcbc4e38947",
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
     "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
@@ -936,6 +937,7 @@
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
     "5dc4a193722b3cbf18027e2ac495dc6e4f383b6a7bded04644890ea129cd0d0c",
     "604493421608ca33211c1f6f88009837472e9592a7d5cbf503f2a55db030be05",
+    "61dea7c2f9b5fef8d8aa2048fa7a35d81c0437550013791adfc94571e6119e7b",
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
@@ -980,12 +982,14 @@
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
     "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
     "b7fe0d09ae778a742b68402e42bca214069f613ed2011671a6639d68a5ec1ac0",
+    "bcb4579dc45f5f7fcc3155a425d8967d5b57a43c4e36a5ec2d540511d54004bd",
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
     "c06e1fc562a4bc56e0d52aeadf5567af6156e8070c18d6d815fc1e5f14d544e5",
     "c0c239dac74159eca3fddd18e5f6075a2110a47f8bacf9d9ad292b2a2e8e467e",
     "c1ed23ee96b145e1bec897059a204f1d64e48cac8d488015a9ff5ec9a81f8841",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
+    "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14",
     "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af",
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
     "d1ca7e02b19d10b3f9dda627171ccdce471329d78be3d091eac65ee4d5be70be",
@@ -1011,7 +1015,8 @@
     "fc2b4de32a40e75a69555857aaf2a97640e548d44c6482f080887606ac8eaf6c",
     "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb",
     "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4",
-    "fedf33ea0048f3c3bae6aff11c03cde3f3c6b0f9ad055dadce5446132280f7b5"
+    "fedf33ea0048f3c3bae6aff11c03cde3f3c6b0f9ad055dadce5446132280f7b5",
+    "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a"
   ],
   "priority": [
     "0024a23a59222910182f1c8a9c5a10718f3690733bff9856b7d20545928737f1",
@@ -1074,7 +1079,6 @@
     "2eff033115b456685d98f2136a9e4109ec799ebd335fab8e5993eac4f5807617",
     "2f1201e7fdfff1fab463b159fd695d1fb59cbdf66f00b2b08ef39e3b991b31f3",
     "3152dc3b2b7dcbf6ea11325af61905a5e14e6131890d733694828cf1f6f1f341",
-    "324641bf37939ec9dcd0ae8650f57a3e8d3f010dc8aa5e2173a0efcbc4e38947",
     "3275020d49b95f5751f97d887cb7653c9d27cfe0da26de8ba4629782d244eea0",
     "3277f5eba87557bc0187315553659f438ac74ed7a3723519780ad36d21ce9b86",
     "3605b4a89375530e7d19d93c0f85ef2f81d8e8eb741109e96c73dd1e82ed7e4a",
@@ -1136,7 +1140,6 @@
     "6177ba6828b541e6b5899082a51d24bd5452ddeead3c1fe68033c26a8d6caf50",
     "619c31335a95f720a7d511e88d34a3b91b41a0c21790c380ae542b2fc487dda6",
     "61bc2b47d1d56a3056ed46ad62e45b723e26217767c580b4ffca60fb11435adc",
-    "61dea7c2f9b5fef8d8aa2048fa7a35d81c0437550013791adfc94571e6119e7b",
     "64019af205e9f81c1e34b87635c6ee3c7790edce9a235f7f759981ed568cf006",
     "6592c8b3164ab1f744d636f1fd1638c86b49de1c4cc0a4f85b4295e1a629d473",
     "6596fe87b2e0daf03574fc4f71b3b915542842ea185f1cc871c1fdb0d2f1156d",
@@ -1251,7 +1254,6 @@
     "b9b4d8984ed4bbcae09e0941b5dac0b8dd265432309658e2a21d6dabbb03bcc4",
     "ba513444ba503cb3cc855439811be015901d36bb7543586b8929c74b2965ffb5",
     "ba5c03ef8cfb052e6e05ca3aed8c8edc88ae5392428e50fd3c4ab10f49f91275",
-    "bcb4579dc45f5f7fcc3155a425d8967d5b57a43c4e36a5ec2d540511d54004bd",
     "bccc26c74368369bc330caec2b5ade5d7372968b360b6ccc648ce57511ff887e",
     "bdfe13517973030f18cd942db00ee53c2489f6bd28333b976b44ae61d913cd80",
     "be946f2bc997a2716cde294a8ea9702ab6c575ce0ab001a0bdb121c6ef4cc857",
@@ -1263,7 +1265,6 @@
     "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47",
     "c8baf3dc06f0a0af4d35e6958192e6a5b3fcc7a4bb39c3d950936b19d8c3ba55",
     "c8ceb8a4a82a1b9d57a4dbf6350acc0b57faa9a9c8c9e24cce7245bfd8318ef5",
-    "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14",
     "cb9c19f42ed6e081cc992876282d9beef1e38af1894a6921d89934bd8a2d705d",
     "cbd380b3d921b7283b1c65c3a5945f8e2a5479883ad482e01d22c517a4ee8638",
     "cbe707121397e533d8025d10061d8c133e39f2e2cbbb51336dd69ed963e2cb60",
@@ -1340,7 +1341,6 @@
     "fda7c5ee9608b2831e75bd8e924028a66ff9f785f25ffb7f630999bb65a0ec69",
     "fe85c1f66f3b64d361188e4b8fde2132eb86f8242fde1b5e323a8e409c44cde3",
     "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b",
-    "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a",
     "ffaecbd34495d1d76d838f4f5b23c44bf8dc38cc1b1a493bb6923b551ba86ef6"
   ],
   "display_checked": {},
@@ -2442,6 +2442,24 @@
         "english": "Here’s how you might use the event system in your application:",
         "current": "以下是您在应用程序中使用事件系统的方法：",
         "proposed": "以下是您可以在应用程序中使用事件系统的方法："
+      }
+    ],
+    "61dea7c2f9b5fef8d8aa2048fa7a35d81c0437550013791adfc94571e6119e7b": [
+      {
+        "cache_key": "8b2d742e91e78fbdf36965bbc584ea9746c26b433a0fb56f1450d8b862bc4081",
+        "reason": "“该样品合身舒适”误译了 fits comfortably；这里指示例在 128 字节限制内有充足余量，受限于编辑字符数，无法安全修正。",
+        "status": "needs_review",
+        "english": "Keep the block small (Vulkan guarantees at least 128 bytes). This sample fits comfortably.",
+        "current": "保持块较小（Vulkan 保证至少 128 字节）。该样品合身舒适。",
+        "proposed": "保持块较小（Vulkan 保证至少 128 字节）。该示例的大小绰绰有余。"
+      },
+      {
+        "cache_key": "6cf4ccd0588bede1879872212f8040f7d40903953c27bfb6c701ff0cbb3cd229",
+        "reason": "“在顶部分层”表达生硬，“金属”也未准确表达 metallic；受限于编辑字符数，无法安全修正。",
+        "status": "needs_review",
+        "english": "Add a material override system (force roughness/metallic for entire scene) by layering a global UBO on top.",
+        "current": "通过在顶部分层全局 UBO 来添加材质覆盖系统（强制整个场景的粗糙度/金属）。",
+        "proposed": "通过叠加全局 UBO 来添加材质覆盖系统（强制整个场景采用指定的粗糙度/金属度）。"
       }
     ],
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8": [
@@ -3854,6 +3872,16 @@
         "english_terms": "Vulkan 的统一 memory model 创造了传统分离方法无法比拟的效率机会。当图形、音频和物理处理 shared memory 空间时，我们消除了昂贵的数据传输，否则会在 CPU 和 GPU 之间重复传输信息。这种共享内存架构实现了复杂的交互——物理模拟可以直接影响粒子系统，音频处理可以响应视觉效果，并且所有系统可以无缝地协同工作。"
       }
     ],
+    "bcb4579dc45f5f7fcc3155a425d8967d5b57a43c4e36a5ec2d540511d54004bd": [
+      {
+        "cache_key": "5c621237427fd3331a1f34bfb03dbe8a7b2c0efe5b6c62e52192401097b6a768",
+        "reason": "“前向+”容易与名为 Forward+ 的渲染架构混淆；此处最好保留架构名称 Forward+，但超出可编辑字符限制。",
+        "status": "needs_review",
+        "english": "Forward/Forward+ render loop integration:",
+        "current": "前向/前向+渲染循环集成：",
+        "proposed": "前向/Forward+ 渲染循环集成："
+      }
+    ],
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64": [
       {
         "cache_key": "88c014b94a0614069756b6570318b7b23f273e03d8387bfe1c757a3b51882956",
@@ -3948,6 +3976,17 @@
         "current": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAD。TLAS 已准备好用于片元着色器中的光线查询。",
         "proposed": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAS。TLAS 已准备好用于片元着色器中的光线查询。",
         "english_terms": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAD。TLAS 已准备好用于 fragment shader 中的 ray query。"
+      }
+    ],
+    "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14": [
+      {
+        "cache_key": "66dc460bb0bbdf2b29d43af9df180bedb3f131ca981462983c5811117c2cad6b",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "renderer_resources.cpp (sampler creation helpers)",
+        "current": "renderer_resources.cpp （采样器创建助手）",
+        "proposed": "renderer_resources.cpp （采样器 创建辅助函数）",
+        "english_terms": "renderer_resources.cpp （sampler 创建助手）"
       }
     ],
     "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af": [
@@ -4542,12 +4581,30 @@
         "proposed": "上一篇：平台注意事项 | 下一篇：渲染方法",
         "english_terms": "上一篇：平台注意事项 |下一步：rendering 方法"
       }
+    ],
+    "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a": [
+      {
+        "cache_key": "1d7a05714873fd69d613fc596887eb7031fa4dabb3e7290cf7a27def1fc5003c",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Main PBR pass: for each pixel, fetch the tile header and iterate only those lights.",
+        "current": "主 PBR 渲染通道：对于每个像素，获取图块标头并仅迭代这些灯光。",
+        "proposed": "主 PBR 渲染通道：对于每个像素，获取图块标头并仅遍历这些光源。"
+      },
+      {
+        "cache_key": "80f6baec296b8e865e4bf65dc59ef0eda6fc31e9cdbdd4b7e13a3b8724e30747",
+        "reason": "“超越紧凑示例”表达生硬；在字符修改限制内无法自然准确地表达 beyond a compact sample。",
+        "status": "needs_review",
+        "english": "If you want to take this beyond a compact sample:",
+        "current": "如果您想超越紧凑示例：",
+        "proposed": "如果您想在紧凑示例的基础上进一步扩展："
+      }
     ]
   },
   "eligible": 445,
-  "processed": 117,
-  "pending": 328,
-  "priority_pending": 328,
+  "processed": 122,
+  "pending": 323,
+  "priority_pending": 323,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
