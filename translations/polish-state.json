@@ -930,6 +930,7 @@
     "5117625a85c61bb2b0c345bbd7241aa098eb2653d13a40b448b991d855fd509b",
     "52d4f2178c2d73e5c94f200ff372874409c30c751fe8b06d36c4438b26adcda9",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
+    "596816c63257d8f8176f53782afeaa3d959f3436726a334edce00a4496270a03",
     "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293",
     "5d0a407592554d9347ecf442f0eeb93f130a3c67c726a3b4fe2a735e4247c357",
     "5d1f24b62e3f1abe228290319799554fe10caa9c67dc7faff056e2be64a8690c",
@@ -941,10 +942,12 @@
     "66fca29cf39fdb562ae123afe54788bf3278ed2fbc319828462633601ea70fca",
     "69f4388d308964c4c879bdd25f58736839731093834df6d2e55943ad37d4ce74",
     "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c",
+    "707a228f2f160cc8e78866eee60c6af43fc10f67e669cdb07a48e28e1f4ba57f",
     "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7",
     "71bba085a98881c7ed15bd01c5743b410e1532f613f8cc02c84492d0d6425c72",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
+    "750339f27b7c91f4adca791f27b6f061cd9b1cb26c07b2569a331e00008bfb5b",
     "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9",
     "785cbbfa9d7ccb7c956b6cf735977f166d16b9cbab1f00f68efa13b50e1b1261",
     "796ba100b1007aa3da3a7116e77d8fc36049f64f11c5430474511745177c3945",
@@ -967,6 +970,7 @@
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
+    "a6f65f9b30746ddcc560da748b6045d639855da60657cf9df449b15cfabe8372",
     "a817da6da3555a9ea13395361b09d7bc271c38ecb8a51db1163b1647d11f1863",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "aac87860514a3fb61879bc6a18e71baed1c17f9be9e42b72cb0feafe716104cf",
@@ -991,6 +995,7 @@
     "d7e6a146ebb9425a7f7e668e19718d5757ef5c47ee98be3d3b6dda0b90087ef8",
     "d89657742b56c8827134f3242c895d7059b6db4156c563c3de0c181ee229e3e7",
     "da55616df400a365b38f06dadab35063e84235d469ed25b89cc3ee5e2626baee",
+    "dbd82f5c22ceb348fa276b9aea872bec932b851ae0019d7fdeeb8faae799c05c",
     "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848",
     "e2ac3ac408b55a39d9f185d4320635a4dd5017ad6bdf597d41178a897034bf07",
     "e385ac2e0dbe765a4d412780d41213b3c7119a8bfe38ae128dcdab43e4cec067",
@@ -1120,7 +1125,6 @@
     "57f7b9686ad14e1d41a559bb4cc488224c91a7ce053e3c716b94f7f033a4906f",
     "5872ca94b38425b2cf85fa6529132d2e9a8faf15d843facb3d1823cc1ca54649",
     "5876062435b47848815fd7552bd729b2ae3b19a670a8185e79864b5f4b3ed13c",
-    "596816c63257d8f8176f53782afeaa3d959f3436726a334edce00a4496270a03",
     "5ab6957bdf2982c0c3812973c729ea3343bdd9601def9f079ddb5252c00c9bb3",
     "5b580cbbdfbb318a20ff35f0e3c7d280e76bb4b0a266a428096927975bba2fe8",
     "5c25588129cd50070f8b267a1668e7afd57fa7b9dca9878ae493df94823ec47f",
@@ -1153,13 +1157,11 @@
     "6e6902ad63b9aa39b3a74038b368282ba6abd767a1c0d32747e88723a9e9b6c1",
     "6eb62fd78635274965adb9ab71287aa7bbe121a90f148815ac26564649f30fcb",
     "706ce5cbbf0cf1b86d1f9b7d73c3c820a7aa23e62851a0a005cb9cfb91f4403f",
-    "707a228f2f160cc8e78866eee60c6af43fc10f67e669cdb07a48e28e1f4ba57f",
     "710dd74ac5d367c61bd02bc617bfbb86a44712c0a3d4a3c220f138096a6cb540",
     "71b77c63bbdba996d7fcdf48e0664df7b7acd6ff9d7ede997029a323ee48b4bf",
     "7394955c0eefb9935467e534c08cbfc7b37eed98a8481fa866f75cfa02abbe46",
     "74296590ad5e768e5ed67e2d4fde7d1b1b1b285b51a92ff255656ce358186349",
     "74b8d69c0be617f723e48c8d30740b034cc91512ab7bb93b2ccc645bd3be445b",
-    "750339f27b7c91f4adca791f27b6f061cd9b1cb26c07b2569a331e00008bfb5b",
     "7520769bb9284e9b5ff79464a95059b941e3d7e1ac9e69c6e5d89120a726657a",
     "758375008c1e5c445970eb7239a49ca5ea76d6cf05069e6bcee1f16c6aa28ac1",
     "781c00f13d10d8b5ee981169be2c943cc1a4554fa9a141b7a2a21f47af6d22c1",
@@ -1218,7 +1220,6 @@
     "a5518a7cc3867107c11bc9990ae4f226595d327db8bab22cd483cfab9864487e",
     "a5cdbc8ad4e6ec89a1411e52202353dbc241d3cd48fb9da35c8a82028424e14d",
     "a62fba85fb9e24773daea2d0688584fbeb92c5041713810d02afab8ab297fec0",
-    "a6f65f9b30746ddcc560da748b6045d639855da60657cf9df449b15cfabe8372",
     "a7201bff025dc3c03710441f707b23e235ebbaac5c4ec8dab595c451419b464c",
     "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d",
     "a7e54d83ddb5b2315d9d4f4faea95ecaccd66cf4bcdb070352c65ac13b1bc968",
@@ -1291,7 +1292,6 @@
     "d9ae7ca8ae87dab2b19f5a82c1cb132609e0e6d20bc7e570eff20be4860a7f65",
     "da0752365a73d1a7814a030f43c406fc4dd092e79366be13622f3918f3ec72c4",
     "daf97d06d8c3927d7f80d433521b7e9b428ab85276e610f9e5993cc57f160e26",
-    "dbd82f5c22ceb348fa276b9aea872bec932b851ae0019d7fdeeb8faae799c05c",
     "dbead8fa832b9488a52488221b635a7d3f350a8c14e370fcc5e663fe42fd60a5",
     "dd0ea2a78a79da147fdbdb47ef70739580cd4e98587d25a068559b89f58829c2",
     "dd856356f7107b427318b0fd1fd00e35638ee521d400542541fd2d69c3283d6b",
@@ -2323,6 +2323,25 @@
         "english_terms": "此查找由 any-hit shader 执行 - 一个小型可编程 shader，当几何体被标记为经过 alpha 测试时，它会针对每个候选命中触发。至关重要的是，光线并没有停在第一个候选者处。穿过树冠的光线可能会穿过数十个叶子三角形。每一枚都会发射 any-hit shader。每个都需要一个 texture 样本。每一个都会延迟遍历。"
       }
     ],
+    "596816c63257d8f8176f53782afeaa3d959f3436726a334edce00a4496270a03": [
+      {
+        "cache_key": "85b1790a5f1bf626457a8cbd32e7f3768bcd0348f9f17a85ac073672448251d4",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "For a bistro-style scene — a terrace with wicker chairs, leafy overhead vines, translucent café umbrellas — the frame time improvement from OMMs can be substantial enough to unlock an additional soft-shadow sample tier without regressing the frame budget. That kind of quality-for-free improvement is exactly what well-targeted GPU optimizations feel like.",
+        "current": "对于小酒馆风格的场景（配有藤椅、枝繁叶茂的头顶藤蔓、半透明咖啡馆遮阳伞的露台），OMM 的帧时间改进足以解锁额外的软阴影样本层，而不会降低帧预算。这种免费的质量改进正是有针对性的 GPU 优化的感觉。",
+        "proposed": "对于小酒馆风格的场景（配有藤椅、枝繁叶茂的头顶藤蔓、半透明咖啡馆遮阳伞的露台），OMM 带来的帧时间改善足以解锁额外的软阴影样本层，而不会降低帧预算。这种无需额外成本的质量提升正是有针对性的 GPU 优化带来的效果。"
+      },
+      {
+        "cache_key": "55974d0b85440715a8b107e7f5f531f1429825fcfbc2d8fab296c76ba34e4ef4",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The third condition is geometric complexity in the shadow path . A sparse arrangement of a few leaf triangles does not create enough any-hit shader pressure to make the OMM overhead worthwhile. A dense canopy with thousands of overlapping leaf layers, through which many rays must pass before finding a solid hit or exiting, is exactly the case OMMs are designed to address.",
+        "current": "第三个条件是阴影路径中的几何复杂性。几个叶子三角形的稀疏排列不会产生足够的任意命中着色器压力，从而使 OMM 开销值得。茂密的树冠有数千个重叠的叶子层，许多光线必须穿过它才能找到固体撞击或退出，这正是 OMM 设计要解决的情况。",
+        "proposed": "第三个条件是阴影路径中的几何复杂性。几个叶子三角形的稀疏排列不会产生足够的任意命中着色器压力，因此OMM开销不值得。茂密的树冠有数千个重叠的叶子层，许多光线必须穿过它才能找到实体命中或退出，这正是 OMM 设计要解决的情况。",
+        "english_terms": "第三个条件是阴影路径中的几何复杂性。几个叶子三角形的稀疏排列不会产生足够的 any-hit shader 压力，从而使 OMM 开销值得。茂密的树冠有数千个重叠的叶子层，许多光线必须穿过它才能找到固体撞击或退出，这正是 OMM 设计要解决的情况。"
+      }
+    ],
     "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293": [
       {
         "cache_key": "9dcf1d335de6b4f946c2556742144b0f6ed46bbb3162ba2078be146923e94d4a",
@@ -2604,6 +2623,34 @@
         "english_terms": "让我们首先概述现代 rendering 引擎中使用的常见架构模式，开始对引擎架构的探索。"
       }
     ],
+    "707a228f2f160cc8e78866eee60c6af43fc10f67e669cdb07a48e28e1f4ba57f": [
+      {
+        "cache_key": "ea5c6e272b7d8d055447ec29efbb93fedee123468f8ed382cf24daa5df451717",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Understanding the hardware is one thing; seeing how that understanding translates into code is another. This chapter walks through the engine’s Opacity Micromap implementation at a conceptual level. The full source is available in the Courses/ folder alongside this curriculum, and we will point you to specific files throughout. The goal here is to understand the shape of the implementation: what happens when, why each step is necessary, and how the pieces connect.",
+        "current": "了解硬件是一回事；看看这种理解如何转化为代码是另一回事。本章从概念层面介绍了引擎的不透明微图实现。完整的源代码可在本课程旁边的 Courses/ 文件夹中找到，我们会在后文指出具体文件。这里的目标是了解实现的结构：何时发生、为什么每个步骤是必要的，以及各个部分如何连接。",
+        "proposed": "了解硬件是一回事；看看这种理解如何转化为代码是另一回事。本章从概念层面介绍了引擎的不透明微图实现。完整源代码可在本教程附带的 Courses/ 文件夹中找到，我们会在后文指出具体文件。这里的目标是了解实现的结构：何时发生、为什么每个步骤是必要的，以及各个部分如何连接。"
+      },
+      {
+        "cache_key": "9f35e802685931a54a753a446da06be10c2cb644f704686725e2d5b238a8ca51",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Here is nearly the elegant part. After all of this infrastructure work — the analysis, the classification, the GPU build, the BLAS attachment — the shadow shader requires only a single addition, not a logical rewrite.",
+        "current": "这几乎就是优雅之处。在完成所有这些基础设施工作（分析、分类、GPU 构建、BLAS 附加）之后，阴影着色器只需要一次添加，而不是逻辑重写。",
+        "proposed": "这几乎就是优雅之处。在完成所有这些基础设施工作（分析、分类、GPU 构建、BLAS 附加）之后，阴影着色器只需添加一项内容，而不是逻辑重写。",
+        "english_terms": "这几乎就是优雅之处。在完成所有这些基础设施工作（分析、分类、GPU 构建、BLAS 附加）之后，阴影 shader 只需要一次添加，而不是逻辑重写。"
+      },
+      {
+        "cache_key": "6c11dcc39dbf02ef4020f7111e13da7971ae79b136a67e10c57b15d962157193",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "For very large scenes with many distinct mesh types, micromap memory can add up. The OpacityMicromapBuilder includes a method to query the total micromap memory footprint, which can be used to implement a budget-based policy: if micromap memory exceeds a threshold, lower-priority submeshes (those with fewer shadow-casting triangles in view) can be built at lower subdivision levels or skipped entirely. The device’s reported maxMicromapTriangles property also informs the upper bound on what can be built in a single micromap acceleration structure, and the builder respects this limit when deciding whether to split large meshes across multiple micromap objects.",
+        "current": "对于具有许多不同网格类型的非常大的场景，微贴图内存可能会增加。OpacityMicromapBuilder 包括一种查询总微贴图内存占用的方法，该方法可用于实现基于预算的策略：如果微贴图内存超过阈值，则可以在较低的细分级别构建或完全跳过优先级较低的子网格（视图中阴影投射三角形较少的子网格）。设备报告的 maxMicromapTriangles 属性还告知可以在单个微贴图加速结构中构建的内容的上限，并且构建器在决定是否跨多个微贴图对象分割大网格时会考虑此限制。",
+        "proposed": "对于具有许多不同网格类型的非常大的场景，微图内存可能会累积。OpacityMicromapBuilder 包括一种查询总微图内存占用的方法，该方法可用于实现基于预算的策略：如果微图内存超过阈值，则可以在较低的细分级别构建或完全跳过优先级较低的子网格（视图中阴影投射三角形较少的子网格）。设备报告的 maxMicromapTriangles 属性还限定了单个微图 加速结构 中可构建的微三角形数量上限，并且构建器在决定是否跨多个微图对象分割大网格时会考虑此限制。",
+        "english_terms": "对于具有许多不同网格类型的非常大的场景，微贴图内存可能会增加。OpacityMicromapBuilder 包括一种查询总微贴图内存占用的方法，该方法可用于实现基于预算的策略：如果微贴图内存超过阈值，则可以在较低的细分级别构建或完全跳过优先级较低的子网格（视图中阴影投射三角形较少的子网格）。设备报告的 maxMicromapTriangles 属性还告知可以在单个微贴图 acceleration structure 中构建的内容的上限，并且构建器在决定是否跨多个微贴图对象分割大网格时会考虑此限制。"
+      }
+    ],
     "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7": [
       {
         "cache_key": "cea3d9d85b4635278d30d28ce10b99f6e5780b8955c23864e90cb19a24180111",
@@ -2677,6 +2724,33 @@
         "english": "Because handling resized windows takes special care that we’ll look into later,\ndisable it for now with another window hint call:",
         "current": "因为处理调整大小的窗口需要特别小心，我们稍后会研究这一点，所以现在使用另一个窗口提示调用禁用它：",
         "proposed": "因为处理窗口大小调整需要特别小心，我们稍后会研究这一点，所以现在使用另一个窗口提示调用禁用它："
+      }
+    ],
+    "750339f27b7c91f4adca791f27b6f061cd9b1cb26c07b2569a331e00008bfb5b": [
+      {
+        "cache_key": "6ef8068bfcfa39a41badf5fe393b8ce4ae484a14d38f26cab78bdf2dc249770b",
+        "reason": "“过渡到下一帧的 SHADER_READ_ONLY_OPTIMAL”表达生硬，容易误读为布局属于下一帧；英文是将图像转换为该布局，以供下一帧使用。",
+        "status": "needs_review",
+        "english": "Transition the reflection image to SHADER_READ_ONLY_OPTIMAL for the next frame.",
+        "current": "将反射图像过渡到下一帧的 SHADER_READ_ONLY_OPTIMAL。",
+        "proposed": "将反射图像转换为 SHADER_READ_ONLY_OPTIMAL，供下一帧使用。",
+        "english_terms": "将反射 image 过渡到下一帧的 SHADER_READ_ONLY_OPTIMAL。"
+      },
+      {
+        "cache_key": "33774bca9de39a2a8d25302f6b39bee840f3177f4e22ad9827c333278c14d3dc",
+        "reason": "“对屏幕外颜色不透明”把 opaque 误译成“不透明”，英文标题指不透明物体渲染到离屏颜色目标；当前 max_edit_chars 不足以安全修正。",
+        "status": "needs_review",
+        "english": "Opaque to off‑screen color:",
+        "current": "对屏幕外颜色不透明：",
+        "proposed": "不透明物体渲染到离屏颜色："
+      },
+      {
+        "cache_key": "a5ab0cf800a8fe33ef9034aca5bcffd95ce834799c213a58aa35de38b5d2c796",
+        "reason": "“顶部透明”容易理解为顶部是透明的；英文指将透明物体渲染在上层，当前 max_edit_chars 不足以安全修正。",
+        "status": "needs_review",
+        "english": "Transparent on top:",
+        "current": "顶部透明：",
+        "proposed": "透明物体置于顶部："
       }
     ],
     "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9": [
@@ -3529,6 +3603,34 @@
         "english_terms": "为了有效地执行 ray tracing，我们不能只循环遍历场景中每个像素的每个三角形。相反，我们使用 acceleration structure。"
       }
     ],
+    "a6f65f9b30746ddcc560da748b6045d639855da60657cf9df449b15cfabe8372": [
+      {
+        "cache_key": "24dec7692cb6e743ac2f555df83371d433f07436bad2b6f6239f288ae46f6bf3",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Then we learned the solution in full. Opacity Micromaps pre-bake the answer to the GPU’s repeated question. They subdivide each triangle into a grid of micro-triangles and classify each one with a permanent state. That classification, stored in the acceleration structure itself, allows the fixed-function traversal hardware to resolve the vast majority of alpha-tested intersections without ever entering the programmable shader domain. The any-hit shader is demoted from ubiquitous workhorse to rare specialist, called only for the genuinely uncertain edge regions.",
+        "current": "然后我们全面了解了解决方案。不透明度微图预先烘焙 GPU 重复问题的答案。他们将每个三角形细分为微三角形网格，并用永久状态对每个三角形进行分类。该分类存储在加速结构本身中，允许固定功能遍历硬件处理绝大多数经过 alpha 测试的交叉点，而无需进入可编程着色器域。任意命中着色器从无处不在的主力降级为罕见的专家，只在真正不确定的边缘区域被调用。",
+        "proposed": "然后我们全面了解了解决方案。不透明度微图预先烘焙 GPU 重复问题的答案。它们将每个三角形细分为微三角形网格，并用固定状态对每个三角形进行分类。该分类存储在 加速结构 本身中，允许固定功能遍历硬件解析绝大多数经过 alpha 测试的相交，而无需进入可编程 着色器 域。任意命中着色器 不再是无处不在的主力，而是只在真正不确定的边缘区域才会调用的专用着色器。",
+        "english_terms": "然后我们全面了解了解决方案。不透明度微图预先烘焙 GPU 重复问题的答案。他们将每个三角形细分为微三角形网格，并用永久状态对每个三角形进行分类。该分类存储在 acceleration structure 本身中，允许固定功能遍历硬件处理绝大多数经过 alpha 测试的交叉点，而无需进入可编程 shader 域。any-hit shader 从无处不在的主力降级为罕见的专家，只在真正不确定的边缘区域被调用。"
+      },
+      {
+        "cache_key": "831bcb88387b34030fe726ed1333e7e20c09c126bc5cf3f25a1b7baffd8a3c64",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Enable and disable OMMs in the engine using the configuration flag, and use a GPU profiler — NVIDIA Nsight Graphics or AMD Radeon GPU Profiler — to capture both configurations on a foliage-heavy scene. Look at the any-hit shader invocation count, the time in the BVH traversal stage, and the warp occupancy metrics. The numbers will give you intuition that no amount of explanation can fully replace.",
+        "current": "使用配置标志启用和禁用引擎中的 OMM，并使用 GPU 分析器（NVIDIA Nsight Graphics 或 AMD Radeon GPU Profiler）在植被茂密的场景中捕获两种配置。查看任意命中的着色器调用次数、BVH 遍历阶段的时间以及线程束占用率指标。这些数字会给你直觉，任何解释都无法完全取代。",
+        "proposed": "在引擎中使用配置标志启用和禁用 OMM，并使用 GPU 分析器（NVIDIA Nsight Graphics 或 AMD Radeon GPU Profiler）在植被茂密的场景中捕获两种配置。查看任意命中着色器的调用次数、BVH 遍历阶段的时间以及线程束占用率指标。这些数字能让你形成直观认识，任何解释都无法完全取代。",
+        "english_terms": "使用配置标志启用和禁用引擎中的 OMM，并使用 GPU 分析器（NVIDIA Nsight Graphics 或 AMD Radeon GPU Profiler）在植被茂密的场景中捕获两种配置。查看任意命中的 shader 调用次数、BVH 遍历阶段的时间以及线程束占用率指标。这些数字会给你直觉，任何解释都无法完全取代。"
+      },
+      {
+        "cache_key": "8d4ba75bbf536d5042542cdb2ff541231fe2541f65d4e595ca00ad16183c9562",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The hardware is clever. Learning to think alongside it is how you become a more effective graphics engineer.",
+        "current": "硬件很巧妙。学会同时思考，才能成为更高效的图形工程师。",
+        "proposed": "硬件很巧妙。学会与硬件协同思考，才能成为更高效的图形工程师。"
+      }
+    ],
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d": [
       {
         "cache_key": "cd2e7c91ec33a4669e05bcdb19db8d06530e94048ca8aee64f2c3cc4075d3c42",
@@ -4062,6 +4164,26 @@
         "proposed": "Vulkan 加载器（或安装说明）"
       }
     ],
+    "dbd82f5c22ceb348fa276b9aea872bec932b851ae0019d7fdeeb8faae799c05c": [
+      {
+        "cache_key": "31ec1c6d2ecf346cc313a22b08ba02e8014e772c651eb7af54763c50a97ad9ac",
+        "reason": "“Streaming”在此渲染语境中指资源流式加载等，不是“流媒体”。",
+        "status": "needs_review",
+        "english": "Synchronization & Streaming",
+        "current": "同步和流媒体",
+        "proposed": "同步和流式加载",
+        "english_terms": "synchronization 和流媒体"
+      },
+      {
+        "cache_key": "1c47ad3007394077ed8d88146361c81d4f2e7c94b98746f4a915940e05f912de",
+        "reason": "“帧起搏”误译了 Frame Pacing，应表达帧呈现节奏的控制。",
+        "status": "needs_review",
+        "english": "Synchronization 2 & Frame Pacing",
+        "current": "同步 2 和帧起搏",
+        "proposed": "同步 2 和帧节奏控制",
+        "english_terms": "Synchronization 2 和帧起搏"
+      }
+    ],
     "dc0d0a54659a2df439b8ba0e87c26e6a40d5b1fac3cd3901c19fcf1478b03848": [
       {
         "cache_key": "e419be577ba1d07dee6a7b5c97efc8c4fa99bead2b02731353081581a7d73eaa",
@@ -4423,9 +4545,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 112,
-  "pending": 333,
-  "priority_pending": 333,
+  "processed": 117,
+  "pending": 328,
+  "priority_pending": 328,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
