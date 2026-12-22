@@ -52,9 +52,9 @@
   bindResize('toc', 1101, 144, 300, -1);
 
   function bindResize(name, breakpoint, min, max, direction) {
-    const panel = document.querySelector('.' + name);
     const resizer = document.getElementById(name + '-resizer');
-    if (!panel || !resizer) return;
+    const panel = resizer?.closest('aside');
+    if (!panel) return;
     const desktop = matchMedia(`(min-width: ${breakpoint}px)`);
     const storageKey = `vt-${name}-width`;
     const property = `--${name}-width`;
