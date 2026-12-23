@@ -915,6 +915,7 @@
     "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
     "298483b8aaeb4f4bb65fb9eaeead2865a7c1aacb8626cb82a25b1efc8972c97e",
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
+    "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021",
     "2cffdc24697f4a76ecc02101534437edb8be8c1b472699756b9436077785cd4d",
     "30d208d7c03306157aeb58d5d3ddcd871f51f47573599739c9ca61d909f0a5a6",
     "324641bf37939ec9dcd0ae8650f57a3e8d3f010dc8aa5e2173a0efcbc4e38947",
@@ -923,6 +924,7 @@
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "3973123169e85d3cd046b5378000f6ec4e2893ace03e646d2aaf9a9cd1b32c58",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
+    "46316733c3f31bc8c2c3c20a459e5c52e10e58e2b02ac879f91ad5af6da6d165",
     "4a311916afeda792270980e3a705331c81d7ecc8ae6c86c321b54c801235eb3e",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "4bfa6e6045ec84a9729abd35a32a283476c1b89ccc89aa3cd31bae2d8275be51",
@@ -946,10 +948,12 @@
     "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c",
     "707a228f2f160cc8e78866eee60c6af43fc10f67e669cdb07a48e28e1f4ba57f",
     "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7",
+    "710dd74ac5d367c61bd02bc617bfbb86a44712c0a3d4a3c220f138096a6cb540",
     "71bba085a98881c7ed15bd01c5743b410e1532f613f8cc02c84492d0d6425c72",
     "72080ba9953f42b49e8f79c23fb0dc6f8bcfa5ac575ec94368ffdd6089042905",
     "74a17f09348f38d9258b5056ed6ce709a9ff10b18ea4939a63167012d64a499a",
     "750339f27b7c91f4adca791f27b6f061cd9b1cb26c07b2569a331e00008bfb5b",
+    "758375008c1e5c445970eb7239a49ca5ea76d6cf05069e6bcee1f16c6aa28ac1",
     "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9",
     "785cbbfa9d7ccb7c956b6cf735977f166d16b9cbab1f00f68efa13b50e1b1261",
     "796ba100b1007aa3da3a7116e77d8fc36049f64f11c5430474511745177c3945",
@@ -989,6 +993,7 @@
     "c1ed23ee96b145e1bec897059a204f1d64e48cac8d488015a9ff5ec9a81f8841",
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
+    "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47",
     "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14",
     "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af",
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
@@ -1071,7 +1076,6 @@
     "27bd7750523ec22c78f682bed631a33f4d1651d60095b9e678737c3c197250ef",
     "2aba2149a3f826267ab7fa0b932a5f612b55c196352879ea3a9cfb94f896e151",
     "2baac01f0264451fdb23de9fa38876571cae4b24e2162100f47608d4d5f8d3d3",
-    "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021",
     "2cf0e2685895ede27852152956e475f7cbd7db3c6f4139714c1516104aef2a5a",
     "2ddd48603c3a73b6651bda50ad9a82e4941ecdb28a0ebfa02991b16f29beba8d",
     "2e5e03d742f0994cb0a0ee3a12333e4b9f5b7110aef6ec2b90c3fa3e97f6b9dd",
@@ -1105,7 +1109,6 @@
     "44f99e3eb5d718ee7d45d69065a5db5f24e236f1b43f96fd2e092a42e6ef319f",
     "454320d4a21920bc14e30a2434e6875c6653809f04b5cae7d61a7766fde7f857",
     "45d340c990934560c1cef3ce016e55fd79d04fd164e37fa70cecaa0a85a48031",
-    "46316733c3f31bc8c2c3c20a459e5c52e10e58e2b02ac879f91ad5af6da6d165",
     "47640d3c575137d74069d15fc83cc661cb1b8a3e1afe2c7904f4c46eaabf629b",
     "489f39ce5eaffc142488f791b973667fee7edb8c8263f1bc0f8f605ca4e599bd",
     "49e461167f9a292637de8a004fc37479090d7b48b43528dae8cb2fcc44a11ea9",
@@ -1160,13 +1163,11 @@
     "6e6902ad63b9aa39b3a74038b368282ba6abd767a1c0d32747e88723a9e9b6c1",
     "6eb62fd78635274965adb9ab71287aa7bbe121a90f148815ac26564649f30fcb",
     "706ce5cbbf0cf1b86d1f9b7d73c3c820a7aa23e62851a0a005cb9cfb91f4403f",
-    "710dd74ac5d367c61bd02bc617bfbb86a44712c0a3d4a3c220f138096a6cb540",
     "71b77c63bbdba996d7fcdf48e0664df7b7acd6ff9d7ede997029a323ee48b4bf",
     "7394955c0eefb9935467e534c08cbfc7b37eed98a8481fa866f75cfa02abbe46",
     "74296590ad5e768e5ed67e2d4fde7d1b1b1b285b51a92ff255656ce358186349",
     "74b8d69c0be617f723e48c8d30740b034cc91512ab7bb93b2ccc645bd3be445b",
     "7520769bb9284e9b5ff79464a95059b941e3d7e1ac9e69c6e5d89120a726657a",
-    "758375008c1e5c445970eb7239a49ca5ea76d6cf05069e6bcee1f16c6aa28ac1",
     "781c00f13d10d8b5ee981169be2c943cc1a4554fa9a141b7a2a21f47af6d22c1",
     "78da99f34ebac46bea5b13dd8a41c85cb0371f205316462f1d1c5ef5a6e4e76b",
     "7979f0ab7c8d0f1b473f9c57b1435ccfe4e3dad749aecf56cfcbd529fb8dfd93",
@@ -1262,7 +1263,6 @@
     "c2c633f0c303e78818c8a037de6d738a8352ab1e9e7c6c8523f77911364d9c2d",
     "c2e865bb6155add16ab76605b12d116b5bd8c7833e73b6eb01ef63e4f12c145b",
     "c4a8739e850ef8dab1196ccf8197e93e6555243562907ddc5863d81fb59a1fbf",
-    "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47",
     "c8baf3dc06f0a0af4d35e6958192e6a5b3fcc7a4bb39c3d950936b19d8c3ba55",
     "c8ceb8a4a82a1b9d57a4dbf6350acc0b57faa9a9c8c9e24cce7245bfd8318ef5",
     "cb9c19f42ed6e081cc992876282d9beef1e38af1894a6921d89934bd8a2d705d",
@@ -1915,6 +1915,51 @@
         "english_terms": "subresourceRange 字段描述了 image 的用途以及应该访问 image 的哪一部分。我们的 image 将用作颜色目标，无需任何 mipmap 级别或多层。注意：您可以列出 subresourceRange 的所有元素，如上面的代码片段中所示，也可以使用指定初始化器来初始化那些与默认值不同的成员，如下所示："
       }
     ],
+    "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021": [
+      {
+        "cache_key": "b7481c6b560b139b82ec515a47a4765e9f400e373a3d723e3565070c61b923a7",
+        "reason": "原译句式不通，且“具有清晰、最小的范围”没有准确表达上传路径使用该 API 并采用明确且最小同步范围的意思。",
+        "status": "needs_review",
+        "english": "Uploads path uses vkCmdPipelineBarrier2 with clear, minimal scopes:",
+        "current": "上传路径使用 vkCmdPipelineBarrier2 具有清晰、最小的范围：",
+        "proposed": "上传路径使用 vkCmdPipelineBarrier2，并设置明确且最小的同步范围："
+      },
+      {
+        "cache_key": "fbdecd32500a0fe67edee1215c0e3feaf24e048d8a55b163e2621984fb7fd425",
+        "reason": "“系列”未准确表达 Vulkan 队列族，且该术语在条件和括号说明中都出现；在字符限制内无法同时修正。",
+        "status": "needs_review",
+        "english": "Ownership transfers only if the transfer and graphics queues use different families (most desktop drivers share families).",
+        "current": "仅当传输队列和图形队列使用不同系列（大多数桌面驱动程序共享系列）时，所有权才会转移。",
+        "proposed": "仅当传输队列和图形队列使用不同的队列族（大多数桌面驱动程序共用队列族）时，所有权才会转移。",
+        "english_terms": "仅当传输队列和 graphics queue 使用不同系列（大多数桌面驱动程序共享系列）时，所有权才会转移。"
+      },
+      {
+        "cache_key": "0bd29a82ae906b3cbb2c80b271fbc898116fa191fe13db94e2381d649fd51910",
+        "reason": "“按文件路径排队”容易理解为根据路径排队；原文指作业入队时附带文件路径，当前字符限制不够修正。",
+        "status": "needs_review",
+        "english": "Job enqueued with a file path.",
+        "current": "作业已按文件路径排队。",
+        "proposed": "已将带有文件路径的作业加入队列。"
+      },
+      {
+        "cache_key": "0e3403c211290da07811aa01c118f5ab9b093a032ccacdb996749f974d1638cb",
+        "reason": "“信号时间线”表达不自然，未清楚表达向时间线发出信号；当前字符限制不够修正。",
+        "status": "needs_review",
+        "english": "Submit to transfer queue; signal timeline.",
+        "current": "提交到传输队列；信号时间线。",
+        "proposed": "提交到传输队列，并发出时间线信号。",
+        "english_terms": "提交到 transfer queue；信号时间线。"
+      },
+      {
+        "cache_key": "628f7ac5ac49e9ba4dc2ca19d8cd5682e983733b63f00843a2d1712e975d3663",
+        "reason": "“保存在安全点”像是保存更新，而非在安全时机执行更新；“集”也没有明确指描述符集，修正两处超出字符限制。",
+        "status": "needs_review",
+        "english": "Keep descriptor updates at the safe point. Avoid updating in‑use sets.",
+        "current": "将描述符更新保存在安全点。避免更新正在使用的集。",
+        "proposed": "在安全时机更新描述符。避免更新仍在使用的描述符集。",
+        "english_terms": "将 descriptor 更新保存在安全点。避免更新正在使用的集。"
+      }
+    ],
     "2cffdc24697f4a76ecc02101534437edb8be8c1b472699756b9436077785cd4d": [
       {
         "cache_key": "08d88cbec03eb6ecba8510d3422e36d89c4744433a8956a7f301aec9d47c288a",
@@ -2102,6 +2147,68 @@
         "current": "vk::CommandBufferUsageFlagBits::eRenderPassContinue：这是一个辅助 命令缓冲区，将完全位于单个渲染通道内。",
         "proposed": "vk::CommandBufferUsageFlagBits::eRenderPassContinue：这是一个辅助命令缓冲区，将完全位于单个渲染通道内。",
         "english_terms": "vk::CommandBufferUsageFlagBits::eRenderPassContinue：这是一个 secondary command buffer，将完全位于单个 render pass 内。"
+      }
+    ],
+    "46316733c3f31bc8c2c3c20a459e5c52e10e58e2b02ac879f91ad5af6da6d165": [
+      {
+        "cache_key": "9770837258060130956acc4d5034a30fbc85f8a590e9b09331951a5728deba0a",
+        "reason": "“最大程度的聪明”表达生硬，超出允许的局部修改范围。",
+        "status": "needs_review",
+        "english": "The goal here isn’t “maximum cleverness.” It’s predictable ordering:",
+        "current": "这里的目标不是“最大程度的聪明”。这是可预测的顺序：",
+        "proposed": "这里的目标不是追求极致巧妙，而是确保顺序可预测："
+      },
+      {
+        "cache_key": "e034ae685996fb7a14e96536eb4dfd79a6ddb1b9de58e2113b5947438d705a17",
+        "reason": "“GPU 已处理完每帧资源”未明确表达 GPU 已经用完这些资源。",
+        "status": "needs_review",
+        "english": "the CPU only mutates per-frame resources when it knows the GPU is done with them",
+        "current": "CPU 仅在知道 GPU 已处理完每帧资源时才会修改它们",
+        "proposed": "CPU 只有在确认 GPU 已不再使用每帧资源后，才会修改这些资源。"
+      },
+      {
+        "cache_key": "837dd6a376a9ef2b50e74586b8af58a8faa67918740ea72d243163b725c65a06",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The moving parts",
+        "current": "  运动部件",
+        "proposed": "  组成部分"
+      },
+      {
+        "cache_key": "5208698516b08cacdc711e123df3320c7f6d38db8fc232c25ae5fe815b966797",
+        "reason": "“批量纹理上传信号增加值”语义不通，需明确表示上传批次会发出递增的信号值。",
+        "status": "needs_review",
+        "english": "Timeline semaphore on the transfer queue — batches of texture uploads signal increasing values.",
+        "current": "传输队列上的时间线信号量 — 批量纹理上传信号增加值。",
+        "proposed": "传输队列上的时间线信号量——纹理上传批次会发出递增的值。",
+        "english_terms": "transfer queue 上的 timeline semaphore — 批量 texture 上传信号增加值。"
+      },
+      {
+        "cache_key": "1ee5e74764564f3081f5f7bccf438865acfa7f4f413c7cd83684a1b7b6d1f4f9",
+        "reason": "原译可能表示转换到活动动态渲染块之外，未清楚表达转换操作发生在这些块之外。",
+        "status": "needs_review",
+        "english": "Attachment images transition outside active dynamic rendering blocks using vkCmdPipelineBarrier2 .",
+        "current": "附件图像使用 vkCmdPipelineBarrier2 转换到活动动态渲染块之外。",
+        "proposed": "附件图像在活动动态渲染块之外使用 vkCmdPipelineBarrier2 进行转换。",
+        "english_terms": "attachment image 使用 vkCmdPipelineBarrier2 转换到活动 dynamic rendering 块之外。"
+      },
+      {
+        "cache_key": "eb55fb8b996ae155ec072b2a0978099eb1cb19b67e96deee5ea7a6fd154bd771",
+        "reason": "原译未明确表达交换链图像状态转换的目标状态及其先后条件。",
+        "status": "needs_review",
+        "english": "Swapchain transitions: to COLOR_ATTACHMENT_OPTIMAL before composite/transparent, to PRESENT_SRC_KHR after ending the last rendering pass.",
+        "current": "交换链过渡：在复合/透明之前到 COLOR_ATTACHMENT_OPTIMAL，在结束最后一个渲染通道之后到 PRESENT_SRC_KHR。",
+        "proposed": "交换链状态转换：在复合/透明阶段之前转换为 COLOR_ATTACHMENT_OPTIMAL，并在最后一个渲染通道结束后转换为 PRESENT_SRC_KHR。",
+        "english_terms": "swapchain 过渡：在复合/透明之前到 COLOR_ATTACHMENT_OPTIMAL，在结束最后一个 rendering 通道之后到 PRESENT_SRC_KHR。"
+      },
+      {
+        "cache_key": "762256c8f30a51563b52c42328ace5c62bd279384263fa12ed329237b15f7bf2",
+        "reason": "译文说在 CPU 下一次处理“该帧”时等待，英文指在下一帧 CPU 工作开始时等待。",
+        "status": "needs_review",
+        "english": "Frame fences — each frame‑in‑flight has a fence we wait on at the start of the next frame’s CPU work.",
+        "current": "帧栅栏：每个在途帧都有一个栅栏，在 CPU 下一次开始处理该帧时等待它。",
+        "proposed": "帧栅栏：每个在途帧都有一个栅栏，我们会在下一帧的 CPU 工作开始时等待该栅栏。",
+        "english_terms": "帧 fence：每个在途帧都有一个 fence，在 CPU 下一次开始处理该帧时等待它。"
       }
     ],
     "4a311916afeda792270980e3a705331c81d7ecc8ae6c86c321b54c801235eb3e": [
@@ -2687,6 +2794,26 @@
         "current": "光线查询与光线追踪 管道：请注意我们如何直接在片元着色器中添加光线追踪效果（阴影）。我们不需要单独的光线生成 着色器或任何新的管线。这就是光线查询（也称为内联光线追踪）的强大功能：我们将光线遍历集成到现有的渲染管线中。这可以保持着色器逻辑统一，并避免额外的 GPU 着色器启动。在许多移动 GPU 上，这种方法不仅更方便而且是必要的：如前所述，当前的移动设备大多支持光线查询而不是完整的光线管线，并且它们在片元着色器中高效地运行光线查询。这是我们在本实验室中关注光线查询的一个关键原因。",
         "proposed": "光线查询与光线追踪管线：请注意我们如何直接在片元着色器中添加光线追踪效果（阴影）。我们不需要单独的光线生成着色器或任何新的管线。这就是光线查询（也称为内联光线追踪）的强大功能：我们将光线遍历集成到现有的渲染管线中。这可以保持着色器逻辑统一，并避免额外的 GPU 着色器启动。在许多移动 GPU 上，这种方法不仅更方便而且是必要的：如前所述，当前的移动设备大多支持光线查询而不是完整的光线管线，并且它们在片元着色器中高效地运行光线查询。这是我们在本实验室中关注光线查询的一个关键原因。",
         "english_terms": "ray query 与 ray tracing pipeline：请注意我们如何直接在 fragment shader 中添加 ray tracing 效果（阴影）。我们不需要单独的 ray generation shader 或任何新的 pipeline。这就是 ray query（也称为内联 ray tracing）的强大功能：我们将光线遍历集成到现有的 rendering pipeline 中。这可以保持 shader 逻辑统一，并避免额外的 GPU shader 启动。在许多移动 GPU 上，这种方法不仅更方便而且是必要的：如前所述，当前的移动设备大多支持 ray query 而不是完整的光线 pipeline，并且它们在 fragment shader 中高效地运行 ray query。这是我们在本实验室中关注 ray query 的一个关键原因。"
+      }
+    ],
+    "710dd74ac5d367c61bd02bc617bfbb86a44712c0a3d4a3c220f138096a6cb540": [
+      {
+        "cache_key": "794f013a0236691c198971786844c9b92c6f23dcd43613d4716663887975cbc8",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Texture and sampler creation:",
+        "current": "纹理和采样器创建：",
+        "proposed": "纹理和采样器的创建：",
+        "english_terms": "texture 和 sampler 创建："
+      },
+      {
+        "cache_key": "ee0879fd40c14be62f1dd7eca60618da9910007f60f99fd218a41525275120b0",
+        "reason": "“nearest”指用于像素艺术标牌的最近点过滤方式，并非“最接近的标牌”；现有译文误解了示例含义，无法在编辑字符数限制内安全修正。",
+        "status": "needs_review",
+        "english": "Add per-material sampler selection (e.g., nearest for pixel art signage).",
+        "current": "添加每种材质采样器选择（例如，最接近的像素艺术标牌）。",
+        "proposed": "为每种材质添加采样器选择（例如，为像素艺术标牌使用最近点过滤）。",
+        "english_terms": "添加每种材质 sampler 选择（例如，最接近的像素艺术标牌）。"
       }
     ],
     "71bba085a98881c7ed15bd01c5743b410e1532f613f8cc02c84492d0d6425c72": [
@@ -3978,6 +4105,35 @@
         "english_terms": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAD。TLAS 已准备好用于 fragment shader 中的 ray query。"
       }
     ],
+    "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47": [
+      {
+        "cache_key": "b830110fd10e92f1b802ada47545cc231121f08505f861b8a68c1a24eddde04c",
+        "reason": "句子语序不通顺，且未明确译出 handles（句柄）。",
+        "status": "needs_review",
+        "english": "never caching stale Vulkan image/sampler handles across async streaming",
+        "current": "从不缓存过时的 Vulkan 图像/采样器跨异步流处理",
+        "proposed": "异步流式传输期间，绝不缓存过时的 Vulkan 图像/采样器句柄。",
+        "english_terms": "从不缓存过时的 Vulkan image/sampler 跨异步流处理"
+      },
+      {
+        "cache_key": "a00ca7a7d068720f63ce561a6ea6f8cf8a4c6a4c42e044b67b4a6a0bdd659033",
+        "reason": "“流安全”搭配不自然，未清楚表达 streaming-safe 的含义。",
+        "status": "needs_review",
+        "english": "Streaming-safe Ray Query texture table rebuild:",
+        "current": "流安全光线查询 纹理表重建：",
+        "proposed": "流式传输安全的光线查询纹理表重建：",
+        "english_terms": "流安全 ray query texture 表重建："
+      },
+      {
+        "cache_key": "f581196f95da2bf5523ae90093a209799bc95a0cdea9970ac2b7f691d7ef85bc",
+        "reason": "“当设备支持对于您的目标来说足够好时”语序生硬，建议重译条件。",
+        "status": "needs_review",
+        "english": "Move to variable descriptor counts for texture tables (when device support is good enough for your targets).",
+        "current": "转向纹理表的变量描述符计数（当设备支持对于您的目标来说足够好时）。",
+        "proposed": "改用可变描述符数量的纹理表（当设备支持足以满足目标需求时）。",
+        "english_terms": "转向 texture 表的变量 descriptor 计数（当设备支持对于您的目标来说足够好时）。"
+      }
+    ],
     "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14": [
       {
         "cache_key": "66dc460bb0bbdf2b29d43af9df180bedb3f131ca981462983c5811117c2cad6b",
@@ -4602,9 +4758,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 122,
-  "pending": 323,
-  "priority_pending": 323,
+  "processed": 127,
+  "pending": 318,
+  "priority_pending": 318,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
