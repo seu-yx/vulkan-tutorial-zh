@@ -930,7 +930,9 @@
     "4bfa6e6045ec84a9729abd35a32a283476c1b89ccc89aa3cd31bae2d8275be51",
     "4dfb09bedcb6602a612668d1d86c006563fa3eaef39012099eb9d442b93833b5",
     "4e4725c41f3cc51697f5d9817dc6daaa6b2b5a91123482d2457d47fe68d21532",
+    "50f56965948d61e48c0644d6cb5f58c96c94ae5356b532fec744a9136ba8262a",
     "5117625a85c61bb2b0c345bbd7241aa098eb2653d13a40b448b991d855fd509b",
+    "5237333959a8fd495c060e5b0efaacfc0e99e9022eb820cce6ad9224392caf5d",
     "52d4f2178c2d73e5c94f200ff372874409c30c751fe8b06d36c4438b26adcda9",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "596816c63257d8f8176f53782afeaa3d959f3436726a334edce00a4496270a03",
@@ -974,7 +976,9 @@
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a2fd3a279ab0b2898cddcbe708b4e46d6af3a56e09a36918ad8ac2b0d9f97af9",
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
+    "a4a5b00df1d5f842bd25dde706fa1d5296e0bcd23a02c4d23bf42f61ca3434b7",
     "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
+    "a62fba85fb9e24773daea2d0688584fbeb92c5041713810d02afab8ab297fec0",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
     "a6f65f9b30746ddcc560da748b6045d639855da60657cf9df449b15cfabe8372",
     "a817da6da3555a9ea13395361b09d7bc271c38ecb8a51db1163b1647d11f1863",
@@ -998,6 +1002,7 @@
     "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af",
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
     "d1ca7e02b19d10b3f9dda627171ccdce471329d78be3d091eac65ee4d5be70be",
+    "d2a7d535433a9a6bdd0e508205e3cd4c3f5d563873405d0dd232d83b04a604e7",
     "d3d7fed2a73907e8b4cca61e808dd15ce9618bab07a602b723a58bf71f798c24",
     "d3ed58a0a6e2cc29deffed69b7f92e39a2d24d51b78bd7f785a149c9d7885ccc",
     "d60d42d2f042fd894f25bb72253a73aa236f63d477ef9805b72460aa6e5fd72f",
@@ -1119,9 +1124,7 @@
     "4efe042a20340d13d481f0afe831398862ee2c669899f4d1077915189da72b06",
     "4fea18e07278b0b9576daafb5bc37af19440be4da7de24d804cd393f3b730a50",
     "5092470f304ee0084c4d6d4939137aa8ddcd2900e99aead1df3a680c75b6b49c",
-    "50f56965948d61e48c0644d6cb5f58c96c94ae5356b532fec744a9136ba8262a",
     "5107049df7fa024de2cfe7eb413e0467f1fafa61dc068f21994db0e4e03f22e1",
-    "5237333959a8fd495c060e5b0efaacfc0e99e9022eb820cce6ad9224392caf5d",
     "523a99c20b5aad7b5932c638ef5da87a8f15698fca3c1a8f8206bb2d158f60e9",
     "52a23a655dcc5cd5148cf1f346f311179d5726a58f20931f1210e3e5a4f0895f",
     "52db9d047d007d70c6bedc6147fb491973107268be1bcd0b091e9760a6805a53",
@@ -1220,10 +1223,8 @@
     "a41f025bb19cdc9094649a337b011f2c89c617e2870165cd1af4daa68be2c604",
     "a43e35c8c2523e57025d6c74b099cf31b792f4c2d35632eed502e0918fcb228c",
     "a4685fc8595464d5efbf99805c1e35b215f1a25b7c5a2e757f320614927b10ee",
-    "a4a5b00df1d5f842bd25dde706fa1d5296e0bcd23a02c4d23bf42f61ca3434b7",
     "a5518a7cc3867107c11bc9990ae4f226595d327db8bab22cd483cfab9864487e",
     "a5cdbc8ad4e6ec89a1411e52202353dbc241d3cd48fb9da35c8a82028424e14d",
-    "a62fba85fb9e24773daea2d0688584fbeb92c5041713810d02afab8ab297fec0",
     "a7201bff025dc3c03710441f707b23e235ebbaac5c4ec8dab595c451419b464c",
     "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d",
     "a7e54d83ddb5b2315d9d4f4faea95ecaccd66cf4bcdb070352c65ac13b1bc968",
@@ -1277,7 +1278,6 @@
     "d12fdb0ee95232b9ef0a089d328337e4b5d56f63b25e58ef037b956e85db714c",
     "d1527f7fafcc2bb324b37d680e6acd277fce30177b764aeebb82dfe0481cbef9",
     "d2007a2a73605eeb2abaf43a66f9632bbfb10708f7f398180be5ef97a2b4d927",
-    "d2a7d535433a9a6bdd0e508205e3cd4c3f5d563873405d0dd232d83b04a604e7",
     "d334b32eb684db02265603a584a85d189b73b567581b54bb32360abd75917d2f",
     "d4061b17c49ff44d01af294321cf11097c93dc8c196e206a8cf1ccb8fbb7c3c5",
     "d44f5ce51f5bc66facf08a41358547ec4781e735b46dc15677385d8b8450a6da",
@@ -2333,6 +2333,48 @@
         "english_terms": "vertex 和  index buffer"
       }
     ],
+    "50f56965948d61e48c0644d6cb5f58c96c94ae5356b532fec744a9136ba8262a": [
+      {
+        "cache_key": "bc5a2aa896ef17653f974508941e02f736e7af5b4b30bd495828c3f85fe69c12",
+        "reason": "原译“由动画组成的基础”颠倒了“基础变换与动画变换合成”的关系。",
+        "status": "needs_review",
+        "english": "Final transform : Base composed with Animation",
+        "current": "最终变换：由动画组成的基础",
+        "proposed": "最终变换：基础变换与动画变换合成的结果"
+      },
+      {
+        "cache_key": "12c844c159aeff9358701c0de6351dce65e7bfc5013c495964b60687b1ed09da",
+        "reason": "原译“使用基本变换编写动画”未表达 Compose（合成）动画与基础变换的含义。",
+        "status": "needs_review",
+        "english": "3. Playback: Compose animation with base transforms",
+        "current": "3。播放：使用基本变换编写动画",
+        "proposed": "播放：将动画与基础变换合成"
+      },
+      {
+        "cache_key": "909ef4a0f9df911303da15f6ab2a0ceb7ce13e63094797d55d4b25a3e0dfc7de",
+        "reason": "原译“添加/多个动画增量”中“多个”为明显排版或术语错误，应表示加或乘。",
+        "status": "needs_review",
+        "english": "Compose transforms : Add/multiply animation deltas with base transforms",
+        "current": " 组合变换 ：使用基本变换添加/多个动画增量",
+        "proposed": "组合变换：将动画增量与基础变换相加或相乘"
+      },
+      {
+        "cache_key": "1e0faf0a2ed15d5d6356a22e20839e764c2f2186dd7dbcfb5586489340cd9622",
+        "reason": "原译“不同的变换属性组成不同”是句意不完整的直译，未说明合成方式不同。",
+        "status": "needs_review",
+        "english": "Different transform properties compose differently:",
+        "current": "不同的变换属性组成不同：",
+        "proposed": "不同的变换属性采用不同的合成方式："
+      },
+      {
+        "cache_key": "14144cf9165ba524e78029882c952271ec12f4146108bf8e63e1bb6e1295c0b6",
+        "reason": "原译“双 X 轴”不够准确，未清楚说明缩放时 X轴分量加倍。",
+        "status": "needs_review",
+        "english": "Animation scale of (1, 1, 1) means \"no change\", (2, 1, 1) means \"double X axis\".",
+        "current": "动画比例 (1, 1, 1) 表示“无变化”，(2, 1, 1) 表示“双 X 轴”。",
+        "proposed": "动画缩放 (⟦0⟧, ⟦1⟧, ⟦2⟧) 表示“无变化”，(⟦3⟧, ⟦4⟧, ⟦5⟧) 表示“X轴缩放两倍”。"
+      }
+    ],
     "5117625a85c61bb2b0c345bbd7241aa098eb2653d13a40b448b991d855fd509b": [
       {
         "cache_key": "94b4735e7156a28fb623965a418e0fd5181a77c637900c2793957c9e0704aa74",
@@ -2391,6 +2433,25 @@
         "english": "Procedural Animation : Generating animations that respond to dynamic conditions",
         "current": "过程动画：生成响应动态条件的动画",
         "proposed": "程序动画：生成响应动态条件的动画"
+      }
+    ],
+    "5237333959a8fd495c060e5b0efaacfc0e99e9022eb820cce6ad9224392caf5d": [
+      {
+        "cache_key": "7aa688ba6ac3d6eba2e6229512ad2b8e7130cf4c7700f49638f24b1f76584487",
+        "reason": "“约束力”误译了 Binding；受 max_edit_chars 限制，无法安全改成“绑定”。",
+        "status": "needs_review",
+        "english": "Binding 1: the TLAS",
+        "current": "约束力1：TLAS",
+        "proposed": "绑定 1：TLAS"
+      },
+      {
+        "cache_key": "58bad1cd1cf92f3cbb5beeec415cdcadf57933bb6ad0fbaff97e9a6206c763fd",
+        "reason": "“current”未译，导致“current纹理句柄”在中文中不自然；该词处于受保护占位符中，无法在编辑中替换。",
+        "status": "needs_review",
+        "english": "The renderer refreshes the table using the current texture handles.",
+        "current": "渲染器使用 current纹理句柄刷新表。",
+        "proposed": "渲染器使用当前纹理句柄刷新表。",
+        "english_terms": "渲染器使用 current texture 句柄刷新表。"
       }
     ],
     "52d4f2178c2d73e5c94f200ff372874409c30c751fe8b06d36c4438b26adcda9": [
@@ -3687,6 +3748,151 @@
         "proposed": "由于我们的功能链中的所有结构都已连接（这要归功于 vk::StructureChain），Vulkan 将能够通过沿着 pNext 指针链发现我们想要启用的所有功能。"
       }
     ],
+    "a4a5b00df1d5f842bd25dde706fa1d5296e0bcd23a02c4d23bf42f61ca3434b7": [
+      {
+        "cache_key": "c1617f18dc19d7e690475ef6850bd8fc567562acfd4b7a84de4630d4ce0f409b",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Scenes where you need stable, high‑quality reflections without heavy noise or temporal instability.",
+        "current": "您需要稳定、高质量反射而没有严重噪音或时间不稳定的场景。",
+        "proposed": "需要稳定、高质量反射，且没有严重噪声或时间不稳定问题的场景。"
+      },
+      {
+        "cache_key": "6c3974ed2ea42eae4c4829fae4197241788ece355d097e281d1fd8ccf824eb4a",
+        "reason": "English 的 one small blend 指一次混合操作，不是一个混合通道。",
+        "status": "needs_review",
+        "english": "We add one small pass and one small blend in the main pass:",
+        "current": "我们在主通道中添加一个小通道和一个小混合通道：",
+        "proposed": "我们在主通道中添加一个小通道和一次简单的混合操作："
+      },
+      {
+        "cache_key": "54dfb2cb6c46d413e6b134ccb7b5a2ed0bdd25f97c17bea04867b02c374dd839",
+        "reason": "“通行证”误译了渲染 pass，应为渲染通道。",
+        "status": "needs_review",
+        "english": "Mirror pass (off‑screen)",
+        "current": "镜像通行证（屏幕外）",
+        "proposed": "镜像通道（屏幕外）"
+      },
+      {
+        "cache_key": "7544e5cbfe8a3dc06085f2b76797fd05eec6331251a24eced68cd2d2e6a9ce58",
+        "reason": "原译容易理解成“不透明场景”被禁用面剔除；英文是渲染时禁用或调整面剔除。",
+        "status": "needs_review",
+        "english": "Render the opaque scene with face culling disabled (or adjusted) into a reflection color+depth target.",
+        "current": "将禁用（或调整）面剔除的不透明场景渲染为反射颜色+深度目标。",
+        "proposed": "在禁用（或调整）面剔除的情况下，将不透明场景渲染到反射颜色+深度目标。"
+      },
+      {
+        "cache_key": "643ba6f01edb7169a90a12e1deedf9a820dbd5bbd19c45a78541e1e1c784199f",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Synchronize the reflection image for sampling in the next pass.",
+        "current": "同步反射图像以便在下一次采样中进行采样。",
+        "proposed": "同步反射图像，以便在下一通道中采样。",
+        "english_terms": "同步反射 image 以便在下一次采样中进行采样。"
+      },
+      {
+        "cache_key": "9cc1a4f014e31556f87e868e8b985a03ef94257b1a96a13afe0f66b68b5b2814",
+        "reason": "原译把 DEPTH_ATTACHMENT_OPTIMAL 误作深度对象的限定语；英文要求对深度图像执行相同的布局转换，目标布局为 DEPTH_ATTACHMENT_OPTIMAL。",
+        "status": "needs_review",
+        "english": "Before rendering: transition the reflection color image from SHADER_READ_ONLY_OPTIMAL to COLOR_ATTACHMENT_OPTIMAL using Synchronization 2 ( vkCmdPipelineBarrier2 ). Do the same for depth to DEPTH_ATTACHMENT_OPTIMAL .",
+        "current": "渲染之前：使用同步 2 (vkCmdPipelineBarrier2) 将反射彩色图像从 SHADER_READ_ONLY_OPTIMAL 过渡到 COLOR_ATTACHMENT_OPTIMAL。对 DEPTH_ATTACHMENT_OPTIMAL 的深度执行相同的操作。",
+        "proposed": "渲染之前：使用同步 2 (vkCmdPipelineBarrier2) 将反射颜色图像从 SHADER_READ_ONLY_OPTIMAL 过渡到 COLOR_ATTACHMENT_OPTIMAL。对深度执行相同操作，并将其过渡到 DEPTH_ATTACHMENT_OPTIMAL。",
+        "english_terms": "rendering 之前：使用 Synchronization 2 (vkCmdPipelineBarrier2) 将反射彩色 image 从 SHADER_READ_ONLY_OPTIMAL 过渡到 COLOR_ATTACHMENT_OPTIMAL。对 DEPTH_ATTACHMENT_OPTIMAL 的深度执行相同的操作。"
+      },
+      {
+        "cache_key": "cdb82d12212e2ee791ea0304755b69df853c6f798690952972bc76d49284cffb",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Main pass:",
+        "current": "主要通行证：",
+        "proposed": "主通道："
+      },
+      {
+        "cache_key": "b52843744e5805ddd844e58305a46e4198e66cace4182a7a6f61663559f4b0e2",
+        "reason": "英文表示反射随粗糙度增加而减弱；原译变成了降低粗糙度。",
+        "status": "needs_review",
+        "english": "Use Fresnel (stronger at grazing angles) and reduce with roughness.",
+        "current": "使用菲涅耳（在掠射角处更强）并减少粗糙度。",
+        "proposed": "使用菲涅耳项（掠射角处反射更强），并随粗糙度增加而减弱反射。"
+      },
+      {
+        "cache_key": "303f97fb40fe51c26ebb6a7d580b4dc4df1059a199ab961dc0833f7a74d7ad6d",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Synchronization and barriers (what matters)",
+        "current": "同步和障碍（重要的是）",
+        "proposed": "同步和屏障（重要的是）",
+        "english_terms": "synchronization 和障碍（重要的是）"
+      },
+      {
+        "cache_key": "06f97cc16242436b9789d290e975858eea0afba042ef6c3b02bd9faa943866c3",
+        "reason": "原译没有表达镜像通道前后各自的布局转换方向和时序。",
+        "status": "needs_review",
+        "english": "Reflection color: SHADER_READ_ONLY_OPTIMAL → COLOR_ATTACHMENT_OPTIMAL before mirror pass; back to SHADER_READ_ONLY_OPTIMAL after.",
+        "current": "反射颜色：镜面通过前的SHADER_READ_ONLY_OPTIMAL → COLOR_ATTACHMENT_OPTIMAL；之后回到SHADER_READ_ONLY_OPTIMAL。",
+        "proposed": "反射颜色：镜像通道开始前，从 SHADER_READ_ONLY_OPTIMAL 过渡到 COLOR_ATTACHMENT_OPTIMAL；通道结束后恢复为 SHADER_READ_ONLY_OPTIMAL。"
+      },
+      {
+        "cache_key": "b589df64df145458cd2ae77ad765caf6711801682b79edbf8cbd1ef4c8fca063",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Swapchain image: transition to COLOR_ATTACHMENT_OPTIMAL for composite/transparent; transition to PRESENT_SRC_KHR only after ending the last rendering pass.",
+        "current": "交换链图像：过渡到 COLOR_ATTACHMENT_OPTIMAL 以获得复合/透明；仅在结束最后一个渲染通道后才过渡到 PRESENT_SRC_KHR。",
+        "proposed": "交换链图像：过渡到 COLOR_ATTACHMENT_OPTIMAL 用于合成/透明绘制；仅在结束最后一个渲染通道后才过渡到 PRESENT_SRC_KHR。",
+        "english_terms": "swapchain image：过渡到 COLOR_ATTACHMENT_OPTIMAL 以获得复合/透明；仅在结束最后一个 rendering 通道后才过渡到 PRESENT_SRC_KHR。"
+      },
+      {
+        "cache_key": "cc7f6314868601134396292245e01299f235cdd09474047bf41ef708c6c44907",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Descriptors: where is the reflection bound?",
+        "current": "描述符：反射边界在哪里？",
+        "proposed": "描述符：反射绑定在哪里？",
+        "english_terms": "descriptor：反射边界在哪里？"
+      },
+      {
+        "cache_key": "fdc40498e7188f40110dd03aee1737fcb0e5e46351c0dce7ae4e17fe53027fbb",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Very fast; precomputed.",
+        "current": "非常快；预先计算的。",
+        "proposed": "非常快；已预先计算。"
+      },
+      {
+        "cache_key": "b849cd2891e35163a06052e1897333606065b7b24e338f57d729863cda9bc69a",
+        "reason": "“附近物体的视图不准确”偏离英文所指的反射精度。",
+        "status": "needs_review",
+        "english": "Not view‑accurate for nearby objects; best for distant glossy reflections.",
+        "current": "附近物体的视图不准确；最适合远处的光泽反射。",
+        "proposed": "对附近物体的反射不够准确；最适合远处的光泽反射。"
+      },
+      {
+        "cache_key": "bbfae68a948195fd32fe6d14e0cee8cfd279a702b68bdecbcee78f9e9fd95faf",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Choose probes for general ambient reflections or when the surface isn’t a perfect mirror.",
+        "current": "选择用于一般环境反射或当表面不是完美镜子时的探头。",
+        "proposed": "一般环境反射或表面不是完美镜面时，选择探针。",
+        "english_terms": "选择用于一般环境反射或当 surface 不是完美镜子时的探头。"
+      },
+      {
+        "cache_key": "b1349770d3ee2b49e27c38c79c514f58dea9dc22c316c4d74972719599135cb4",
+        "reason": "原译“更多的代码和性能成本”语义不清，英文指需要更多代码且有性能开销。",
+        "status": "needs_review",
+        "english": "Requires hardware and advanced denoising; more code and performance cost.",
+        "current": "需要硬件和高级去噪；更多的代码和性能成本。",
+        "proposed": "需要硬件和高级去噪；需要编写更多代码，且性能开销更大。"
+      },
+      {
+        "cache_key": "b79528fc92890c70bec07ed53335be42aa4f1301efda699df199d9695c4028e1",
+        "reason": "原译“特定表面的高质量镜子”表达生硬，且夹有多余的不可见字符；英文指为特定表面提供高质量镜面反射。",
+        "status": "needs_review",
+        "english": "Choose this when you want high‑quality mirrors for specific surfaces without adopting ray tracing.",
+        "current": "当您需要针对特定​​表面的高质量镜子而不采用光线追踪时，请选择此选项。",
+        "proposed": "当您想在不采用光线追踪的情况下，为特定表面提供高质量镜面反射时，请选择此选项。",
+        "english_terms": "当您需要针对特定​​surface 的高质量镜子而不采用 ray tracing 时，请选择此选项。"
+      }
+    ],
     "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531": [
       {
         "cache_key": "76bb85bc9e5ed1108e278bf60ea9b444c54dcd3103ac230077fa08dfd3a4da49",
@@ -4207,6 +4413,66 @@
         "current": "我们的 PBR 通过是坚实的基线。最有影响力的升级是基于图像的照明（环境/间接的环境图）和一些材质扩展（例如透明涂层或各向异性）。在性能方面，当光数量增加时，请考虑向前集群或延迟路径。如果您构建 HDR 链，则需要使用 Bloom 和更具电影色调映射器 (ACES/Hable) 来完善呈现。",
         "proposed": "我们的 PBR 渲染通道是一个可靠的基线。最有影响力的升级是基于图像的照明（用于环境光/间接光的环境贴图）和一些材质扩展（例如清漆层或各向异性）。在性能方面，当光源数量增加时，请考虑集群式前向渲染或延迟渲染路径。如果您构建 HDR 链，则需要使用 Bloom 和更具电影感的色调映射器（ACES/Hable）来完善画面呈现。",
         "english_terms": "我们的 PBR 通过是坚实的基线。最有影响力的升级是基于 image 的照明（环境/间接的环境图）和一些材质扩展（例如透明涂层或各向异性）。在性能方面，当光数量增加时，请考虑向前集群或延迟路径。如果您构建 HDR 链，则需要使用 Bloom 和更具电影色调映射器 (ACES/Hable) 来完善 presentation。"
+      }
+    ],
+    "d2a7d535433a9a6bdd0e508205e3cd4c3f5d563873405d0dd232d83b04a604e7": [
+      {
+        "cache_key": "5b9984f4f24e38be9f5c8e9714783147d4955e333983e0fafdc74fac8dd18e3c",
+        "reason": "“质量旋钮”是对 quality knob 的生硬直译；此处指用于调整质量的设置，但替换为自然说法会超过该块的编辑字符限制。",
+        "status": "needs_review",
+        "english": "There’s also a small quality knob:",
+        "current": "还有一个小的质量旋钮：",
+        "proposed": "还有一个小的质量调节项："
+      },
+      {
+        "cache_key": "c7ef43ce6df7554f0384070da4acf628f5565ad37b34bbc30cdf26b719686d7e",
+        "reason": "“最大二次反射”把 secondary bounces 译成了反射；这里指二次反弹次数。",
+        "status": "needs_review",
+        "english": "Max secondary bounces : 0 disables secondary rays entirely; 1 enables a single bounce.",
+        "current": "最大二次反射：0完全禁用二次光线；1 启用单次反弹。",
+        "proposed": "最大二次反弹：0 完全禁用二次光线；1 启用单次反弹。"
+      },
+      {
+        "cache_key": "5240cdeb874312f8a7a2b7b46f82f958d3a4b0654283b6f3363868f1b69f9e29",
+        "reason": "“第一次表面命中”语序不自然；英文指首次命中表面时。",
+        "status": "needs_review",
+        "english": "At the first surface hit we have:",
+        "current": "在第一次表面命中时，我们有：",
+        "proposed": "在首次命中表面时，我们有：",
+        "english_terms": "在第一次 surface 命中时，我们有："
+      },
+      {
+        "cache_key": "1632ff3bcada44c9d52dda7ecb15d8e8014bfa7015380506749d1373c292a030",
+        "reason": "“沿着法线从一个小偏移处”不清楚地表达了起点沿法线偏移；英文说明从法线方向偏移一小段的位置发射新光线。",
+        "status": "needs_review",
+        "english": "In the compute shader we trace a new ray from a small offset along the normal to avoid self-intersections:",
+        "current": "在计算着色器中，我们沿着法线从一个小偏移处追踪一条新光线，以避免自相交：",
+        "proposed": "在计算着色器中，我们从沿法线偏移一小段的位置追踪一条新光线，以避免自相交：",
+        "english_terms": "在 compute shader 中，我们沿着法线从一个小偏移处追踪一条新光线，以避免自相交："
+      },
+      {
+        "cache_key": "f6f9927a39d76566be355953c02e553f7992153da96a081d1e68eacd77b78ab4",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "If the reflection ray hits something, we shade that hit using the same PBR path as the primary ray. If it misses, we use a stable sky/background function.",
+        "current": "如果反射光线击中某物，我们会使用与主光线相同的 PBR 路径对该击中物体进行着色。如果错过了，我们使用稳定的天空/背景函数。",
+        "proposed": "如果反射光线击中某物，我们会使用与主光线相同的 PBR 路径对该击中物体进行着色。如果未命中，我们使用稳定的天空/背景函数。"
+      },
+      {
+        "cache_key": "c24cd9af28f0b3f2921271c4520a143337f0e931f360f8bd3bda12b41152ed54",
+        "reason": "英文表达反射贡献受菲涅耳效应加权，并因粗糙度而减弱；现译“通过粗糙度减少”不自然且关系不清。",
+        "status": "needs_review",
+        "english": "The final reflection contribution is weighted by Fresnel and reduced by roughness:",
+        "current": "最终的反射贡献通过菲涅尔加权并通过粗糙度减少：",
+        "proposed": "最终的反射贡献由菲涅耳效应加权，并因粗糙度而减弱："
+      },
+      {
+        "cache_key": "1affcc39c25b3f75760ae801737af6d60c6b29d83c9e130923ab9e21ebe1e1d6",
+        "reason": "现译把菲涅耳效应写成执行混合动作的主体，句意不自然；英文表示借助菲涅耳效应在两者之间进行混合。",
+        "status": "needs_review",
+        "english": "Fresnel blends between them",
+        "current": "菲涅耳在它们之间混合",
+        "proposed": "通过菲涅耳效应在两者之间进行混合"
       }
     ],
     "d3d7fed2a73907e8b4cca61e808dd15ce9618bab07a602b723a58bf71f798c24": [
@@ -4758,9 +5024,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 127,
-  "pending": 318,
-  "priority_pending": 318,
+  "processed": 132,
+  "pending": 313,
+  "priority_pending": 313,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
