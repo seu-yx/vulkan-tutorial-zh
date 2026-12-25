@@ -925,6 +925,7 @@
     "3973123169e85d3cd046b5378000f6ec4e2893ace03e646d2aaf9a9cd1b32c58",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "46316733c3f31bc8c2c3c20a459e5c52e10e58e2b02ac879f91ad5af6da6d165",
+    "49e461167f9a292637de8a004fc37479090d7b48b43528dae8cb2fcc44a11ea9",
     "4a311916afeda792270980e3a705331c81d7ecc8ae6c86c321b54c801235eb3e",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
     "4bfa6e6045ec84a9729abd35a32a283476c1b89ccc89aa3cd31bae2d8275be51",
@@ -943,6 +944,7 @@
     "604493421608ca33211c1f6f88009837472e9592a7d5cbf503f2a55db030be05",
     "61dea7c2f9b5fef8d8aa2048fa7a35d81c0437550013791adfc94571e6119e7b",
     "631ac701b522c484744f1c6698e9ecac37c667e53bf1835b80b78c35aec9bef8",
+    "6592c8b3164ab1f744d636f1fd1638c86b49de1c4cc0a4f85b4295e1a629d473",
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
     "66fca29cf39fdb562ae123afe54788bf3278ed2fbc319828462633601ea70fca",
@@ -968,6 +970,7 @@
     "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
     "8d789ab46e3507db8de2c7ddd1bf3df6e3944ffc6df76f6436b49350c12b8aff",
     "8df56acd3250e897d73e1ab4ac1afd11e7d7b2ef38d027b2f9e205767f349fa7",
+    "8f4f3161e9b953a3f167ba8fd0e0af04cc64a47238eabc317ea1aca60fd6c988",
     "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa",
     "95affc6a6cdbb7c3db350c94437744330eecba94c6ef9d7a8e38af3b45f50c8b",
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9",
@@ -988,6 +991,8 @@
     "acee64e1f6f96374edd17ed40f0b9a4b70754a18ccb53a458c22ba2a66d057a4",
     "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
+    "b46b092ed829371c2c1426c79f939468b8cd381b9c0861bfecaf5d0c1623225b",
+    "b6656038d675d809b1161bb02321d66bbc6ca8c85bbf895308d89f072bbebf97",
     "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
     "b7fe0d09ae778a742b68402e42bca214069f613ed2011671a6639d68a5ec1ac0",
     "bcb4579dc45f5f7fcc3155a425d8967d5b57a43c4e36a5ec2d540511d54004bd",
@@ -1116,7 +1121,6 @@
     "45d340c990934560c1cef3ce016e55fd79d04fd164e37fa70cecaa0a85a48031",
     "47640d3c575137d74069d15fc83cc661cb1b8a3e1afe2c7904f4c46eaabf629b",
     "489f39ce5eaffc142488f791b973667fee7edb8c8263f1bc0f8f605ca4e599bd",
-    "49e461167f9a292637de8a004fc37479090d7b48b43528dae8cb2fcc44a11ea9",
     "4b2e3c50e60410af746fcda3aa136173eb7a907a85470bf2fa63753ebf9ac7b4",
     "4d0cb1ad276b4eb999c626f75783dc6cc718ebd60fe8408daf3774fa3c330b77",
     "4d9464ecd24da062d67e627c590b183513b24ce14c25229df21b027e27c9cf46",
@@ -1147,7 +1151,6 @@
     "619c31335a95f720a7d511e88d34a3b91b41a0c21790c380ae542b2fc487dda6",
     "61bc2b47d1d56a3056ed46ad62e45b723e26217767c580b4ffca60fb11435adc",
     "64019af205e9f81c1e34b87635c6ee3c7790edce9a235f7f759981ed568cf006",
-    "6592c8b3164ab1f744d636f1fd1638c86b49de1c4cc0a4f85b4295e1a629d473",
     "6596fe87b2e0daf03574fc4f71b3b915542842ea185f1cc871c1fdb0d2f1156d",
     "65ce56b6778865aa9a78e6d41e64608ee63411f34a53b932622e2ff8b46e8b60",
     "65d05e68abb015df2fad36da0dcc6ef2e55cc4f83c960333f1b3b910d14d0efb",
@@ -1197,7 +1200,6 @@
     "8d19e56eca45bdb612955eb806a4ed01930a9bf4f954b701b5b1c313af3ec9c2",
     "8dae7be7cb2dd54de110bf268ec5c942b11caef2b4c478dbfb27073fe3d9dc1c",
     "8eb903a7e6ef5a1e097aa99eec4212c51569e7b23f599447ab1a6110b1493457",
-    "8f4f3161e9b953a3f167ba8fd0e0af04cc64a47238eabc317ea1aca60fd6c988",
     "90c24e85bf9e2f00c42451860a805a8706f2f1c7d2a866a9c7f4a3d169cc750d",
     "91c8220abed27dc7751e21131e6669ee5f250043e23e5cd98316654ead69e207",
     "91cf199fbe49c77cd042485746c354cb4a69d70f6fedc582f2b5fdf7603e3aaa",
@@ -1246,10 +1248,8 @@
     "b257d64793755157335d5795a193056e18dc039853cf0c58e239d702ed26adf9",
     "b425babd3a9f749d7c392b275857f7da8feb39e3050c48dd0fc959c80950f98e",
     "b4441b8444ef1b66427007f94da4a6c35d8a2c93fd773a8e913d7fc6f3952742",
-    "b46b092ed829371c2c1426c79f939468b8cd381b9c0861bfecaf5d0c1623225b",
     "b538213ae47b281223b96c2f4f7f932181903bf04c5242a4790495d19d2bb345",
     "b652de0b2ee3c6186257f20340c99febd824e2b3fbb22708f8b2c696017d847f",
-    "b6656038d675d809b1161bb02321d66bbc6ca8c85bbf895308d89f072bbebf97",
     "b6bfeeb2d42f7ca5430abee23a4332c70743f536a6d0bb43b2e44880257b210f",
     "b6dfce5e2b6f25e035e6e5cd96392e867c259929338d1e885828de63d9d8c09d",
     "b72b43e7d8eb28b82731cd41d2b1acf228a16296922b83e36668a6f438717d94",
@@ -2211,6 +2211,48 @@
         "english_terms": "帧 fence：每个在途帧都有一个 fence，在 CPU 下一次开始处理该帧时等待它。"
       }
     ],
+    "49e461167f9a292637de8a004fc37479090d7b48b43528dae8cb2fcc44a11ea9": [
+      {
+        "cache_key": "ddb99d82ab7c6095d86b3db654bf1a7b8008756092c882fc0941a917272b2eb4",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Service Interface - Defines the contract for a service.",
+        "current": "服务接口 - 定义服务的合同。",
+        "proposed": "服务接口 - 定义服务的契约。"
+      },
+      {
+        "cache_key": "93b7dc65f9744a5e0e19d46519b875d5468086309d0596bd520e146700e513e1",
+        "reason": "“延期”误译了 extension，意为扩展；将“延期”改为“扩展”超过此块允许的编辑字符数。",
+        "status": "needs_review",
+        "english": "Projects requiring frequent extension",
+        "current": "需要频繁延期的项目",
+        "proposed": "需要频繁扩展的项目"
+      },
+      {
+        "cache_key": "782f24297769305335bcfd12bb3c90960b4291e9ad85f8f395f5e12b01c9579b",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Can make code harder to read",
+        "current": "会使代码更难阅读",
+        "proposed": "可能使代码更难阅读"
+      },
+      {
+        "cache_key": "d67eebeed80ff1d16e2e3d97532823f9437608a5d5364cbab43b8b7c8c5e4e71",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Decouples service providers from consumers",
+        "current": "将服务提供商与消费者脱钩",
+        "proposed": "将服务提供者与消费者解耦"
+      },
+      {
+        "cache_key": "6c2de14b9d012f4182eb92ddf27010a028e4a823541c81d6106d1262695b2f43",
+        "reason": "软件架构语境中的 cross-cutting concerns 通常译为“横切关注点”；改正现有译法超过此块允许的编辑字符数。",
+        "status": "needs_review",
+        "english": "Cross-cutting concerns",
+        "current": "跨领域关注点",
+        "proposed": "横切关注点"
+      }
+    ],
     "4a311916afeda792270980e3a705331c81d7ecc8ae6c86c321b54c801235eb3e": [
       {
         "cache_key": "fdeb8939bfee7b68f9f08580621b5eedecc9ae6ee023dd0f0aab26371faea6bf",
@@ -2665,6 +2707,35 @@
         "current": "太好了，这就是我们现在需要找到正确的物理设备的全部！下一步是  创建一个逻辑设备 与之交互。",
         "proposed": "太好了，目前找到合适的物理设备所需的内容就这些了！下一步是创建一个逻辑设备并与之交互。",
         "english_terms": "太好了，这就是我们现在需要找到正确的 physical device 的全部！下一步是  创建一个 logical device 与之交互。"
+      }
+    ],
+    "6592c8b3164ab1f744d636f1fd1638c86b49de1c4cc0a4f85b4295e1a629d473": [
+      {
+        "cache_key": "5108f9f5fc898ea89ce145d59e2c0731dc5c333b8d55996a2aa6d7564c456064",
+        "reason": "“离线发送代码”误解了 off-machine（将代码发送到本机之外）；“API 表面”直译了 API surface，应表达可用 API 接口。",
+        "status": "needs_review",
+        "english": "The series uses two kinds of models: cloud models with strong reasoning, for structural planning and math-heavy problems, and local models running through Ollama, for fast, private, everyday completion and chat. Which one is worth using depends on the task, your hardware, and your tolerance for sending code off-machine; later chapters go into the tradeoffs rather than treating either category as a default choice. The other piece is the Context Bridge (MCP and RAG), which gives your assistant access to your engine’s actual coding conventions and the current Vulkan API surface, instead of relying only on whatever the model happened to see during training.",
+        "current": "该系列使用两种模型：具有强大推理能力的云模型，用于结构规划和数学密集型问题；以及通过 Ollama 运行的本地模型，用于快速、私密、日常的完成和聊天。哪一个值得使用取决于任务、您的硬件以及您对离线发送代码的容忍度；后面的章节将讨论权衡，而不是将任一类别视为默认选择。另一部分是 Context Bridge （MCP 和 RAG），它使您的助手可以访问引擎的实际编码约定和当前的 Vulkan API 表面，而不是仅仅依赖于模型在训练期间碰巧看到的任何内容。",
+        "proposed": "该系列使用两种模型：具有强大推理能力的云模型，用于结构规划和数学密集型问题；以及通过 Ollama 运行的本地模型，用于快速、私密的日常代码补全和聊天。哪一种值得使用取决于任务、您的硬件以及您对将代码发送到本机之外的容忍度；后面的章节将讨论权衡，而不是将任一类别视为默认选择。另一部分是 Context Bridge（MCP 和 RAG），它使您的助手可以访问引擎的实际编码约定和当前 Vulkan API 接口，而不是仅仅依赖模型在训练期间碰巧看到的内容。",
+        "english_terms": "该系列使用两种模型：具有强大推理能力的云模型，用于结构规划和数学密集型问题；以及通过 Ollama 运行的本地模型，用于快速、私密、日常的完成和聊天。哪一个值得使用取决于任务、您的硬件以及您对离线发送代码的容忍度；后面的章节将讨论权衡，而不是将任一类别视为默认选择。另一部分是 Context Bridge （MCP 和 RAG），它使您的助手可以访问引擎的实际编码约定和当前的 Vulkan API surface，而不是仅仅依赖于模型在训练期间碰巧看到的任何内容。"
+      },
+      {
+        "cache_key": "25b32c2fa51dd40fd0823efeee3f97e712f3e1cb4e48b6c17667dac2f4381c98",
+        "reason": "原译文把“with AI in the loop”误译成“人工智能循环”，且“转向……实现”关系不清；受最大改动字符数限制，无法安全局部修正。",
+        "status": "needs_review",
+        "english": "Workflow: System Design to Implementation : Moving from high-level planning to shader implementation with AI in the loop.",
+        "current": "工作流程：系统设计到实现:从高层规划转向着色器实现人工智能循环。",
+        "proposed": "工作流程：系统设计到实现：借助 AI 参与，从高层规划推进到着色器实现。",
+        "english_terms": "工作流程：系统设计到实现:从高层规划转向 shader 实现人工智能循环。"
+      },
+      {
+        "cache_key": "2c70b3e5c446f2e4ef962a8b18949c620a326a55b4d166da009e5323b4d48909",
+        "reason": "“work through”是借助 AI 逐步排查、分析问题，并非直接“解决”；RenderDoc captures 也不宜译作待解决的“捕获”。",
+        "status": "needs_review",
+        "english": "Pro-Level Debugging : Using AI to work through validation layer errors and RenderDoc captures.",
+        "current": "专业级调试: 使用 AI 解决验证层错误和 RenderDoc 捕获。",
+        "proposed": "专业级调试：使用 AI 排查验证层错误并分析 RenderDoc 捕获。",
+        "english_terms": "专业级调试: 使用 AI 解决 validation layer 错误和 RenderDoc 捕获。"
       }
     ],
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76": [
@@ -3429,6 +3500,25 @@
         "english_terms": "在下一节中，我们将实现一个基本照明 shader，它使用材质属性的 push constant。"
       }
     ],
+    "8f4f3161e9b953a3f167ba8fd0e0af04cc64a47238eabc317ea1aca60fd6c988": [
+      {
+        "cache_key": "ea61c0e9afa9e202832b915aca833bc316db0f3beb73c77ae3bb66ac8fa4d951",
+        "reason": "“则定义对空描述符进行采样并且是安全的”句法不通顺，且未清楚表达对空描述符采样有明确定义且安全。",
+        "status": "needs_review",
+        "english": "Shaders are written assuming legal ranges, but if a streaming texture or optional binding is temporarily missing, sampling a null descriptor is defined and safe.",
+        "current": "着色器是在假设合法范围的情况下编写的，但如果流式纹理或可选绑定暂时丢失，则定义对空描述符进行采样并且是安全的。",
+        "proposed": "着色器是在假设合法范围的情况下编写的，但如果流式纹理或可选绑定暂时缺失，则对空描述符进行采样有明确定义且安全。",
+        "english_terms": "shader 是在假设合法范围的情况下编写的，但如果流式 texture 或可选绑定暂时丢失，则定义对空 descriptor 进行采样并且是安全的。"
+      },
+      {
+        "cache_key": "9e2dc2d6ed2a2046208c2111f957088f1af42a489498b17f17fb724b0e8c0769",
+        "reason": "“运输标题”和“现代驾驶员”误译了 shipping titles 和 drivers；整句需调整才能准确表达启用条件及性能开销。",
+        "status": "needs_review",
+        "english": "Always enable when the device supports it for teaching samples and tools. For shipping titles, you can still keep it on; the performance cost is generally negligible on modern drivers, and the safety is worth it.",
+        "current": "当设备支持教学示例和工具时始终启用。对于运输标题，您仍然可以保留它；对于现代驾驶员来说，性能成本通常可以忽略不计，而且安全性是值得的。",
+        "proposed": "对于教学示例和工具，只要设备支持就始终启用。对于正式发行的游戏，您仍可保持启用；在现代驱动程序上，性能开销通常可以忽略不计，而且这份安全保障值得付出这点代价。"
+      }
+    ],
     "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa": [
       {
         "cache_key": "8884fdc3085852db9d3823c0e1f2b44e97707d8f230cc2c5336b3f743fff442d",
@@ -4140,6 +4230,40 @@
         "current": "RenderDoc 尚不支持检查 Vulkan 加速结构，但我们可以使用 Nsight Graphics 来验证我们的 BLAS/TLAS 是否正确构建。这有助于在我们在着色器中依赖错误之前发现错误（例如错误的几何体计数、偏移）。",
         "proposed": "RenderDoc 尚不支持检查 Vulkan 加速结构，但我们可以使用 Nsight Graphics 来验证我们的 BLAS/TLAS 是否正确构建。这有助于我们在着色器中使用它们之前发现错误（例如错误的几何体计数、偏移）。",
         "english_terms": "RenderDoc 尚不支持检查 Vulkan acceleration structure，但我们可以使用 Nsight Graphics 来验证我们的 BLAS/TLAS 是否正确构建。这有助于在我们在 shader 中依赖错误之前发现错误（例如错误的几何体计数、偏移）。"
+      }
+    ],
+    "b6656038d675d809b1161bb02321d66bbc6ca8c85bbf895308d89f072bbebf97": [
+      {
+        "cache_key": "eb47207662070b372690d9c69921e1c8408facc40ad53ff06a35b3303dee5bb2",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Why the engine treats this as another Platform implementation",
+        "current": "为什么引擎将其视为另一种平台实现",
+        "proposed": "引擎为何将其视为另一种平台实现"
+      },
+      {
+        "cache_key": "caf6908d793671fa57d57e2d0768cf337e0d74b28080ec5522424f0342fa75b5",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The ordering problem that makes this Platform implementation different",
+        "current": "使该平台实现与众不同的排序问题",
+        "proposed": "使该平台实现与众不同的顺序问题"
+      },
+      {
+        "cache_key": "6933e478ce61ab1b3e2c5068a2bdc6b43cea007920e12ddb06f4954583ed3268",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "With a display, a mode, a plane, and an alpha mode all pinned down, filling in VkDisplaySurfaceCreateInfoKHR and calling vkCreateDisplayPlaneSurfaceKHR is the easy part - everything before it exists to make sure that call has a combination of parameters the driver will actually accept.",
+        "current": "显示器、模式、平面和 alpha 模式都固定下来后，填充 VkDisplaySurfaceCreateInfoKHR 并调用 vkCreateDisplayPlaneSurfaceKHR 是很简单的部分 - 在它存在之前的所有内容都确保调用具有驱动程序实际接受的参数组合。",
+        "proposed": "显示器、模式、平面和 alpha 模式都固定下来后，填充 VkDisplaySurfaceCreateInfoKHR 并调用 vkCreateDisplayPlaneSurfaceKHR 是很简单的部分 - 此前的所有步骤都确保调用具有驱动程序实际接受的参数组合。"
+      },
+      {
+        "cache_key": "dee3827da0bc56d2f71c5bc6e9c6ae89b288fde954d80d074c581f5912fa2d26",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "This isn’t a bug you should try to work around from inside the engine. It’s the mechanism working as designed. To actually watch this code present a frame, you need to run it somewhere nothing else is holding exclusive ownership of the display. On a Linux workstation that means a bare virtual terminal with no compositor running on it. The far more common real-world case is single-board hardware that was never going to run a desktop environment at all - a Raspberry Pi or an NVIDIA Jetson flashed with a minimal, headless Linux image and set to launch your application directly at boot is the textbook target for this mode, whether that’s Mesa’s V3D driver on a Pi 4 or 5 or NVIDIA’s own Tegra/L4T driver on Jetson. In that setup nothing ever starts a compositor in the first place, so there’s no session to fight with: the very first call this code makes to vkCreateDisplayPlaneSurfaceKHR is also the first thing that has ever asked the display for anything, and it gets what it asks for.",
+        "current": "这不是一个您应该尝试从引擎内部解决的错误。这是按设计工作的机制。要实际观看此代码呈现一个框架，您需要在没有其他任何东西拥有显示的独占所有权的地方运行它。在 Linux 工作站上，这意味着一个没有运行任何合成器的裸虚拟终端。现实世界中更常见的情况是根本无法运行桌面环境的单板硬件 - Raspberry Pi 或 NVIDIA Jetson 闪存有最小的无头 Linux 映像，并设置为在启动时直接启动应用程序，这是此模式的教科书目标，无论是 Pi 4 或 5 上的 Mesa 的 V3D 驱动程序，还是 Jetson 上的 NVIDIA 自己的 Tegra/L4T 驱动程序。在该设置中，一开始就没有启动合成器，因此没有会​​话需要处理：此代码对 vkCreateDisplayPlaneSurfaceKHR 进行的第一次调用也是向显示器请求任何内容的第一件事，并且它得到了它所要求的内容。",
+        "english_terms": "这不是一个您应该尝试从引擎内部解决的错误。这是按设计工作的机制。要实际观看此代码呈现一个框架，您需要在没有其他任何东西拥有显示的独占所有权的地方运行它。在 Linux 工作站上，这意味着一个没有运行任何合成器的裸虚拟终端。现实世界中更常见的情况是根本无法运行桌面环境的单板硬件 - Raspberry Pi 或 NVIDIA Jetson 闪存有最小的无头 Linux image，并设置为在启动时直接启动应用程序，这是此模式的教科书目标，无论是 Pi 4 或 5 上的 Mesa 的 V3D 驱动程序，还是 Jetson 上的 NVIDIA 自己的 Tegra/L4T 驱动程序。在该设置中，一开始就没有启动合成器，因此没有会​​话需要处理：此代码对 vkCreateDisplayPlaneSurfaceKHR 进行的第一次调用也是向显示器请求任何内容的第一件事，并且它得到了它所要求的内容。"
       }
     ],
     "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589": [
@@ -5024,9 +5148,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 132,
-  "pending": 313,
-  "priority_pending": 313,
+  "processed": 137,
+  "pending": 308,
+  "priority_pending": 308,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
