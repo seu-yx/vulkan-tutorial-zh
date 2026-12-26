@@ -903,6 +903,7 @@
     "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7",
     "0bad3bc82855e80dd597f4223bc16e50f1d9834721f2ca46f9e8f5169b0fad72",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
+    "17758798f27a1629041894b3961aca890876761e91abb52dbae8e76c65e737e2",
     "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449",
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
     "1b66a45e1c76708735f5ffa759a33f288901a87edbd3003740987e7b55aa3c72",
@@ -919,6 +920,7 @@
     "2cffdc24697f4a76ecc02101534437edb8be8c1b472699756b9436077785cd4d",
     "30d208d7c03306157aeb58d5d3ddcd871f51f47573599739c9ca61d909f0a5a6",
     "324641bf37939ec9dcd0ae8650f57a3e8d3f010dc8aa5e2173a0efcbc4e38947",
+    "3277f5eba87557bc0187315553659f438ac74ed7a3723519780ad36d21ce9b86",
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480",
     "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
@@ -959,6 +961,7 @@
     "750339f27b7c91f4adca791f27b6f061cd9b1cb26c07b2569a331e00008bfb5b",
     "758375008c1e5c445970eb7239a49ca5ea76d6cf05069e6bcee1f16c6aa28ac1",
     "75d04bb19c63c575800c0148b238d65e4c46d90e8b64586f0add19afff9a8dd9",
+    "781c00f13d10d8b5ee981169be2c943cc1a4554fa9a141b7a2a21f47af6d22c1",
     "785cbbfa9d7ccb7c956b6cf735977f166d16b9cbab1f00f68efa13b50e1b1261",
     "796ba100b1007aa3da3a7116e77d8fc36049f64f11c5430474511745177c3945",
     "7a06f868641b775c2a63796f6c3a430b91e00eb548938089f3138987383fb1c5",
@@ -980,6 +983,7 @@
     "a2fd3a279ab0b2898cddcbe708b4e46d6af3a56e09a36918ad8ac2b0d9f97af9",
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a4a5b00df1d5f842bd25dde706fa1d5296e0bcd23a02c4d23bf42f61ca3434b7",
+    "a5518a7cc3867107c11bc9990ae4f226595d327db8bab22cd483cfab9864487e",
     "a584f14b6185845c4e9bbf1da7176ff524cd3efa70c88e974d564e280a76f531",
     "a62fba85fb9e24773daea2d0688584fbeb92c5041713810d02afab8ab297fec0",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
@@ -1036,7 +1040,8 @@
     "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb",
     "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4",
     "fedf33ea0048f3c3bae6aff11c03cde3f3c6b0f9ad055dadce5446132280f7b5",
-    "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a"
+    "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a",
+    "ffaecbd34495d1d76d838f4f5b23c44bf8dc38cc1b1a493bb6923b551ba86ef6"
   ],
   "priority": [
     "0024a23a59222910182f1c8a9c5a10718f3690733bff9856b7d20545928737f1",
@@ -1067,7 +1072,6 @@
     "133462bd2c0ac5126777d9a71193ba7b36a615660abc16a788d7349bd2aa039d",
     "1569d91590390d043e4ead64fc7da3088164f8c7996c933929b81e62b4a974c5",
     "16214eb128b449e215ce9e5a5f19b6c2481a745e11382455846c52d63e6d8c90",
-    "17758798f27a1629041894b3961aca890876761e91abb52dbae8e76c65e737e2",
     "189349e1a6cc01bd18b67cd07f9b51ede362ba241874df842361db9965da1b53",
     "1896518720e626cd3b88970c66181235402919bea51739e5194faa50d9f5a407",
     "19da2f3a5fca080d9bba1a09df2acfb16b5427fc409799fee745f3ed3cc77cf2",
@@ -1099,7 +1103,6 @@
     "2f1201e7fdfff1fab463b159fd695d1fb59cbdf66f00b2b08ef39e3b991b31f3",
     "3152dc3b2b7dcbf6ea11325af61905a5e14e6131890d733694828cf1f6f1f341",
     "3275020d49b95f5751f97d887cb7653c9d27cfe0da26de8ba4629782d244eea0",
-    "3277f5eba87557bc0187315553659f438ac74ed7a3723519780ad36d21ce9b86",
     "3605b4a89375530e7d19d93c0f85ef2f81d8e8eb741109e96c73dd1e82ed7e4a",
     "3736ab0a9d55072d3496ee7465b9a306451302d4af77ecf75a25b1d3f1c4335f",
     "37ac3722dc7fa5c0dfd43fab46e449a9d2032583e2971f964d9a888bdd192865",
@@ -1179,7 +1182,6 @@
     "74296590ad5e768e5ed67e2d4fde7d1b1b1b285b51a92ff255656ce358186349",
     "74b8d69c0be617f723e48c8d30740b034cc91512ab7bb93b2ccc645bd3be445b",
     "7520769bb9284e9b5ff79464a95059b941e3d7e1ac9e69c6e5d89120a726657a",
-    "781c00f13d10d8b5ee981169be2c943cc1a4554fa9a141b7a2a21f47af6d22c1",
     "78da99f34ebac46bea5b13dd8a41c85cb0371f205316462f1d1c5ef5a6e4e76b",
     "7979f0ab7c8d0f1b473f9c57b1435ccfe4e3dad749aecf56cfcbd529fb8dfd93",
     "79bd00cfceb8f5cf14f94b401f153c8c47b1d353f59eb7c2ed25f862b84adac3",
@@ -1230,7 +1232,6 @@
     "a41f025bb19cdc9094649a337b011f2c89c617e2870165cd1af4daa68be2c604",
     "a43e35c8c2523e57025d6c74b099cf31b792f4c2d35632eed502e0918fcb228c",
     "a4685fc8595464d5efbf99805c1e35b215f1a25b7c5a2e757f320614927b10ee",
-    "a5518a7cc3867107c11bc9990ae4f226595d327db8bab22cd483cfab9864487e",
     "a5cdbc8ad4e6ec89a1411e52202353dbc241d3cd48fb9da35c8a82028424e14d",
     "a7201bff025dc3c03710441f707b23e235ebbaac5c4ec8dab595c451419b464c",
     "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d",
@@ -1340,8 +1341,7 @@
     "fbb82e054031c3e861d3eb39ee3e696e2c97b258bbb34e29a72c5bc19b1b7f72",
     "fda7c5ee9608b2831e75bd8e924028a66ff9f785f25ffb7f630999bb65a0ec69",
     "fe85c1f66f3b64d361188e4b8fde2132eb86f8242fde1b5e323a8e409c44cde3",
-    "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b",
-    "ffaecbd34495d1d76d838f4f5b23c44bf8dc38cc1b1a493bb6923b551ba86ef6"
+    "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b"
   ],
   "display_checked": {},
   "label_keys": {
@@ -1609,6 +1609,25 @@
         "current": "要通过示例了解有关同步的更多信息，请查看Khronos的 这个广泛概述 。",
         "proposed": "要通过示例了解有关同步的更多信息，请查看Khronos的 这个广泛概述 。",
         "english_terms": "要通过示例了解有关 synchronization 的更多信息，请查看Khronos的 这个广泛概述 。"
+      }
+    ],
+    "17758798f27a1629041894b3961aca890876761e91abb52dbae8e76c65e737e2": [
+      {
+        "cache_key": "fe6697645975a7f266384d53bb3ff791d00e215fac24314c5b593b8fef462a67",
+        "reason": "原译文说的是运行应用程序所需的内存；英文要求计算运行 Vulkan 应用程序时实际可用的内存，含义有别。",
+        "status": "needs_review",
+        "english": "Then we cover hardware and VRAM budgeting . Running models locally has a real cost in GPU memory, and we’ll go through the arithmetic — including the KV cache and quantization — for figuring out how much you actually have to work with alongside a Vulkan application.",
+        "current": "然后我们介绍硬件和VRAM预算。在本地运行模型会消耗 GPU 内存的实际成本，我们将通过算法（包括 KV 缓存和量化）来计算出您实际上需要与 Vulkan 应用程序一起使用多少内存。",
+        "proposed": "然后介绍硬件和 VRAM 预算。在本地运行模型会实际占用 GPU 内存，我们将通过计算（包括 KV 缓存和量化）来确定您在运行 Vulkan 应用程序时实际可用的内存。",
+        "english_terms": "然后我们介绍硬件和VRAM预算。在本地运行模型会消耗 GPU 内存的实际成本，我们将通过算法（包括 KV 缓存和 quantization）来计算出您实际上需要与 Vulkan 应用程序一起使用多少内存。"
+      },
+      {
+        "cache_key": "b5d8a748b4cde2da471ba72cd2e31650d482d4f12e9189e83a78cfe50e0632f4",
+        "reason": "“基本型号”不如“基础模型”准确对应 base model。",
+        "status": "needs_review",
+        "english": "Next: Selecting the Base Model",
+        "current": "下一页：  选择基本型号 ",
+        "proposed": "下一页：选择基础模型"
       }
     ],
     "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449": [
@@ -3081,6 +3100,41 @@
         "english": "To encapsulate all the ImGui functionality in a way that works across different platforms, let’s create a utility class similar to the one mentioned in the Vulkan-Samples repository:",
         "current": "为了以一种跨不同平台工作的方式封装所有 ImGui 功能，让我们创建一个类似于 Vulkan-Samples 存储库中提到的实用程序类：",
         "proposed": "为了跨平台封装 ImGui 的所有功能，让我们创建一个类似于 Vulkan-Samples 存储库中提到的实用程序类："
+      }
+    ],
+    "781c00f13d10d8b5ee981169be2c943cc1a4554fa9a141b7a2a21f47af6d22c1": [
+      {
+        "cache_key": "9799c819bb035173a1672faca89e51c3357ef385547fb3c532e2f7244e364434",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The graphics developer’s constraint",
+        "current": "图形开发人员的限制",
+        "proposed": "图形开发人员的约束"
+      },
+      {
+        "cache_key": "8c14afecf99cdeef9af2076a9eb5d2b15934dd9baed2747c67353ac7a36cdb47",
+        "reason": "现有译文将目标写成“建立模型”，且将硬件占用与应用程序同时运行的关系表达得不清楚；在允许的局部修改范围内难以自然准确地修正。",
+        "status": "needs_review",
+        "english": "So the goal is a model that balances reasoning ability against a hardware footprint you can actually afford to keep running alongside your application.",
+        "current": "因此，我们的目标是建立一个模型，平衡推理能力与硬件占用空间，您实际上可以负担得起与应用程序一起运行。",
+        "proposed": "因此，我们的目标是选择一个模型，在推理能力与可承受且能与应用程序同时运行的硬件占用之间取得平衡。"
+      },
+      {
+        "cache_key": "a3dfc07083996e1396ca0c2036e0bafd65d3cfd0930b37db0feb6fb123416ba4",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Example: a bindless texture refactor. Moving an engine to bindless textures touches descriptor set layout bindings, descriptorIndexing features, and how GLSL access maps to SPIR-V. Given this task, Qwen 3-Coder can look at how your shaders use sampler2D textures[] and suggest the specific DESCRIPTOR_BINDING_PARTIALLY_BOUND_BIT flags needed to avoid validation errors, and it tends to catch synchronization issues that smaller models miss. That makes it a reasonable choice for architectural work and Vulkan 1.3/1.4 features — at the cost of roughly 20GB of VRAM at Q4_K_M, which realistically means a 24GB GPU or a local server.",
+        "current": "示例：无绑定 纹理重构。 将引擎移动到无绑定纹理涉及描述符集布局绑定、descriptorIndexing 功能以及 GLSL 访问如何映射到 SPIR-V。考虑到此任务，Qwen 3-Coder 可以查看着色器如何使用 sampler2D textures[] 并建议避免验证错误所需的特定 DESCRIPTOR_BINDING_PARTIALLY_BOUND_BIT 标志，并且它往往会捕获较小模型错过的同步问题。这使得它成为架构工作和 Vulkan 1.3/1.4 功能的合理选择——代价是 Q4_K_M 大约 20GB VRAM，这实际上意味着 24GB GPU 或本地服务器。",
+        "proposed": "示例：无绑定 纹理 重构。 将引擎迁移到无绑定纹理涉及 描述符集布局 绑定、descriptorIndexing 功能以及 GLSL 访问如何映射到 SPIR-V。考虑到此任务，Qwen 3-Coder 可以查看着色器如何使用 sampler2D textures[] 并建议避免验证错误所需的特定 DESCRIPTOR_BINDING_PARTIALLY_BOUND_BIT 标志，并且它往往会捕获较小模型错过的 同步 问题。这使得它成为架构工作和 Vulkan 1.3/1.4 功能的合理选择——代价是 Q4_K_M 下大约需要 20GB VRAM，这实际上意味着 24GB GPU 或本地服务器。",
+        "english_terms": "示例：bindless texture 重构。 将引擎移动到 bindless texture 涉及 descriptor set layout 绑定、descriptorIndexing 功能以及 GLSL 访问如何映射到 SPIR-V。考虑到此任务，Qwen 3-Coder 可以查看 shader 如何使用 sampler2D textures[] 并建议避免验证错误所需的特定 DESCRIPTOR_BINDING_PARTIALLY_BOUND_BIT 标志，并且它往往会捕获较小模型错过的 synchronization 问题。这使得它成为架构工作和 Vulkan 1.3/1.4 功能的合理选择——代价是 Q4_K_M 大约 20GB VRAM，这实际上意味着 24GB GPU 或本地服务器。"
+      },
+      {
+        "cache_key": "1e07c12ff62c71691312d7ce2ae5ce4c52fc6dfeeed115c78799ed8685726daa",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Cloud and local models expect to be talked to differently, and knowing which is which saves some frustration.",
+        "current": "云模型和本地模型期望以不同的方式进行对话，并且知道哪个模型可以避免一些挫败感。",
+        "proposed": "云模型和本地模型期望以不同的方式进行对话，而分清两者可以避免一些挫败感。"
       }
     ],
     "785cbbfa9d7ccb7c956b6cf735977f166d16b9cbab1f00f68efa13b50e1b1261": [
@@ -5280,12 +5334,31 @@
         "current": "如果您想超越紧凑示例：",
         "proposed": "如果您想在紧凑示例的基础上进一步扩展："
       }
+    ],
+    "ffaecbd34495d1d76d838f4f5b23c44bf8dc38cc1b1a493bb6923b551ba86ef6": [
+      {
+        "cache_key": "770ed512d8277872cfe0728cf24895c5ab9a3a3d94ff49f7d58ea3f0f9d4cfe4",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Your engine’s specific conventions — private to your project, and something no general-purpose model was trained on. This is what RAG connects the model to.",
+        "current": "您的引擎的特定约定 — 您的项目私有，并且没有对通用模型进行过训练。这就是 RAG 将模型连接到的地方。",
+        "proposed": "您的引擎的特定约定 — 您的项目私有，并且没有通用模型针对这些约定受过训练。这就是 RAG 将模型连接到的对象。"
+      },
+      {
+        "cache_key": "0ee32cc3634fc6962eaa2204378fc260225041559c7d61e8afe9a043d390b8e7",
+        "reason": "“API表面”是对 API surface 的生硬直译，中文技术语境中宜译为“API 接口”；受保护词限制，无法直接修改。",
+        "status": "needs_review",
+        "english": "Header files ( .h , .hpp , etc.) — your internal API surface.",
+        "current": "头文件（.h、.hpp等）—您的内部API表面。",
+        "proposed": "头文件（.h、.hpp等）—您的内部 API 接口。",
+        "english_terms": "头文件（.h、.hpp等）—您的内部API surface。"
+      }
     ]
   },
   "eligible": 445,
-  "processed": 142,
-  "pending": 303,
-  "priority_pending": 303,
+  "processed": 147,
+  "pending": 298,
+  "priority_pending": 298,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
