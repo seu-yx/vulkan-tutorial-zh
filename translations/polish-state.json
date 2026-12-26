@@ -989,6 +989,8 @@
     "aac87860514a3fb61879bc6a18e71baed1c17f9be9e42b72cb0feafe716104cf",
     "aba866ff73b737085f1c992307409a6c2f7cb9b9509128cc817b119368219e30",
     "acee64e1f6f96374edd17ed40f0b9a4b70754a18ccb53a458c22ba2a66d057a4",
+    "ad6388baa213f236d86282f3a6b5df0c6d76bf30e0c896eff3ce2aedfcc9a00c",
+    "b00374256ff12a22a0908f4095c1c0470f942432f2dcaaa0e9ec3910b5c003fb",
     "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
     "b46b092ed829371c2c1426c79f939468b8cd381b9c0861bfecaf5d0c1623225b",
@@ -1005,6 +1007,7 @@
     "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47",
     "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14",
     "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af",
+    "cf3241811fe1981555fb747996811a90cfc567047680f1a9aed1447efe1ddb87",
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
     "d1ca7e02b19d10b3f9dda627171ccdce471329d78be3d091eac65ee4d5be70be",
     "d2a7d535433a9a6bdd0e508205e3cd4c3f5d563873405d0dd232d83b04a604e7",
@@ -1020,9 +1023,11 @@
     "e385ac2e0dbe765a4d412780d41213b3c7119a8bfe38ae128dcdab43e4cec067",
     "e3d31fb1fbe5a268fd7f3f37ae4c453ed9d231aaaf7f7bc867cab0f705473cfd",
     "e53c0a7732afc35738a969014216279311b71d89c1341fc205aefa29059e6ff1",
+    "e85296154daf73687c0631efea854dd25919c5124b36c5de38d02ca7fd8efb4e",
     "eabd9fdb23125219d58ec9972098aecdf4c787c689a6093f0abcb7ccf488adc6",
     "eae35ab71280a2be504bfe0ac5cf975b29130ff09d27455b5555d0eddee496a9",
     "ec07fad92f03c6bd65dc585ebe0e738ce08399c56c7a6cafa6df16f353b9b4f4",
+    "f16ba86794ae74d4f2b65f46247149479397129c038460ee193ba7bc7ef9db9a",
     "f4d99b2d84ccc884c9079138f5eb4dbf643aaaa07b9573f3bb3c81acd50cf1a0",
     "f5a40da79c78a610c784fe11c7cf46d0c4877e1ade44ec79a4709e095129b968",
     "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
@@ -1234,13 +1239,11 @@
     "a99297b13df2fd8fbded0aced0d37cc524a3c6daea90369407ad8db21973b7ac",
     "aace81151052b364f80aa822aa5c3b5fc4ac1766826731e9e4615010cb76eef1",
     "ac700a23c98329e5451ce974c86f93efaf36159ddbaf80d77e1011d8085efa86",
-    "ad6388baa213f236d86282f3a6b5df0c6d76bf30e0c896eff3ce2aedfcc9a00c",
     "ada648c50ff6aa5e33284ed1ba7123a2d9a9a7c4c8e1731afbf04bd212ccacf0",
     "adb6ffce03a52f3cbfed80048b000fe9bbd003cb237b715cecbf633766840e79",
     "adf1619aa2d74c93a12595a4f45aaac62a61236c20411bcec66a455f9a157a1f",
     "ae0ee11ddd15d910b5b0e6069e5790df2d1292301df3e6f911c82bbb6fdf7d0c",
     "afec6b6b0faf53d2981c6cb997e8861e4b88b22d4271d5f71833e57598c842a2",
-    "b00374256ff12a22a0908f4095c1c0470f942432f2dcaaa0e9ec3910b5c003fb",
     "b0416a8d0974a548933fd3466a2bf538940dfdc6490fc774a9da0d32f3ca7632",
     "b1779af75c95d5a0e6c2c657ecb48875fbb38ae401cce7315bb5b163009a958e",
     "b1a023bb9f3ee67d3af8fc03d8a5e1ecb481ae22823aec07a93bf3b50fec40d6",
@@ -1274,7 +1277,6 @@
     "cdda463d270af657b4d4d55d6ea1a558550d5a8153ad4a5b521c0ba8a75b2d85",
     "cec6edd984de09b805fceacf7cf9db428ef7b9ab2c210c6619ed88c703bc5c8d",
     "cf104ac5287e5c6c1c796886640576d84d2433f15465c9207d72a848ab2823e3",
-    "cf3241811fe1981555fb747996811a90cfc567047680f1a9aed1447efe1ddb87",
     "d12fdb0ee95232b9ef0a089d328337e4b5d56f63b25e58ef037b956e85db714c",
     "d1527f7fafcc2bb324b37d680e6acd277fce30177b764aeebb82dfe0481cbef9",
     "d2007a2a73605eeb2abaf43a66f9632bbfb10708f7f398180be5ef97a2b4d927",
@@ -1307,7 +1309,6 @@
     "e4d0e2bd50869f28bccace8543681a10729ab13813e5cacf1bfb716d41f50037",
     "e567f4e661c47d5ddfa248846d6529a79807b26044e3b29d8a92db97c8abeb8f",
     "e61d098e99e7095570f2da99fe8939b4fdb6bed20d6e3070a8249880a4e0e4e9",
-    "e85296154daf73687c0631efea854dd25919c5124b36c5de38d02ca7fd8efb4e",
     "e8e60973c59b499cd6ea24fa8b060893e6e3a0444732770637b7cfd6ecf68849",
     "eadada7ac2bb7a860bd1209f16d02525756c3d41dcf03eb3882942478dc9f912",
     "eb25e16039503247ce0d4aa852fe57b7e49760aceed9f55e96f430b01e9fc494",
@@ -1320,7 +1321,6 @@
     "f0df5fd65f17c4d26210b777a463a105f04c9339881b175db240daaf3e8d6e3a",
     "f102bd177625fd838cbcfcf46f9b180b07fd53e22304b0c92f27eb039f5d21c8",
     "f1682db4498b79a4467ba9c80f37dfec19c8edc92090fd0b7d0f4966d05b6e27",
-    "f16ba86794ae74d4f2b65f46247149479397129c038460ee193ba7bc7ef9db9a",
     "f1bcd0ed0d8e5e0da578ed78479a22181189eab556114eb3ac85854eb30df90c",
     "f20398dd3aecbaecce32268721e76a95f07a4a76cbca1c26a529536b97eca334",
     "f336c58b2a1a398df1cffd2c9d22259d94bc299f3700d85d8b81434d166d616c",
@@ -4180,6 +4180,68 @@
         "english_terms": "灯丝材质系统 - Google 的实时 PBR rendering 引擎文档"
       }
     ],
+    "ad6388baa213f236d86282f3a6b5df0c6d76bf30e0c896eff3ce2aedfcc9a00c": [
+      {
+        "cache_key": "9c31b4d3d4a6bafefcc373ecaeffbd63deede4a69c5b21bfb64b7b9da7f74f03",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Make sure GitHub Copilot is installed and has indexed your .sln . Use @workspace for tasks that span the whole project.",
+        "current": "确保 GitHub Copilot 已安装并已索引您的 .sln。对于跨越整个项目的任务，请使用 @workspace。",
+        "proposed": "确保 GitHub Copilot 已安装并已为您的 .sln 建立索引。对于跨越整个项目的任务，请使用 @workspace。"
+      },
+      {
+        "cache_key": "dee6dc8eccbe7bde90b8564691a8d2f5fcbc84b13e2eac88e05f22a16b64520c",
+        "reason": "“调试聊天实时错误”未表达 debug-to-chat 的工作流关系，且受 max_edit_chars 限制，无法安全改成通顺标题。",
+        "status": "needs_review",
+        "english": "Step 2: debug-to-chat for live errors",
+        "current": "步骤 2：调试聊天实时错误",
+        "proposed": "步骤 2：将实时错误从调试器发送到聊天"
+      },
+      {
+        "cache_key": "88581e691e34444e8c7fab76df0be0a58e6e13c3ae95ff3af3ed20b8bbc04a66",
+        "reason": "开头受保护的译文将 boilerplate 译为“样板文件”，而此处指样板代码；该部分不能通过 edits 修改。",
+        "status": "needs_review",
+        "english": "Where it helps: boilerplate as a description. Instead of typing out a 20-line VkGraphicsPipelineCreateInfo , you can write a comment describing the pipeline you want — // wireframe overlay pipeline, no culling — and let the assistant fill in the structure based on your existing pipeline code, then check its work. That review step matters; treat the output as a draft, not a finished answer.",
+        "current": "有帮助的地方：样板文件作为描述。 您可以编写一条描述所需管道的注释 — // wireframe overlay pipeline, no culling — 而不是逐行键入 20 行的 VkGraphicsPipelineCreateInfo，并让助手根据您现有的管道代码填写结构，然后检查其结果。审查步骤很重要；请将输出视为草稿，而不是最终答案。",
+        "proposed": "适用场景：用描述生成样板代码。您可以编写一条描述所需管道的注释——// wireframe overlay pipeline, no culling——而不是逐行键入 20 行的 VkGraphicsPipelineCreateInfo，并让助手根据您现有的管道代码填写结构，然后检查其结果。审查步骤很重要；请将输出视为草稿，而不是最终答案。"
+      },
+      {
+        "cache_key": "ed3d5e3f88ca71e6a0c469f011231ecaf2a827548ebf626d6fa96a3a33c9bdf1",
+        "reason": "将 Continue 扩展名译成“继续”会被理解为普通动词；第二句也缺少前往该章节的表达。",
+        "status": "needs_review",
+        "english": "The rest of this tutorial assumes your Visual Studio setup has both a solution-aware model (Copilot, for architectural work and cross-file planning) and a local model via Continue (for cost-free iteration on sensitive code). Once both are wired in, continue to Goose & Local Intelligence to set up an autonomous agent and local inference.",
+        "current": "本教程的其余部分假设您的 Visual Studio 设置同时具有解决方案感知模型（Copilot，用于架构工作和跨文件规划）和通过“继续”的本地模型（用于敏感代码的免费迭代）。两者连接完毕后，继续Goose & Local Intelligence 设置自主代理和本地推理。",
+        "proposed": "本教程的其余部分假设您的 Visual Studio 设置同时具有解决方案感知模型（Copilot，用于架构工作和跨文件规划）和通过 Continue 扩展运行的本地模型（用于敏感代码的免费迭代）。两者接入后，前往 Goose & Local Intelligence 章节，设置自主代理和本地推理。",
+        "english_terms": "本教程的其余部分假设您的 Visual Studio 设置同时具有解决方案感知模型（Copilot，用于架构工作和跨文件规划）和通过“继续”的本地模型（用于敏感代码的免费迭代）。两者连接完毕后，继续Goose & Local Intelligence 设置自主代理和本地 inference。"
+      }
+    ],
+    "b00374256ff12a22a0908f4095c1c0470f942432f2dcaaa0e9ec3910b5c003fb": [
+      {
+        "cache_key": "c640187eb2a286a65563ae5446314930cb36c2178d8da7954a0ee9c28fe9b184",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Ask a generic model \"how do I implement a mesh shader for our Renderer class?\" and, if its defaults assume Vulkan 1.0, it may not even recognize what a mesh shader is. With MCP, an assistant pointed at the mcp-Vulkan server can query the actual registry and pick up newer features — mesh shaders, ray tracing, descriptor buffers — that aren’t reliably in its training data. The Vulkan MCP server also serves samples, guide entries, man pages, and other reference material, so the assistant isn’t limited to whatever subset of the ecosystem it happened to see during training.",
+        "current": "询问通用模型“如何为我们的 Renderer 类实现网格 着色器？”而且，如果它的默认值采用 Vulkan 1.0，它甚至可能无法识别网格 着色器是什么。借助 MCP，指向 mcp-Vulkan 服务器的助手可以查询实际注册表并获取更新的功能（网格着色器、光线追踪、描述符缓冲区），而这些功能在其训练数据中并不可靠。Vulkan MCP 服务器还提供示例、指南条目、手册页和其他参考材料，因此助手并不局限于在训练期间碰巧看到的生态系统的任何子集。",
+        "proposed": "询问通用模型“如何为我们的 Renderer 类实现网格 着色器？”，如果它默认假设使用 Vulkan 1.0，它甚至可能无法识别网格 着色器是什么。借助 MCP，指向 mcp-Vulkan 服务器的助手可以查询实际注册表并获取较新的功能（网格着色器、光线追踪、描述符缓冲区），而这些功能在其训练数据中并不可靠。Vulkan MCP 服务器还提供示例、指南条目、手册页和其他参考材料，因此助手并不局限于在训练期间碰巧见过的生态系统的一小部分。",
+        "english_terms": "询问通用模型“如何为我们的 Renderer 类实现 mesh shader？”而且，如果它的默认值采用 Vulkan 1.0，它甚至可能无法识别 mesh shader 是什么。借助 MCP，指向 mcp-Vulkan 服务器的助手可以查询实际注册表并获取更新的功能（mesh shader、ray tracing、descriptor buffer），而这些功能在其训练数据中并不可靠。Vulkan MCP 服务器还提供示例、指南条目、手册页和其他参考材料，因此助手并不局限于在训练期间碰巧看到的生态系统的任何子集。"
+      },
+      {
+        "cache_key": "de4bccaa5ac7ecb97698dddc2fc4481cf72e899292376806fbe497168bd9ece6",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "A common failure mode without it: an assistant suggests a deprecated call like vkCreateDescriptorPool without the pNext structures a modern feature needs. With mcp-Vulkan connected, you can ask it to set its context to a specific Vulkan version (\"Vulkan 1.3, then list the extensions that are core in that version\") and get an answer grounded in that version’s actual spec rather than an average across versions.",
+        "current": "没有它的常见故障模式：助手建议使用像 vkCreateDescriptorPool 这样的已弃用的调用，而没有 pNext 结构现代功能所需的结构。连接 mcp-Vulkan 后，您可以要求它将其上下文设置为特定的 Vulkan 版本（“Vulkan 1.3，然后列出该版本中的核心扩展”），并获得基于该版本的实际规范而不是跨版本的平均值的答案。",
+        "proposed": "没有它时，常见故障模式是：助手可能建议调用 vkCreateDescriptorPool，却没有提供现代功能所需的 pNext 结构。连接 mcp-Vulkan 后，您可以要求它将上下文设置为特定的 Vulkan 版本（“Vulkan 1.3，然后列出该版本中的核心扩展”），并获得基于该版本实际规范而不是跨版本平均值的答案。"
+      },
+      {
+        "cache_key": "c24abe4daa03a463ca6b9587dbc76b9b69aa81c6996a2e83b061f32adc05f8fd",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "The same server can be registered directly in your IDE instead of (or in addition to) Goose. JetBrains CLion and Android Studio users add it through the AI Assistant’s MCP Servers panel; Visual Studio and VS Code users can register it via the Continue or Copilot extensions. See the platform-specific chapters earlier in this section for the exact steps.",
+        "current": "可以直接在 IDE 中注册相同的服务器，而不是（或除了 Goose 之外）。JetBrains CLion 和 Android Studio 用户通过 AI Assistant 的 MCP 服务器面板添加；Visual Studio 和 VS Code 用户可以通过 Continue 或 Copilot 扩展进行注册。有关确切步骤，请参阅本节前面特定于平台的章节。",
+        "proposed": "可以直接在 IDE 中注册相同的服务器，代替（或同时使用）Goose。JetBrains CLion 和 Android Studio 用户通过 AI Assistant 的 MCP 服务器面板添加；Visual Studio 和 VS Code 用户可以通过 Continue 或 Copilot 扩展进行注册。有关确切步骤，请参阅本节前面特定于平台的章节。"
+      }
+    ],
     "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c": [
       {
         "cache_key": "e0a84ae609d1f71aaf87e581b0290b3d73473a34c227fd56016d5a3befcf8981",
@@ -4501,6 +4563,33 @@
         "current": "Vulkan鲁棒性扩展（特别是 VK_EXT_robustness2）提供了宝贵的工具，可使应用程序对未定义行为更具抵御能力。通过将这些扩展与适当的错误处理、验证层和调试工具相结合，可以创建更稳定、更可靠的Vulkan应用程序。",
         "proposed": "Vulkan鲁棒性扩展（特别是 VK_EXT_robustness2）提供了宝贵的工具，可使应用程序更能抵御未定义行为。通过将这些扩展与适当的错误处理、验证层和调试工具相结合，可以创建更稳定、更可靠的Vulkan应用程序。",
         "english_terms": "Vulkan鲁棒性扩展（特别是 VK_EXT_robustness2）提供了宝贵的工具，可使应用程序对未定义行为更具抵御能力。通过将这些扩展与适当的错误处理、validation layer 和调试工具相结合，可以创建更稳定、更可靠的Vulkan应用程序。"
+      }
+    ],
+    "cf3241811fe1981555fb747996811a90cfc567047680f1a9aed1447efe1ddb87": [
+      {
+        "cache_key": "ba7dd706704089208861ad50dbb1384aa60d1461fe527c32518951809ed3ead7",
+        "reason": "英文写的是 ollama.com，但该块的 protected 域名是 llama.com，译文无法准确呈现；请核对占位符。",
+        "status": "needs_review",
+        "english": "Download the installer from ollama.com .",
+        "current": "从  llama.com  下载安装程序。",
+        "proposed": "从 ollama.com 下载安装程序。"
+      },
+      {
+        "cache_key": "86bbd3af06fc636bf1ebb544a95a92514dd38818d93448a552345fea436d42ca",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "3. Putting it together",
+        "current": "3。把它放在一起",
+        "proposed": "3。整合起来"
+      },
+      {
+        "cache_key": "97efc9571bc4436e24eb1b8d9aee1988d6abb95a6af2386a705de6c5c53b2dab",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Even at 4-bit quantization, qwen3-coder:30b needs roughly 20GB of VRAM — more than most consumer GPUs have. On a 16GB GPU running a Vulkan application at the same time, this won’t fit. Use qwen3-coder:14b (~9GB at Q4_K_M) instead if you’re on a 16GB budget.",
+        "current": "即使在 4 位量化下，qwen3-coder:30b 也需要大约 20GB 的 VRAM — 比大多数消费类 GPU 的容量还要多。在同时运行 Vulkan 应用程序的 16GB GPU 上，这是不适合的。如果您的预算为 16GB，请使用 qwen3-coder:14b（在 Q4_K_M 时约为 9GB）。",
+        "proposed": "即使在 4 位量化下，qwen3-coder:30b 也需要大约 20GB 的 VRAM — 比大多数消费类 GPU 的容量还要多。在同时运行 Vulkan 应用程序的 16GB GPU 上，这时并不能装下该模型。如果您的预算为 16GB，请使用 qwen3-coder:14b（在 Q4_K_M 时约为 9GB）。",
+        "english_terms": "即使在 4 位 quantization 下，qwen3-coder:30b 也需要大约 20GB 的 VRAM — 比大多数消费类 GPU 的容量还要多。在同时运行 Vulkan 应用程序的 16GB GPU 上，这是不适合的。如果您的预算为 16GB，请使用 qwen3-coder:14b（在 Q4_K_M 时约为 9GB）。"
       }
     ],
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce": [
@@ -4888,6 +4977,41 @@
         "proposed": "如果在 macOS 上使用最新的 MoltenVK SDK，vk::raii::createInstance 或 vk::raii::Instance 构造函数可能会抛出 vk::Result::eErrorIncompatibleDriver。根据《入门说明》，从 Vulkan SDK 1.3.216 开始，VK_KHR_PORTABILITY_subset 扩展是强制性的。"
       }
     ],
+    "e85296154daf73687c0631efea854dd25919c5124b36c5de38d02ca7fd8efb4e": [
+      {
+        "cache_key": "243a8ba252c90eb70b6439189e45d8377ba6fd39216df1b566d3e5200a0603e3",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "CLion and Android Studio build a full semantic model of your code, not just a text index — a complete Abstract Syntax Tree covering every macro expansion and every header pulled in from the Vulkan SDK. For AI tooling, that’s the most useful thing an IDE can provide, because it’s the difference between an assistant that pattern-matches on text and one that can check its answer against your actual code.",
+        "current": "CLion 和 Android Studio 构建代码的完整语义模型，而不仅仅是文本索引——一个完整的抽象语法树，涵盖每个宏展开以及从 Vulkan SDK 中引入的每个头文件。对于 AI 工具来说，这是 IDE 可以提供的最有用的东西，因为这是对文本进行模式匹配的助手与可以根据实际代码检查其答案的助手之间的区别。",
+        "proposed": "CLion 和 Android Studio 构建代码的完整语义模型，而不仅仅是文本索引——一个完整的抽象语法树，涵盖每个宏展开以及从 Vulkan SDK 中引入的每个头文件。对于 AI 工具来说，这是 IDE 可以提供的最有用的功能，因为这是对文本进行模式匹配的助手与可以根据实际代码检查其答案的助手之间的区别。"
+      },
+      {
+        "cache_key": "b24f8b1d4abb8617bd6e55447f7733223b1390ea054383fd321116d816e9aa0f",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Most AI tools, left to their own devices, treat your code as text: they see VkImageCreateInfo and respond based on patterns learned during training, regardless of whether your engine’s version of that struct matches what’s in memory. If your engine wraps it differently, or you’re on an older SDK, a generic assistant will often suggest members or flags that don’t exist in your build.",
+        "current": "大多数人工智能工具任由其自行处理时，会将您的代码视为文本：它们会看到 VkImageCreateInfo，并根据训练期间学到的模式进行响应，无论您的引擎中该结构的版本是否与内存中的内容匹配。如果您的引擎以不同的方式包装它，或者您使用的是较旧的 SDK，通用助手通常会建议您的构建中不存在的成员或标志。",
+        "proposed": "大多数人工智能工具在没有额外指导时，会将您的代码视为文本：它们会看到 VkImageCreateInfo，并根据训练期间学到的模式进行响应，无论您的引擎中该结构的版本是否与内存中的内容匹配。如果您的引擎以不同的方式包装它，或者您使用的是较旧的 SDK，通用助手通常会建议您的构建中不存在的成员或标志。"
+      },
+      {
+        "cache_key": "fc9bb3ce2924486b88c83ed4ff7ac9e3e838b190cf31d6f60ab53a731f790578",
+        "reason": "中文把 Junie 放在 Gemini 3.1 Pro、Claude 4.6 和 GPT-5.3 的模型列表中，并将 GPT-5.3 错写成位于 Junie 设置中；英文指在 Junie 设置中切换到这些模型之一。末句“通过真正困难的错误进行推理”也不自然。",
+        "status": "needs_review",
+        "english": "Switching models for harder tasks: Gemini 3.1 Flash is a reasonable default, but for something like designing a multi-threaded frame graph, switching to Gemini 3.1 Pro , Claude 4.6 , or GPT-5.3 in Junie’s settings will generally get better results at higher cost. You can switch from the dropdown in the Junie tool window or under Settings > Tools > Junie . Many developers leave Flash as the default for routine work (shader interfaces, unit tests) and switch to a stronger model only when Junie needs to reason through a genuinely hard bug or subsystem design.",
+        "current": "为更困难的任务切换模型： Gemini 3.1 Flash 是一个合理的默认值，但对于设计多线程帧图之类的东西，切换到 Gemini 3.1 Pro、Claude 4.6 或Junie设置中的GPT-5.3一般会以更高的成本获得更好的结果。您可以从 Junie 工具窗口或 Settings > Tools > Junie 下的下拉菜单进行切换。许多开发人员将 Flash 作为日常工作（着色器接口、单元测试）的默认设置，只有当 Junie 需要通过真正困难的错误或子系统设计进行推理时才切换到更强大的模型。",
+        "proposed": "为更困难的任务切换模型：Gemini 3.1 Flash 是一个合理的默认选择，但对于设计多线程帧图之类的任务，在 Junie 设置中切换到 Gemini 3.1 Pro、Claude 4.6 或 GPT-5.3，通常能以更高的成本获得更好的结果。您可以从 Junie 工具窗口或 Settings > Tools > Junie 下的下拉菜单进行切换。许多开发人员将 Flash 作为日常工作（着色器接口、单元测试）的默认模型，只有在 Junie 需要分析真正棘手的错误或子系统设计时，才切换到更强大的模型。",
+        "english_terms": "为更困难的任务切换模型： Gemini 3.1 Flash 是一个合理的默认值，但对于设计多线程帧图之类的东西，切换到 Gemini 3.1 Pro、Claude 4.6 或Junie设置中的GPT-5.3一般会以更高的成本获得更好的结果。您可以从 Junie 工具窗口或 Settings > Tools > Junie 下的下拉菜单进行切换。许多开发人员将 Flash 作为日常工作（shader 接口、单元测试）的默认设置，只有当 Junie 需要通过真正困难的错误或子系统设计进行推理时才切换到更强大的模型。"
+      },
+      {
+        "cache_key": "be1c436a24e4fc977a1d05fe279d5099bfb459c8175ddbc8ddeec17873d1dbe6",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "For a large, multi-file refactor, you may want an external agent like Goose to see the project the way CLion does. The JetBrains IDE MCP plugin exposes the IDE’s internal API for this. A request like \"find every usage of VkFramebuffer and migrate it to the new AttachmentBuilder class\" then goes through the actual indexer rather than a text search, which matters for catching usages buried in template code.",
+        "current": "对于大型多文件重构，您可能需要像 Goose 这样的外部代理来以 CLion 的方式查看项目。JetBrains IDE MCP 插件为此公开了 IDE 的内部 API。像“查找 VkFramebuffer 的所有用法并将其迁移到新的 AttachmentBuilder 类”这样的请求将通过实际索引器而不是文本搜索，这对于捕获隐藏在模板代码中的用法很重要。",
+        "proposed": "对于大型多文件重构，您可能希望像 Goose 这样的外部代理也能像 CLion 那样查看项目。JetBrains IDE MCP 插件为此公开了 IDE 的内部 API。像“查找 VkFramebuffer 的所有用法并将其迁移到新的 AttachmentBuilder 类”这样的请求将通过实际索引器而不是文本搜索，这对于捕获隐藏在模板代码中的用法很重要。"
+      }
+    ],
     "eabd9fdb23125219d58ec9972098aecdf4c787c689a6093f0abcb7ccf488adc6": [
       {
         "cache_key": "1c10094a480a1019f8d9693caa7ea91396fa556f2936d14b44658e7a00f1ad98",
@@ -4935,6 +5059,17 @@
         "current": "这些统一值需要在管道创建期间通过创建 vk::PipelineLayout 对象来指定。尽管我们在以后的章节中不会使用它们，但我们仍然需要创建一个空的管线布局。",
         "proposed": "这些 uniform 值需要在管线创建期间通过创建 vk::PipelineLayout 对象来指定。尽管我们在以后的章节中不会使用它们，但我们仍然需要创建一个空的 管线布局。",
         "english_terms": "这些统一值需要在管道创建期间通过创建 vk::PipelineLayout 对象来指定。尽管我们在以后的章节中不会使用它们，但我们仍然需要创建一个空的 pipeline layout。"
+      }
+    ],
+    "f16ba86794ae74d4f2b65f46247149479397129c038460ee193ba7bc7ef9db9a": [
+      {
+        "cache_key": "94e79377f40f172115211d7cf9862229e5619aadd293fc99cf41b477b3c747e6",
+        "reason": "原译“假设 Apple 设置为 Xcode 26 原生完成……”句法和语义均不清，且“继续 Goose & Local Intelligence”缺少“阅读/前往”等衔接；需重译整句才能准确表达设置前提及后续步骤。",
+        "status": "needs_review",
+        "english": "The rest of this tutorial assumes an Apple setup with Xcode 26’s native completion for Swift/C++ bridging, an agent like Goose (backed by a cloud model such as Claude 4.6) for cross-file refactoring, and a local model via Ollama/MLX for fast iteration. Once these are in place, continue to Goose & Local Intelligence to finish setting up the agent and local inference.",
+        "current": "本教程的其余部分假设 Apple 设置为 Xcode 26 原生完成 Swift/C++ 桥接，使用 Goose 等代理（由 Claude 4.6 等云模型支持）进行跨文件重构，以及通过 Ollama/MLX 进行快速迭代的本地模型。这些到位后，继续Goose & Local Intelligence 完成代理和本地推理的设置。",
+        "proposed": "本教程其余部分假定 Apple 环境已配置好：使用 Xcode 26 的原生补全来完成 Swift/C++ 桥接，使用 Goose 等代理（由 Claude 4.6 等云模型提供支持）进行跨文件重构，并通过 Ollama/MLX 使用本地模型进行快速迭代。完成这些设置后，继续阅读 Goose & Local Intelligence，完成代理和本地推理的设置。",
+        "english_terms": "本教程的其余部分假设 Apple 设置为 Xcode 26 原生完成 Swift/C++ 桥接，使用 Goose 等代理（由 Claude 4.6 等云模型支持）进行跨文件重构，以及通过 Ollama/MLX 进行快速迭代的本地模型。这些到位后，继续Goose & Local Intelligence 完成代理和本地 inference 的设置。"
       }
     ],
     "f4d99b2d84ccc884c9079138f5eb4dbf643aaaa07b9573f3bb3c81acd50cf1a0": [
@@ -5148,9 +5283,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 137,
-  "pending": 308,
-  "priority_pending": 308,
+  "processed": 142,
+  "pending": 303,
+  "priority_pending": 303,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
