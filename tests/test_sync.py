@@ -131,6 +131,33 @@ class MirrorTests(unittest.TestCase):
         self.assertIn('data-term="swap chain"', restored)
         self.assertIn('href="/?page=next"', restored)
 
+    def test_acronyms_are_protected_only_for_google(self):
+        block = BeautifulSoup(
+            '<p><em>BLASes</em> and TLASes on GPUs. See <code>GPUs</code>, '
+            'VK_TEST_BLAS and https://example.org/GPUs/.</p>', 'html.parser').p
+        source, tokens = sync.prepare_translation(block, {})
+        cache_key = sync.translation_key(source, tokens, "g")
+        self.assertIn("BLASes", source)
+        request, protected = sync.prepare_google_request(source, tokens)
+        self.assertEqual(sync.translation_key(source, tokens, "g"), cache_key)
+        self.assertEqual(len(protected), len(tokens) + 3)
+        self.assertNotIn("BLASes", request)
+        restored = sync.restore_translation(request, protected)
+        self.assertEqual(restored, '<em>BLAS</em> and TLAS on GPU. See <code>GPUs</code>, '
+                                   'VK_TEST_BLAS and https://example.org/GPUs/.')
+
+    def test_google_retries_cannot_drop_or_replace_a_protected_acronym(self):
+        request, protected = sync.prepare_google_request("Create BLASes.", {})
+        translator = sync.GoogleTranslator(delay=0)
+        translator.translate_many = Mock(return_value=["创建 BLAD。"])
+        translator.translate_rpc = Mock(return_value=["创建 __VT00000__ __VT00000__。"])
+        translator.translate = Mock(return_value="创建 __VT00000__。")
+        result = sync.translate_validated_batch(translator, [("item", {"text": request, "tokens": protected})])
+        translator.translate_many.assert_called_once_with(["Create __VT00000__."])
+        translator.translate_rpc.assert_called_once_with([request])
+        translator.translate.assert_called_once_with(request)
+        self.assertEqual(result, [("item", "创建 BLAS。", None)])
+
     def test_missing_token_rejected(self):
         with self.assertRaises(ValueError):
             sync.restore_translation("translation omitted the API token", {"__VT00000__": "<code>vkCreateInstance</code>"})

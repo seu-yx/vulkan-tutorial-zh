@@ -1,5 +1,7 @@
 import json
 from pathlib import Path
+import subprocess
+import sys
 from tempfile import TemporaryDirectory
 import unittest
 
@@ -10,6 +12,53 @@ from scripts.term_views import project_term_views
 
 
 class TranslationQualityTests(unittest.TestCase):
+    def test_acronym_audit_writes_locations_before_stopping_publication(self):
+        page = {'id': 'example', 'title': 'BLASes', 'titleZh': 'BLAD', 'html': (
+            '<div class="vt-pair"><h2 id="instances" class="vt-en">BLAS instances</h2>'
+            '<h2 class="vt-zh">BLAD 实例</h2></div>'
+            '<div class="vt-pair"><p class="vt-en">A TLAS references the BLASes.</p>'
+            '<p class="vt-zh">TLAS 引用所有BLAD。</p></div>'
+        )}
+        catalog = {'pages': [{'id': 'example'}], 'navigation': [
+            {'title': 'BLAS', 'titleZhHtml': '<span>BLAD</span>'},
+        ]}
+        with TemporaryDirectory() as directory:
+            data = Path(directory)
+            (data / 'pages').mkdir()
+            (data / 'pages/example.json').write_text(json.dumps(page), encoding='utf-8')
+            (data / 'catalog.json').write_text(json.dumps(catalog), encoding='utf-8')
+            output = data / 'quality.json'
+            script = Path(__file__).resolve().parents[1] / 'scripts/audit_translation_quality.py'
+            result = subprocess.run([sys.executable, str(script), '--data', str(data), '--output', str(output)],
+                                    capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('expected BLAS, found BLAD', result.stdout)
+            issues = json.loads(output.read_text(encoding='utf-8'))['acronymMismatches']
+        self.assertEqual([row['scope'] for row in issues], ['pageTitle', 'body', 'body', 'navigation'])
+        self.assertEqual({(row['actual'], row['expected']) for row in issues}, {('BLAD', 'BLAS')})
+        self.assertEqual((issues[2]['page'], issues[2]['pair'], issues[2]['anchor']), ('example', 2, 'instances'))
+        self.assertEqual(issues[3]['navigationIndex'], 0)
+
+    def test_acronym_audit_accepts_plural_forms_and_ignores_protected_examples(self):
+        page = {'id': 'example', 'title': 'GPUs', 'titleZh': 'GPU', 'html': (
+            '<div class="vt-pair"><p class="vt-en">BLASes on multiple GPUs.</p>'
+            '<p class="vt-zh">多个 GPU 上的 BLAS。</p></div>'
+            '<div class="vt-pair"><p class="vt-en">BLASes</p>'
+            '<p class="vt-zh">示例 <code>BLAD</code>、<a href="/BLAD">BLAD</a>。</p></div>'
+            '<div class="vt-pair"><p class="vt-en">BLASes</p>'
+            '<p class="vt-zh">标识符 vk::BLAD。</p></div>'
+            '<div class="vt-pair"><p class="vt-en">BLASes</p>'
+            '<p class="vt-zh">路径 assets/BLAD.txt。</p></div>'
+            '<div class="vt-pair"><p class="vt-en">Our processor supports BLAS.</p>'
+            '<p class="vt-zh">处理器（CPU）支持 BLAS。</p></div>'
+        )}
+        with TemporaryDirectory() as directory:
+            data = Path(directory)
+            (data / 'pages').mkdir()
+            (data / 'pages/example.json').write_text(json.dumps(page), encoding='utf-8')
+            (data / 'catalog.json').write_text(json.dumps({'pages': [{'id': 'example'}]}), encoding='utf-8')
+            self.assertEqual(audit(data)['acronymMismatches'], [])
+
     def check_pair(self, english, chinese):
         soup = BeautifulSoup(f'<div class="vt-en">{english}</div><div class="vt-zh">{chinese}</div>', 'html.parser')
         return untranslated_emphasis(soup.select_one('.vt-en'), soup.select_one('.vt-zh'))

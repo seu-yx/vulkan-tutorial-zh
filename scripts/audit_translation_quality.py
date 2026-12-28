@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Find untranslated emphasis and repeated English terms in the generated reader text."""
+"""Check reader text for changed acronyms, untranslated emphasis and repeated terms."""
 from __future__ import annotations
 
 import argparse
 from collections import defaultdict
+from html import escape
 import json
 from pathlib import Path
 import re
@@ -11,8 +12,10 @@ import re
 from bs4 import BeautifulSoup, NavigableString
 
 if __package__:
+    from .acronyms import acronym_mismatches
     from .term_views import project_term_views
 else:
+    from acronyms import acronym_mismatches
     from term_views import project_term_views
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -100,17 +103,29 @@ def audit(data):
     bilingual = 0
     findings = []
     repeated = []
+    mismatches = []
     title_blocks, title_locations = [], []
+
+    def check_label(title, text, markup, location):
+        if not text and not markup:
+            return
+        english = BeautifulSoup(f'<span>{escape(title)}</span>', 'html.parser').span
+        chinese = BeautifulSoup(f'<span>{markup or escape(text)}</span>', 'html.parser').span
+        location.update(heading=title, anchor=None, english=title)
+        for mismatch in acronym_mismatches(english, chinese):
+            mismatches.append({**location, 'chinese': chinese.get_text(), **mismatch})
+        if markup:
+            title_blocks.append(chinese)
+            title_locations.append(location)
+
     for metadata in pages:
         page_id = metadata['id']
         page = json.loads((data / 'pages' / (page_id + '.json')).read_text(encoding='utf-8'))
         soup = BeautifulSoup(page['html'], 'html.parser')
         title = page.get('title', metadata.get('title', page_id))
         title_html = page.get('titleZhHtml') or metadata.get('titleZhHtml')
-        if title_html:
-            title_blocks.append(BeautifulSoup(title_html, 'html.parser'))
-            title_locations.append({'scope': 'pageTitle', 'page': page_id, 'heading': title,
-                                    'anchor': None, 'english': title})
+        check_label(title, page.get('titleZh') or metadata.get('titleZh'), title_html,
+                    {'scope': 'pageTitle', 'page': page_id})
         blocks, locations = [], []
         for pair_number, pair in enumerate(soup.select('.vt-pair'), 1):
             english = pair.find(class_='vt-en', recursive=False)
@@ -118,6 +133,12 @@ def audit(data):
             if english is None or chinese is None:
                 continue
             bilingual += 1
+            for mismatch in acronym_mismatches(english, chinese):
+                mismatches.append({
+                    'scope': 'body', 'page': page_id, 'pair': pair_number,
+                    **heading_location(english, pair, title), **mismatch,
+                    'english': english.get_text(' ', strip=True), 'chinese': chinese.get_text(),
+                })
             leaked = untranslated_emphasis(english, chinese)
             if leaked:
                 findings.append({
@@ -134,11 +155,8 @@ def audit(data):
             repeated.extend(scan_projected_terms(blocks, locations, trim=True))
 
     for index, entry in enumerate(catalog.get('navigation', [])):
-        if entry.get('titleZhHtml'):
-            title_blocks.append(BeautifulSoup(entry['titleZhHtml'], 'html.parser'))
-            title_locations.append({'scope': 'navigation', 'page': entry.get('id'),
-                                    'navigationIndex': index, 'heading': entry['title'],
-                                    'anchor': None, 'english': entry['title']})
+        check_label(entry['title'], entry.get('titleZh'), entry.get('titleZhHtml'),
+                    {'scope': 'navigation', 'page': entry.get('id'), 'navigationIndex': index})
     if title_blocks:
         repeated.extend(scan_projected_terms(title_blocks, title_locations, trim=False))
     return {
@@ -147,6 +165,7 @@ def audit(data):
         'affectedPages': len({item['page'] for item in findings}),
         'findings': findings,
         'repeatedTerms': repeated,
+        'acronymMismatches': mismatches,
     }
 
 
@@ -161,7 +180,14 @@ def main():
     print(f"Audited {report['pages']} pages and {report['bilingualBlocks']} bilingual blocks. "
           f"Found untranslated emphasis in {len(report['findings'])} blocks across "
           f"{report['affectedPages']} pages and repeated English terms in "
-          f"{len(report['repeatedTerms'])} reader locations. Report: {args.output}")
+          f"{len(report['repeatedTerms'])} reader locations. "
+          f"Acronym mismatches: {len(report['acronymMismatches'])}. Report: {args.output}")
+    for issue in report['acronymMismatches'][:10]:
+        location = issue['page'] or f"navigation[{issue['navigationIndex']}]"
+        print(f"{location} ({issue['scope']}, {issue['heading']}): "
+              f"expected {issue['expected']}, found {issue['actual']}")
+    if report['acronymMismatches']:
+        raise SystemExit("Correct the acronym mismatches before publishing.")
 
 
 if __name__ == '__main__':
