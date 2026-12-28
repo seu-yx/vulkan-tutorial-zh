@@ -905,6 +905,7 @@
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
     "17758798f27a1629041894b3961aca890876761e91abb52dbae8e76c65e737e2",
     "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449",
+    "19da2f3a5fca080d9bba1a09df2acfb16b5427fc409799fee745f3ed3cc77cf2",
     "1a63ff9519c9f668fdfcdbcf50075180e49c0fcbd95127deaadabcd4f43e239f",
     "1b66a45e1c76708735f5ffa759a33f288901a87edbd3003740987e7b55aa3c72",
     "1bdf17fac50409c5201e450b02c833bd9cf38c9c9e038305048dc30a56e480e8",
@@ -968,6 +969,7 @@
     "7cc7db3633609de2b8af5d1e4a6904e6a4e2e5d6a11697d9b0214462a913e5cb",
     "81970770d7dbd0d5e9792b7d95c31affcf7a14570a3ae05a53dc726dc71e5674",
     "819fe254dcc9702d8dbbc00c1a51fd18c4fa6ce06c8b25ac27bb51cc35c7b58e",
+    "8518dedcd51881e8fa297738c6c687f8b6284eca6aca15e113f63b87afada7cc",
     "852c5b3cab84878022d68149815a3be75cf8e8f69568c0114445ed9e026efbef",
     "8c8e1e066f901ab3860fe85e04b27a8e4ae8fdbff17ca1a0756b81dba3aaf940",
     "8cb9ab745e50bf55c7012e22eb5dc888463649d875a83d6279c783a2ef546811",
@@ -976,6 +978,7 @@
     "8f4f3161e9b953a3f167ba8fd0e0af04cc64a47238eabc317ea1aca60fd6c988",
     "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa",
     "95affc6a6cdbb7c3db350c94437744330eecba94c6ef9d7a8e38af3b45f50c8b",
+    "96165c4502fd8859ba464550714d29592fa350fa4f133ef1d72b8f1abdfb6be7",
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9",
     "99ec6ca297e0d7943eea771b67a0bbcc7a6efe7aebd435320ad4c08aa541cb8b",
     "9f96c120d765b7719c53f4c95343d128a55e9c7d002e45718c2bc5f7a7292bde",
@@ -1001,8 +1004,10 @@
     "b6656038d675d809b1161bb02321d66bbc6ca8c85bbf895308d89f072bbebf97",
     "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
     "b7fe0d09ae778a742b68402e42bca214069f613ed2011671a6639d68a5ec1ac0",
+    "b9b4d8984ed4bbcae09e0941b5dac0b8dd265432309658e2a21d6dabbb03bcc4",
     "bcb4579dc45f5f7fcc3155a425d8967d5b57a43c4e36a5ec2d540511d54004bd",
     "bd5f9130b1e2bbd4cfa44400477f6552d3b447327384c2d40eae057d53a11c64",
+    "be946f2bc997a2716cde294a8ea9702ab6c575ce0ab001a0bdb121c6ef4cc857",
     "c06e1fc562a4bc56e0d52aeadf5567af6156e8070c18d6d815fc1e5f14d544e5",
     "c0c239dac74159eca3fddd18e5f6075a2110a47f8bacf9d9ad292b2a2e8e467e",
     "c1ed23ee96b145e1bec897059a204f1d64e48cac8d488015a9ff5ec9a81f8841",
@@ -1074,7 +1079,6 @@
     "16214eb128b449e215ce9e5a5f19b6c2481a745e11382455846c52d63e6d8c90",
     "189349e1a6cc01bd18b67cd07f9b51ede362ba241874df842361db9965da1b53",
     "1896518720e626cd3b88970c66181235402919bea51739e5194faa50d9f5a407",
-    "19da2f3a5fca080d9bba1a09df2acfb16b5427fc409799fee745f3ed3cc77cf2",
     "1b31af6d32c50ef83505b29b04d52ef35fc5d8d474fd98562a84abf0de6d198c",
     "1b9f190ccc3ab7734db40a5107125f068cf5a68eb8132c5825a0b76ef7311cbe",
     "1c22fc5557be188d350608cf97b511c72c2c33f2dcf11f9a1b0f9a9a2d66db14",
@@ -1196,7 +1200,6 @@
     "824576dd28b0ba9e181a97e562bc918ef575befb513accb3f9344b89d48bfa4a",
     "82f68d3c07afddb6497a402705956373c8fa1367df641e6cbce8970c31fda1ca",
     "8437a27ed3846847504c114525a591c93bf3757d30776b8962218ed9e36d2e06",
-    "8518dedcd51881e8fa297738c6c687f8b6284eca6aca15e113f63b87afada7cc",
     "8606e126d479cb7a36b137fb9214aa9bacde7448b133880c35d9f79623b636d4",
     "8644a9b5316310e01041a86cc08f13955407d76808d7cb2f3def4113383efee4",
     "874d0cfa8758d1f8a17c56cf93b4dfc7ef822f6fc1ef56d6f13afd3456aeb773",
@@ -1217,7 +1220,6 @@
     "9567dd64c98068e816b06ee3dd4a0b379ffdda66b1fd65061161eb3d56ce2a98",
     "95b6eab6a60f0a08b2687177c5a8257e8bfc460b81fdb3ecfe10be367d37be3b",
     "95be8b8e0e1efa195688c6d609c1dc982a5a373f922bb6eda9042ef2aa775b54",
-    "96165c4502fd8859ba464550714d29592fa350fa4f133ef1d72b8f1abdfb6be7",
     "9693303dcea501792abfb0b23dece1ac72601e355549313b78bad8e4f1f22c45",
     "9739a778f86ae545d8de4b216af448272435a26fcea62d543203d39ad90bf594",
     "98783fee69044b1af85aefa232ac4f8c2da0635b81ab28374ca5ef08b62fb2fe",
@@ -1257,12 +1259,10 @@
     "b6bfeeb2d42f7ca5430abee23a4332c70743f536a6d0bb43b2e44880257b210f",
     "b6dfce5e2b6f25e035e6e5cd96392e867c259929338d1e885828de63d9d8c09d",
     "b72b43e7d8eb28b82731cd41d2b1acf228a16296922b83e36668a6f438717d94",
-    "b9b4d8984ed4bbcae09e0941b5dac0b8dd265432309658e2a21d6dabbb03bcc4",
     "ba513444ba503cb3cc855439811be015901d36bb7543586b8929c74b2965ffb5",
     "ba5c03ef8cfb052e6e05ca3aed8c8edc88ae5392428e50fd3c4ab10f49f91275",
     "bccc26c74368369bc330caec2b5ade5d7372968b360b6ccc648ce57511ff887e",
     "bdfe13517973030f18cd942db00ee53c2489f6bd28333b976b44ae61d913cd80",
-    "be946f2bc997a2716cde294a8ea9702ab6c575ce0ab001a0bdb121c6ef4cc857",
     "bee9827679c64e704d0333d0d192de057b46a426e1e68536f3b9e650369a1f64",
     "bee9923382754f85858d0ddfae3650b0db84b7a2a228521ff6124350e77957c8",
     "c2c633f0c303e78818c8a037de6d738a8352ab1e9e7c6c8523f77911364d9c2d",
@@ -1648,6 +1648,43 @@
         "current": "我们在 createSyncObjects 中创建信号量，其类型设置为 eTimeline。我们仍然在每帧飞行中保留一个 栅栏 ，但它发挥了其通常的作用，即限制 CPU 可以领先 GPU 多远——它与对图形进行计算排序无关，这完全是时间线信号量的工作：",
         "proposed": "我们在 createSyncObjects 中创建 信号量，其类型设置为 eTimeline。我们仍然为每个在途帧保留一个 栅栏，但它发挥了其通常的作用，即限制 CPU 可以领先 GPU 多远——它与对图形进行计算排序无关，这完全是 时间线信号量 的工作：",
         "english_terms": "我们在 createSyncObjects 中创建 semaphore，其类型设置为 eTimeline。我们仍然在每帧飞行中保留一个 fence ，但它发挥了其通常的作用，即限制 CPU 可以领先 GPU 多远——它与对图形进行计算排序无关，这完全是 timeline semaphore 的工作："
+      }
+    ],
+    "19da2f3a5fca080d9bba1a09df2acfb16b5427fc409799fee745f3ed3cc77cf2": [
+      {
+        "cache_key": "16e5af2cb1ba5e48ea75975794294d6dd987146b8af0564281e4357112a391cf",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The main failure mode with AI-assisted development is using the wrong kind of model for the wrong kind of work — asking a fast local model to make an architectural call it doesn’t have the context for, or burning a slow, expensive reasoning model on boilerplate it doesn’t need. Matching the model to the phase avoids most of that.",
+        "current": "人工智能辅助开发的主要失败模式是使用错误的模型来完成错误的工作——要求快速的本地模型进行没有上下文的架构调用，或者在不需要的样板文件上烧毁缓慢、昂贵的推理模型。将模型与阶段相匹配可以避免大部分情况。",
+        "proposed": "人工智能辅助开发的主要失败模式是使用错误的模型来完成错误的工作——要求快速的本地模型做出它没有足够上下文支持的架构决策，或者把缓慢、昂贵的推理模型耗在它不需要处理的样板代码上。将模型与阶段相匹配可以避免大部分情况。"
+      },
+      {
+        "cache_key": "6018896bdfe74657013d9449a213a58e90a6e817af51914bfee265f0b827627d",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Phase 3: Refactoring and review. Use an agent (such as Goose) for larger, multi-file migrations — moving legacy code to newer patterns, and checking that a new feature doesn’t quietly break existing synchronization or violate Vulkan 1.3/1.4 best practices.",
+        "current": "第 3 阶段：重构和审查。 使用代理（例如 Goose）进行更大的多文件迁移 — 将遗留代码移动到更新的模式，并检查新功能不会悄悄破坏现有同步或违反 Vulkan 1.3/1.4 最佳实践。",
+        "proposed": "第 3 阶段：重构和审查。 使用代理（例如 Goose）进行更大的多文件迁移 — 将遗留代码移动到更新的模式，并确认新功能不会悄悄破坏现有 同步，也不会违反 Vulkan 1.3/1.4 最佳实践。",
+        "english_terms": "第 3 阶段：重构和审查。 使用代理（例如 Goose）进行更大的多文件迁移 — 将遗留代码移动到更新的模式，并检查新功能不会悄悄破坏现有 synchronization 或违反 Vulkan 1.3/1.4 最佳实践。"
+      },
+      {
+        "cache_key": "9879c7f6a2c0e402f77499b2d5e2b07f23f5c16ac731afeef34204122762d8ff",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Phase 3: Refactoring : Using an agent to check the implementation for synchronization hazards and confirm memory usage matches the hardware limits established earlier via the Context Bridge.",
+        "current": "第 3 阶段：重构: 使用代理检查同步危险的实现，并确认内存使用情况与之前通过上下文桥建立的硬件限制相匹配。",
+        "proposed": "第 3 阶段：重构: 使用代理检查实现中的 同步 隐患，并确认内存使用情况与之前通过上下文桥建立的硬件限制相匹配。",
+        "english_terms": "第 3 阶段：重构: 使用代理检查 synchronization 危险的实现，并确认内存使用情况与之前通过上下文桥建立的硬件限制相匹配。"
+      },
+      {
+        "cache_key": "48ef96784def05f727e0e5553cf697e2c1c562b9e6ac2a117a915a7c6f15cd9f",
+        "reason": "“verbose parts”意为繁琐或冗长的部分，“详细部分”容易被理解为内容详尽，建议人工核对。",
+        "status": "needs_review",
+        "english": "Phase 2: Implementation. Use a fast, code-specialized model (such as Qwen 3-Coder) to generate the verbose parts — [protected code] structures, descriptor set boilerplate, and Slang/HLSL shader code.",
+        "current": "阶段 2：实现. 使用快速、代码专用模型（例如 Qwen 3-Coder）生成详细部分 — VkPipeline 结构、描述符集样板文件和Slang/HLSL 着色器代码。",
+        "proposed": "阶段 2：实现。使用快速、代码专用模型（例如 Qwen 3-Coder）生成繁琐部分——VkPipeline 结构、描述符集样板代码以及 Slang/HLSL 着色器代码。",
+        "english_terms": "阶段 2：实现. 使用快速、代码专用模型（例如 Qwen 3-Coder）生成详细部分 — VkPipeline 结构、descriptor set 样板文件和 Slang/HLSL shader 代码。"
       }
     ],
     "1b66a45e1c76708735f5ffa759a33f288901a87edbd3003740987e7b55aa3c72": [
@@ -3300,6 +3337,34 @@
         "english_terms": "在事件浏览器中，您应该看到确认 dynamic rendering 设置正确的调用："
       }
     ],
+    "8518dedcd51881e8fa297738c6c687f8b6284eca6aca15e113f63b87afada7cc": [
+      {
+        "cache_key": "ee0e74cba22e44665eb22c9ca5af3746802ccb4d6c9df0b3f3025de0e0d21606",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Getting past a black screen is only the first hurdle. Once you have images rendering, the next round of problems shows up as flickering, jagged shadows, or texture anomalies — usually the visible signature of a state error or synchronization hazard somewhere in the pipeline.",
+        "current": "克服黑屏只是第一个障碍。一旦图像开始渲染，下一轮问题就会表现为闪烁、锯齿状阴影或纹理异常——通常是管线中某处状态错误或同步危险的可见表现。",
+        "proposed": "克服黑屏只是第一个障碍。一旦图像开始渲染，下一轮问题就会表现为闪烁、锯齿状阴影或纹理异常——通常是管线中某处状态错误或同步隐患的可见表现。",
+        "english_terms": "克服黑屏只是第一个障碍。一旦 image 开始 rendering，下一轮问题就会表现为闪烁、锯齿状阴影或 texture 异常——通常是 pipeline 中某处状态错误或 synchronization 危险的可见表现。"
+      },
+      {
+        "cache_key": "2facd46d8c2d447a1bba20c39216fd8c8613441248f11c8c7165658c9b81012f",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Capture the evidence. Take a 4K screenshot of the artifact. If it’s a flickering or motion-based bug, capture a short recording or a sequence of frames so the model can see how it changes over time.",
+        "current": "捕获证据。对伪影进行4K屏幕截图。如果是闪烁或基于运动的错误，请录制一小段视频或一系列帧，以便模型可以看到它随时间的变化。",
+        "proposed": "捕获证据。拍摄伪影的4K屏幕截图。如果是闪烁或基于运动的错误，请录制一小段视频或一系列帧，以便模型可以看到它随时间的变化。"
+      },
+      {
+        "cache_key": "a48b6c0d489a72e3b162ad2020712f4f129225ea831addc6ba292c0ab82da0ca",
+        "reason": "中文将“通常恢复稳定性”强化成“通常能消除闪烁”，改变了原文对修复效果的表述。",
+        "status": "needs_review",
+        "english": "Likely cause: a near plane set too small relative to the far plane (say, [protected code] near vs [protected code] far) loses depth precision in a 24-bit depth buffer. Moving the near plane to something like [protected code] usually restores stability. A model shown the screenshot can suggest this, but you should confirm the actual near/far values in your code before changing them.",
+        "current": "可能原因：近裁剪面距离相对于远裁剪面过小（例如近平面为 0.0001f、远平面为 10000.0f），导致 24 位深度缓冲区的精度不足。将近平面移到 0.1f 这样的距离通常能消除闪烁。模型看过截图后可能会给出这个建议，动手修改前仍应核实代码中实际采用的远近裁剪面距离。",
+        "proposed": "可能原因：近平面相对于远平面设置得过小（例如近平面为 0.0001f、远平面为 10000.0f），会降低 24 位深度缓冲区的深度精度。将近平面调整到 0.1f 左右通常可以恢复稳定性。模型查看截图后可能会提出这一建议，但在修改前应先确认代码中的实际近平面和远平面数值。",
+        "english_terms": "可能原因：近裁剪面距离相对于远裁剪面过小（例如近平面为 0.0001f、远平面为 10000.0f），导致 24 位 depth buffer 的精度不足。将近平面移到 0.1f 这样的距离通常能消除闪烁。模型看过截图后可能会给出这个建议，动手修改前仍应核实代码中实际采用的远近裁剪面距离。"
+      }
+    ],
     "852c5b3cab84878022d68149815a3be75cf8e8f69568c0114445ed9e026efbef": [
       {
         "cache_key": "59cd33573eac522bfd2aacb2e6776631613d00acd8825e8fd4066cf3b11cb397",
@@ -3763,6 +3828,25 @@
         "current": "纹理 Atlasing：将多个小纹理组合成一个较大的纹理以减少状态变化",
         "proposed": "纹理图集：将多个小纹理组合成一个较大的纹理以减少状态变化",
         "english_terms": "texture Atlasing：将多个小 texture 组合成一个较大的 texture 以减少状态变化"
+      }
+    ],
+    "96165c4502fd8859ba464550714d29592fa350fa4f133ef1d72b8f1abdfb6be7": [
+      {
+        "cache_key": "0de5f6e18b33b9db3588ae0b0f4841d26691c4acf106cfde6917f93721fafe88",
+        "reason": "“具有图形意识的人”把 graphics-aware one 误译成了人，而非具备图形领域能力的模型；标题末尾还保留了英文句点。",
+        "status": "needs_review",
+        "english": "Domain vocabulary. A general-purpose VLM might describe \"lines\" on a model; a graphics-aware one distinguishes aliasing, shadow acne, and texture bleeding. A quick test is to show it a clear example of one of these and see whether it names it correctly.",
+        "current": "领域词汇.通用VLM可能描述模型上的“线”；具有图形意识的人可以区分锯齿、阴影痤疮和纹理出血。一个快速测试是向它展示其中一个的清晰示例，并查看它的命名是否正确。",
+        "proposed": "领域词汇。通用视觉语言模型可能会把模型上的瑕疵描述为“线条”；具备图形领域知识的模型则能区分锯齿、阴影痤疮和纹理出血。一个快速测试方法是给它看其中一种瑕疵的清晰示例，看看它能否正确命名。",
+        "english_terms": "领域词汇.通用VLM可能描述模型上的“线”；具有图形意识的人可以区分锯齿、阴影痤疮和 texture 出血。一个快速测试是向它展示其中一个的清晰示例，并查看它的命名是否正确。"
+      },
+      {
+        "cache_key": "d07aec0d356c2bc5d0ac47e037c1ab42ce70fb06bc6286c3e9373799a4dfd258",
+        "reason": "模型名称 Claude 被音译成“克劳德”，不如保留英文名称准确；建议人工核对并保留原名。",
+        "status": "needs_review",
+        "english": "Claude 4.6 / GPT-5.3",
+        "current": "克劳德 4.6 / GPT-5.3",
+        "proposed": "Claude 4.6 / GPT-5.3"
       }
     ],
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9": [
@@ -4443,6 +4527,17 @@
         "current": "Vulkan 的统一内存模型创造了传统分离方法无法比拟的效率机会。当图形、音频和物理处理共享内存空间时，我们消除了昂贵的数据传输，否则会在 CPU 和 GPU 之间重复传输信息。这种共享内存架构实现了复杂的交互——物理模拟可以直接影响粒子系统，音频处理可以响应视觉效果，并且所有系统可以无缝地协同工作。",
         "proposed": "Vulkan 的统一内存模型创造了传统分离方法无法比拟的效率优势。当图形、音频和物理处理共享内存空间时，我们消除了昂贵的数据传输，否则就需要在 CPU 和 GPU 之间重复传输信息。这种共享内存架构实现了复杂的交互——物理模拟可以直接影响粒子系统，音频处理可以响应视觉效果，并且所有系统可以无缝地协同工作。",
         "english_terms": "Vulkan 的统一 memory model 创造了传统分离方法无法比拟的效率机会。当图形、音频和物理处理 shared memory 空间时，我们消除了昂贵的数据传输，否则会在 CPU 和 GPU 之间重复传输信息。这种共享内存架构实现了复杂的交互——物理模拟可以直接影响粒子系统，音频处理可以响应视觉效果，并且所有系统可以无缝地协同工作。"
+      }
+    ],
+    "b9b4d8984ed4bbcae09e0941b5dac0b8dd265432309658e2a21d6dabbb03bcc4": [
+      {
+        "cache_key": "118df7ae15a4dc6e69aeb8c4798f2fa7d34bf05c6383d0a8b260d459a3071c0c",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "A single visual symptom in Vulkan can have several unrelated causes. Flickering might be a synchronization hazard, a depth-testing error, or a swapchain acquisition race. A missing mesh might be back-face culling, a wrong vertex buffer offset, or a shader stage mismatch. A multimodal assistant can narrow this down — for example, recognizing that triangles popping in and out looks like Z-fighting, and suggesting you check your near/far plane ratio against your depth buffer precision. It’s a way to generate plausible candidates faster; you still verify against the validation layers and RenderDoc.",
+        "current": "Vulkan 中的单一视觉症状可能有多个不相关的原因。闪烁可能是同步危险、深度测试错误或交换链采集竞赛。丢失的网格可能是背面剔除、错误的顶点缓冲区偏移或着色器阶段不匹配。多模态助手可以缩小范围——例如，识别出三角形时隐时现看起来像 Z-fighting，并建议您根据深度缓冲区精度检查近/远平面比率。这是一种更快地产生可信候选人的方法；您仍然根据验证层和 RenderDoc 进行验证。",
+        "proposed": "Vulkan 中的单一视觉症状可能有多个不相关的原因。闪烁可能是 同步 风险、深度测试错误或 交换链 获取竞态。丢失的网格可能是背面剔除、错误的 顶点缓冲区 偏移或 着色器阶段不匹配。多模态助手可以缩小范围——例如，识别出三角形时隐时现看起来像 Z-fighting，并建议您根据深度缓冲区精度检查近/远平面比率。这有助于更快地提出可能的诊断方向；您仍然根据 验证层 和 RenderDoc 进行验证。",
+        "english_terms": "Vulkan 中的单一视觉症状可能有多个不相关的原因。闪烁可能是 synchronization 危险、深度测试错误或 swapchain 采集竞赛。丢失的网格可能是 back-face culling、错误的 vertex buffer 偏移或 shader stage 不匹配。多模态助手可以缩小范围——例如，识别出三角形时隐时现看起来像 Z-fighting，并建议您根据 depth buffer 精度检查近/远平面比率。这是一种更快地产生可信候选人的方法；您仍然根据 validation layer 和 RenderDoc 进行验证。"
       }
     ],
     "bcb4579dc45f5f7fcc3155a425d8967d5b57a43c4e36a5ec2d540511d54004bd": [
@@ -5356,9 +5451,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 147,
-  "pending": 298,
-  "priority_pending": 298,
+  "processed": 152,
+  "pending": 293,
+  "priority_pending": 293,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
