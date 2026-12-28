@@ -912,6 +912,7 @@
     "1c129627b8a7e3f4eeba7acbbd4b96a39507bd557607ed9997f3b077488c8249",
     "21fb3dd7248d57ef2f221c5209d6f3eb1386ffb5c42d1b2e9388ffd54efc3397",
     "2212e46829f7fc452fb799ac76349f16b754a5eda85cd86c7f36d229d3192bac",
+    "23b66f1d992e45a975c9328265fc50b5ce15f6d6cddf2e810a1282d0e593a541",
     "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562",
     "2676af5a6c88b7540ae6837f946ee7c3b29526e817690e3b2b76daea38d7999c",
     "291c97cec3c90533ae71e10bb1e2be910845bb90c2d43832d7192f5a551cbb7f",
@@ -927,6 +928,7 @@
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "3973123169e85d3cd046b5378000f6ec4e2893ace03e646d2aaf9a9cd1b32c58",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
+    "44ccdcadc29e2008dfdfb3aad4b2e4aa0ba0b44b8e963644ee352e283111f85e",
     "46316733c3f31bc8c2c3c20a459e5c52e10e58e2b02ac879f91ad5af6da6d165",
     "49e461167f9a292637de8a004fc37479090d7b48b43528dae8cb2fcc44a11ea9",
     "4a311916afeda792270980e3a705331c81d7ecc8ae6c86c321b54c801235eb3e",
@@ -991,6 +993,7 @@
     "a62fba85fb9e24773daea2d0688584fbeb92c5041713810d02afab8ab297fec0",
     "a63ccb8dc2df55a6b398b54e1ea533cfd22076f88e84ee7e9ab4eca62a3435a4",
     "a6f65f9b30746ddcc560da748b6045d639855da60657cf9df449b15cfabe8372",
+    "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d",
     "a817da6da3555a9ea13395361b09d7bc271c38ecb8a51db1163b1647d11f1863",
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "aac87860514a3fb61879bc6a18e71baed1c17f9be9e42b72cb0feafe716104cf",
@@ -1002,6 +1005,7 @@
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
     "b46b092ed829371c2c1426c79f939468b8cd381b9c0861bfecaf5d0c1623225b",
     "b6656038d675d809b1161bb02321d66bbc6ca8c85bbf895308d89f072bbebf97",
+    "b6dfce5e2b6f25e035e6e5cd96392e867c259929338d1e885828de63d9d8c09d",
     "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589",
     "b7fe0d09ae778a742b68402e42bca214069f613ed2011671a6639d68a5ec1ac0",
     "b9b4d8984ed4bbcae09e0941b5dac0b8dd265432309658e2a21d6dabbb03bcc4",
@@ -1016,6 +1020,7 @@
     "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47",
     "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14",
     "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af",
+    "cc23e5ce0d16e9a652f3089b0a5797f258c9aea03bac64caf84216f6d2d22aea",
     "cf3241811fe1981555fb747996811a90cfc567047680f1a9aed1447efe1ddb87",
     "d06d53dc287950f09cb4abfdf82978fb9c3a30ad84f7a3c8e9da1076fcd071ce",
     "d1ca7e02b19d10b3f9dda627171ccdce471329d78be3d091eac65ee4d5be70be",
@@ -1090,7 +1095,6 @@
     "216b31cc224b3e0076af49b9354f650af7d23cd8613c8d42e976107cbcd15bc0",
     "21e495c7083f20cdd66beed2ee24a7424f1475f5a406e8044bb9448e1065bb07",
     "2363df42a065124a3e5d8b8582ada0e980143a64886978dc86d3159fa965f2cb",
-    "23b66f1d992e45a975c9328265fc50b5ce15f6d6cddf2e810a1282d0e593a541",
     "2413ace5e1e7906b793723124aaf1381db3052603b67714b9f7c3efbe356daf2",
     "2473c805041e245c92e90f8af4bddcfaf1d82b277c79c994ad413efed1e39578",
     "25ac583a689cdd82fb13590d9b6509c65d4a97e0828917190c6bc448d39e7e48",
@@ -1127,7 +1131,6 @@
     "427a99f6ceadf4a4dce9abc525a1f5566d843bbc31480180cbf3e9a7f896411f",
     "43d51317ff222cf615fff88feb7ee5c26bbeffbc1c751b6b159e67f87c764dfc",
     "43f80cc207b85a802c1397d32c06510b42919eec4304f281668c7ec3418376ce",
-    "44ccdcadc29e2008dfdfb3aad4b2e4aa0ba0b44b8e963644ee352e283111f85e",
     "44f99e3eb5d718ee7d45d69065a5db5f24e236f1b43f96fd2e092a42e6ef319f",
     "454320d4a21920bc14e30a2434e6875c6653809f04b5cae7d61a7766fde7f857",
     "45d340c990934560c1cef3ce016e55fd79d04fd164e37fa70cecaa0a85a48031",
@@ -1236,7 +1239,6 @@
     "a4685fc8595464d5efbf99805c1e35b215f1a25b7c5a2e757f320614927b10ee",
     "a5cdbc8ad4e6ec89a1411e52202353dbc241d3cd48fb9da35c8a82028424e14d",
     "a7201bff025dc3c03710441f707b23e235ebbaac5c4ec8dab595c451419b464c",
-    "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d",
     "a7e54d83ddb5b2315d9d4f4faea95ecaccd66cf4bcdb070352c65ac13b1bc968",
     "a91ff9a87935b4d10b0c248ba06d6f4151f0b7ca25529a9905c36cf8a0b06433",
     "a99297b13df2fd8fbded0aced0d37cc524a3c6daea90369407ad8db21973b7ac",
@@ -1257,7 +1259,6 @@
     "b538213ae47b281223b96c2f4f7f932181903bf04c5242a4790495d19d2bb345",
     "b652de0b2ee3c6186257f20340c99febd824e2b3fbb22708f8b2c696017d847f",
     "b6bfeeb2d42f7ca5430abee23a4332c70743f536a6d0bb43b2e44880257b210f",
-    "b6dfce5e2b6f25e035e6e5cd96392e867c259929338d1e885828de63d9d8c09d",
     "b72b43e7d8eb28b82731cd41d2b1acf228a16296922b83e36668a6f438717d94",
     "ba513444ba503cb3cc855439811be015901d36bb7543586b8929c74b2965ffb5",
     "ba5c03ef8cfb052e6e05ca3aed8c8edc88ae5392428e50fd3c4ab10f49f91275",
@@ -1273,7 +1274,6 @@
     "cb9c19f42ed6e081cc992876282d9beef1e38af1894a6921d89934bd8a2d705d",
     "cbd380b3d921b7283b1c65c3a5945f8e2a5479883ad482e01d22c517a4ee8638",
     "cbe707121397e533d8025d10061d8c133e39f2e2cbbb51336dd69ed963e2cb60",
-    "cc23e5ce0d16e9a652f3089b0a5797f258c9aea03bac64caf84216f6d2d22aea",
     "ccd0d4e1d666ced1e573655625d40063e20886bef47a05962c76f4ca729d4b37",
     "cdda463d270af657b4d4d55d6ea1a558550d5a8153ad4a5b521c0ba8a75b2d85",
     "cec6edd984de09b805fceacf7cf9db428ef7b9ab2c210c6619ed88c703bc5c8d",
@@ -1866,6 +1866,43 @@
         "english_terms": "mipmap 和 LOD — 稳定 texture sampling 和各向异性的实用指南。"
       }
     ],
+    "23b66f1d992e45a975c9328265fc50b5ce15f6d6cddf2e810a1282d0e593a541": [
+      {
+        "cache_key": "8eabf702faae8e42103a95a786bb3b25fa09f9b9b254b468efc213636617be31",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Vulkan debugging is usually a search problem: you get a cryptic Validation Layer Error (VUID) , or worse, a black screen, and you have to trace through pipeline state, synchronization barriers, and shader logic to find the one bit that’s wrong.",
+        "current": "Vulkan 调试通常是一个搜索问题：您会得到一个神秘的 验证层错误 (VUID)，或更糟糕的是，黑屏，您必须检查管线状态、同步障碍和着色器逻辑，以找到出错的那一处。",
+        "proposed": "Vulkan 调试通常是一个搜索问题：您会得到一个神秘的 验证层 错误 (VUID)，或更糟糕的是，黑屏，您必须检查管线状态、同步屏障和着色器逻辑，以找到出错的那一处。",
+        "english_terms": "Vulkan 调试通常是一个搜索问题：您会得到一个神秘的 validation layer 错误 (VUID)，或更糟糕的是，黑屏，您必须检查 pipeline state、synchronization 障碍和 shader 逻辑，以找到出错的那一处。"
+      },
+      {
+        "cache_key": "f2df27a6cb5cb0b1e5ce3b9562d8685c4b0d251532866d088b5e6a4fcc006eb3",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "VUID Auto-Fix : Turning a raw validation error string into a targeted code fix.",
+        "current": "VUID 自动修复: 将原始验证错误字符串转换为目标代码修复。",
+        "proposed": "VUID 自动修复: 将原始验证错误字符串转换为有针对性的代码修复。"
+      },
+      {
+        "cache_key": "8045a12c9f9101c2882ad49e2c8f2ee02c7c72ec1296fc0874fa49a7285c8535",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "By the end, you’ll have a repeatable process for working through Vulkan validation and rendering bugs with an assistant in the loop.",
+        "current": "最后，您将拥有一个可重复的流程，通过循环中的助手来处理 Vulkan 验证和渲染错误。",
+        "proposed": "最后，您将拥有一个可重复的流程，在助手参与下处理 Vulkan 验证和渲染错误。",
+        "english_terms": "最后，您将拥有一个可重复的流程，通过循环中的助手来处理 Vulkan 验证和 rendering 错误。"
+      },
+      {
+        "cache_key": "5e08a750a87fe381cf13b3385889e540c711017924e62ae7695ce914093ec5bb",
+        "reason": "reader.off 中“或Slang逻辑”缺少术语间空格，与 reader.on 及英文不一致。",
+        "status": "needs_review",
+        "english": "Reasoning about shader values. Taking the input values for a specific failing pixel and checking them against your HLSL or Slang logic to catch mistakes the compiler wouldn’t flag.",
+        "current": "关于着色器值的推理。 获取特定失败像素的输入值，并根据 HLSL 或Slang逻辑检查它们，以捕获编译器不会标记的错误。",
+        "proposed": "关于着色器值的推理。获取特定失败像素的输入值，并根据 HLSL 或 Slang 逻辑检查它们，以捕获编译器不会标记的错误。",
+        "english_terms": "关于 shader 值的推理。 获取特定失败像素的输入值，并根据 HLSL 或 Slang 逻辑检查它们，以捕获编译器不会标记的错误。"
+      }
+    ],
     "26471b43e5e25019df3baa25a7996d5906726f2352361e07bcc92e3cdc8d0562": [
       {
         "cache_key": "94b59d597918a43b163755903474b2d619efcc1c97a154cf4b805125ec28315d",
@@ -2203,6 +2240,26 @@
         "current": "vk::CommandBufferUsageFlagBits::eRenderPassContinue：这是一个辅助 命令缓冲区，将完全位于单个渲染通道内。",
         "proposed": "vk::CommandBufferUsageFlagBits::eRenderPassContinue：这是一个辅助命令缓冲区，将完全位于单个渲染通道内。",
         "english_terms": "vk::CommandBufferUsageFlagBits::eRenderPassContinue：这是一个 secondary command buffer，将完全位于单个 render pass 内。"
+      }
+    ],
+    "44ccdcadc29e2008dfdfb3aad4b2e4aa0ba0b44b8e963644ee352e283111f85e": [
+      {
+        "cache_key": "d6ed98c33ab76a9659a2b2dec409cc6c082d1a7d102746ea84f277be3b3dea40",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Apply the fix and re-run your application. If the validation layer stays quiet, the fix worked.",
+        "current": "应用修复并重新运行您的应用程序。如果验证层保持安静，则修复有效。",
+        "proposed": "应用修复并重新运行您的应用程序。如果 验证层 不再报错，则修复有效。",
+        "english_terms": "应用修复并重新运行您的应用程序。如果 validation layer 保持安静，则修复有效。"
+      },
+      {
+        "cache_key": "67cb9a621d5582066b88c1f921a7d691339766ec114224b65b9d87e6b3b4ba60",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Using AI to bridge validation errors and source code cuts out a lot of the manual cross-referencing between the spec, the error string, and your code. It’s still worth checking the reasoning, especially for anything touching memory layout or synchronization — but for routine VUID triage, it saves real time.",
+        "current": "使用 AI 来桥接验证错误和源代码，可以消除规范、错误字符串和代码之间的大量手动交叉引用。仍然值得检查其推理，特别是对于任何涉及内存布局或同步的内容 - 但对于常规 VUID 分类，它可以节省实时时间。",
+        "proposed": "使用 AI 来桥接验证错误和源代码，可以消除规范、错误字符串和代码之间的大量手动交叉引用。仍然值得检查其推理，特别是对于任何涉及内存布局或 同步 的内容 - 但对于常规 VUID 分类，它可以节省不少时间。",
+        "english_terms": "使用 AI 来桥接验证错误和源代码，可以消除规范、错误字符串和代码之间的大量手动交叉引用。仍然值得检查其推理，特别是对于任何涉及内存布局或 synchronization 的内容 - 但对于常规 VUID 分类，它可以节省实时时间。"
       }
     ],
     "46316733c3f31bc8c2c3c20a459e5c52e10e58e2b02ac879f91ad5af6da6d165": [
@@ -4210,6 +4267,25 @@
         "proposed": "硬件很巧妙。学会与硬件协同思考，才能成为更高效的图形工程师。"
       }
     ],
+    "a73e6bcccec53f9a36bb05b3206ee3698ba2e3f009d4ba8a1afbcb8af95f189d": [
+      {
+        "cache_key": "54a7cb0af6ad2a628f6230e1a386cbb4b4697e3703de6a57945f7b7d52885bde",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Synchronization strategy. State the required VkImageMemoryBarrier2 transitions for each stage of the feature explicitly. This is the part of Vulkan development most likely to go wrong, and writing it down during planning gives the model something concrete to implement against later, instead of guessing.",
+        "current": "同步策略. 明确说明该功能每个阶段所需的 VkImageMemoryBarrier2 转换。这是 Vulkan 开发中最有可能出错的部分，在规划期间将其写下来可以为模型提供一些具体的东西以便稍后实施，而不是猜测。",
+        "proposed": "同步 策略. 明确说明该功能每个VkImageMemoryBarrier2转换。这是Vulkan开发中最有可能出错的部分，在规划期间将其写下来可以为模型提供明确的实施依据，而不是猜测。",
+        "english_terms": "synchronization 策略. 明确说明该功能每个阶段所需的 VkImageMemoryBarrier2 转换。这是 Vulkan 开发中最有可能出错的部分，在规划期间将其写下来可以为模型提供一些具体的东西以便稍后实施，而不是猜测。"
+      },
+      {
+        "cache_key": "2dad5d7e2be70122a6d4faa75a3d79df5199772d7429ea26dc748f91ea830d7d",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Interface boundaries. How does the new feature interact with your existing VulkanDevice , Swapchain , or CommandPool wrappers? Giving the model your existing class signatures up front means the generated code is more likely to fit your engine instead of requiring a rewrite to integrate.",
+        "current": "接口边界.新功能如何与现有的VulkanDevice、Swapchain或CommandPool包装器交互？预先为模型提供现有的类签名意味着生成的代码更有可能适合您的引擎，而不需要重写才能集成。",
+        "proposed": "接口边界.新功能如何与现有的VulkanDevice、Swapchain或CommandPool包装器交互？预先为模型提供现有的类签名意味着生成的代码更有可能适合您的引擎，而无需为集成而重写。"
+      }
+    ],
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d": [
       {
         "cache_key": "cd2e7c91ec33a4669e05bcdb19db8d06530e94048ca8aee64f2c3cc4075d3c42",
@@ -4466,6 +4542,57 @@
         "english_terms": "这不是一个您应该尝试从引擎内部解决的错误。这是按设计工作的机制。要实际观看此代码呈现一个框架，您需要在没有其他任何东西拥有显示的独占所有权的地方运行它。在 Linux 工作站上，这意味着一个没有运行任何合成器的裸虚拟终端。现实世界中更常见的情况是根本无法运行桌面环境的单板硬件 - Raspberry Pi 或 NVIDIA Jetson 闪存有最小的无头 Linux image，并设置为在启动时直接启动应用程序，这是此模式的教科书目标，无论是 Pi 4 或 5 上的 Mesa 的 V3D 驱动程序，还是 Jetson 上的 NVIDIA 自己的 Tegra/L4T 驱动程序。在该设置中，一开始就没有启动合成器，因此没有会​​话需要处理：此代码对 vkCreateDisplayPlaneSurfaceKHR 进行的第一次调用也是向显示器请求任何内容的第一件事，并且它得到了它所要求的内容。"
       }
     ],
+    "b6dfce5e2b6f25e035e6e5cd96392e867c259929338d1e885828de63d9d8c09d": [
+      {
+        "cache_key": "02d7d39b327cd4a9409f0d79599c7ae47bbce27167bf0cdbf1529835895f0842",
+        "reason": "“仅次于……的遗产”误解了 legacy next to，原文是说 Vulkan 1.0 的做法相较于动态渲染已显过时。",
+        "status": "needs_review",
+        "english": "Vulkan best practices shift over time. What was standard in Vulkan 1.0 — a VkRenderPass and VkFramebuffer for every small subpass — is now considered legacy next to Vulkan 1.3’s Dynamic Rendering.",
+        "current": "Vulkan 最佳实践随着时间的推移而变化。Vulkan 1.0 中的标准——每个小子通道都有一个 VkRenderPass 和 VkFramebuffer——现在被认为是仅次于 Vulkan 1.3 的动态渲染的遗产。",
+        "proposed": "Vulkan 最佳实践会随时间演变。Vulkan 1.0 中曾经的标准做法——每个小子通道都使用 VkRenderPass 和 VkFramebuffer——如今相较于 Vulkan 1.3 的动态渲染已显过时。",
+        "english_terms": "Vulkan 最佳实践随着时间的推移而变化。Vulkan 1.0 中的标准——每个小 subpass 都有一个 VkRenderPass 和 VkFramebuffer——现在被认为是仅次于 Vulkan 1.3 的 dynamic rendering 的遗产。"
+      },
+      {
+        "cache_key": "37458c37418cba1a01b8abd13d1c4b7ac258f2301a1341cf4f13255b7007c361",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The VkGraphicsPipelineCreateInfo to use VkPipelineRenderingCreateInfo .",
+        "current": "使用 VkPipelineRenderingCreateInfo 的 VkGraphicsPipelineCreateInfo。",
+        "proposed": "使用VkPipelineRenderingCreateInfo更新VkGraphicsPipelineCreateInfo。"
+      },
+      {
+        "cache_key": "3c2161f14cb671fd10f36e1fc3a367a41719ffc70cabb9767e1e766b4bd7a763",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "The vkCmdBeginRenderPass call to vkCmdBeginRendering .",
+        "current": "vkCmdBeginRenderPass 调用 vkCmdBeginRendering。",
+        "proposed": "将vkCmdBeginRenderPass调用替换为vkCmdBeginRendering。"
+      },
+      {
+        "cache_key": "bcb468dad0fc7345a74825e8dfd6dea1b0c7cb8cb3add7861f7837486fb8fcbe",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Read the code and work out the dependency chain.",
+        "current": "阅读代码并计算出依赖链。",
+        "proposed": "阅读代码并梳理依赖链。"
+      },
+      {
+        "cache_key": "5a6b2c03b2fc7ed8a3a01b2b558466ba7384ed5d8c2a9216afd9fea8e1aa7eee",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Run the build ( ninja , or whatever your project uses).",
+        "current": "运行构建（ninja，或您的项目使用的任何内容）。",
+        "proposed": "运行构建（ninja，或您的项目使用的任何构建工具）。"
+      },
+      {
+        "cache_key": "71fe8ec7913ca922c70479df981988fe00ee4024705e4c36c35d35284f09ce84",
+        "reason": "“修复包含”不自然；此处 include 指 C++ 的包含指令。",
+        "status": "needs_review",
+        "english": "Fix the include and rebuild.",
+        "current": "修复包含并重建。",
+        "proposed": "修复 include 指令并重新构建。"
+      }
+    ],
     "b713ebf5693d32a53b6c565e96f57fc88fabf7fe1208c58a66488ecf5cde1589": [
       {
         "cache_key": "67247a93057cc9c38bebdf5e01084a72c8fee12c0a52e46f1967a796fd62175f",
@@ -4635,15 +4762,6 @@
         "current": "为了将所有内容放在一起，我们需要提交命令缓冲区以在 GPU 上构建 BLAS。这是通过命令缓冲区的 buildAccelerationStructuresKHR() 方法完成的，该方法获取构建信息和范围。该范围增加了一次性构建多个几何图形的灵活性，但这里每个 BLAS 只有一个几何图形，因此保持简单：",
         "proposed": "为了将所有内容放在一起，我们需要提交 命令缓冲区 以在 GPU 上构建 BLAS。这是通过 命令缓冲区 的 buildAccelerationStructuresKHR() 方法完成的，该方法接收构建信息和范围。该范围让我们可以灵活地一次构建多个几何体，但这里每个 BLAS 只有一个几何图形，因此保持简单：",
         "english_terms": "为了将所有内容放在一起，我们需要提交 command buffer 以在 GPU 上构建 BLAS。这是通过 command buffer 的 buildAccelerationStructuresKHR() 方法完成的，该方法获取构建信息和范围。该范围增加了一次性构建多个几何图形的灵活性，但这里每个 BLAS 只有一个几何图形，因此保持简单："
-      },
-      {
-        "cache_key": "e2e217a5a949da0a91493b1e1763cc75b792cc6e8c019759faaccad50e763df5",
-        "reason": "英文写的是 BLASes，但受保护字段对应的译文为“BLAD”，与原文术语不符，无法通过编辑占位符修正。",
-        "status": "needs_review",
-        "english": "Done! You have now created a TLAS that references all the BLASes for the submeshes in the model. The TLAS is ready to be used in ray queries in the fragment shader.",
-        "current": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAD。TLAS 已准备好用于片元着色器中的光线查询。",
-        "proposed": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAS。TLAS 已准备好用于片元着色器中的光线查询。",
-        "english_terms": "完毕！您现在已经创建了一个 TLAS，它引用模型中子网格的所有 BLAD。TLAS 已准备好用于 fragment shader 中的 ray query。"
       }
     ],
     "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47": [
@@ -4712,6 +4830,33 @@
         "current": "Vulkan鲁棒性扩展（特别是 VK_EXT_robustness2）提供了宝贵的工具，可使应用程序对未定义行为更具抵御能力。通过将这些扩展与适当的错误处理、验证层和调试工具相结合，可以创建更稳定、更可靠的Vulkan应用程序。",
         "proposed": "Vulkan鲁棒性扩展（特别是 VK_EXT_robustness2）提供了宝贵的工具，可使应用程序更能抵御未定义行为。通过将这些扩展与适当的错误处理、验证层和调试工具相结合，可以创建更稳定、更可靠的Vulkan应用程序。",
         "english_terms": "Vulkan鲁棒性扩展（特别是 VK_EXT_robustness2）提供了宝贵的工具，可使应用程序对未定义行为更具抵御能力。通过将这些扩展与适当的错误处理、validation layer 和调试工具相结合，可以创建更稳定、更可靠的Vulkan应用程序。"
+      }
+    ],
+    "cc23e5ce0d16e9a652f3089b0a5797f258c9aea03bac64caf84216f6d2d22aea": [
+      {
+        "cache_key": "b5a60f24bcbfde4ac33d5ddef4de6b73c3d829373286c17aa1e5c8ffd61b97d5",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "This is where it’s worth switching from a high-reasoning cloud model to a faster, code-specialized local model — something like Qwen 3-Coder (30B) or Mistral-Nemo (12B). These models are well suited to the repetitive parts of Vulkan: descriptor set updates, pipeline state objects, and shader logic, with fast enough turnaround to stay in a tight edit-and-check loop.",
+        "current": "这就是值得从高推理云模型切换到更快、代码专用的本地模型的地方——比如 Qwen 3-Coder (30B) 或 Mistral-Nemo (12B)。这些模型非常适合 Vulkan 的重复部分：描述符集更新、管线状态对象和着色器逻辑，具有足够快的周转时间以保持在紧密的编辑和检查循环中。",
+        "proposed": "这就是值得从高推理云模型切换到更快、代码专用的本地模型的地方——比如 Qwen 3-Coder (30B) 或 Mistral-Nemo (12B)。这些模型非常适合 Vulkan 中重复性较高的任务：描述符集 更新、管线状态对象和 着色器 逻辑，响应速度也足够快，能保持紧凑的编辑和检查循环。",
+        "english_terms": "这就是值得从高推理云模型切换到更快、代码专用的本地模型的地方——比如 Qwen 3-Coder (30B) 或 Mistral-Nemo (12B)。这些模型非常适合 Vulkan 的重复部分：descriptor set 更新、pipeline state 对象和 shader 逻辑，具有足够快的周转时间以保持在紧密的编辑和检查循环中。"
+      },
+      {
+        "cache_key": "278a682f9b8ae38f378de2af44c8ee81083b438a53ca2381e4ffbef00bcd9563",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Implementing a feature works better as a series of small, focused requests than one large generation.",
+        "current": "通过一系列小的、集中的请求来实现一项功能比一次大型的生成效果更好。",
+        "proposed": "通过一系列小而专注的请求来实现一项功能，比一次大型生成效果更好。"
+      },
+      {
+        "cache_key": "6de7bcbc1cc3afd6933c3ec6e7a138a08f408c693ddb598e2c0778221bfb767d",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Point the local model at bloom_design.md . Prompt: \"Generate the BloomRenderer.hpp header. Use the VulkanDevice wrapper and implement the recordDownsampleCommand and recordUpsampleCommand methods as defined in our design doc.\" Result: a header that follows your engine’s RAII conventions and naming, which you should still skim before accepting.",
+        "current": "将本地模型指向 bloom_design.md。Prompt: “生成 BloomRenderer.hpp 标头。使用 VulkanDevice 包装器并实现我们设计文档中定义的 recordDownsampleCommand 和 recordUpsampleCommand 方法。”Result: 遵循引擎的 RAII 约定和命名的标头，在接受之前您仍应略读。",
+        "proposed": "将本地模型指向 bloom_design.md。Prompt: “生成 BloomRenderer.hpp 标头。使用 VulkanDevice 包装器并实现我们设计文档中定义的 recordDownsampleCommand 和 recordUpsampleCommand 方法。”Result: 生成的标头遵循引擎的 RAII 约定和命名，您仍应在接受之前略读。"
       }
     ],
     "cf3241811fe1981555fb747996811a90cfc567047680f1a9aed1447efe1ddb87": [
@@ -5451,9 +5596,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 152,
-  "pending": 293,
-  "priority_pending": 293,
+  "processed": 157,
+  "pending": 288,
+  "priority_pending": 288,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
