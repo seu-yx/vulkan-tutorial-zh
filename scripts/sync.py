@@ -27,11 +27,13 @@ from urllib.error import URLError, HTTPError
 from bs4 import BeautifulSoup, NavigableString
 
 if __package__:
+    from .acronyms import ACRONYM_RE
     from .translation_cache import cache_path, import_cache, export_cache
     from .terminology import TermAnnotator
 else:
     # Direct CLI execution and importlib-based checks both resolve this sibling module.
     sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from acronyms import ACRONYM_RE
     from translation_cache import cache_path, import_cache, export_cache
     from terminology import TermAnnotator
 
@@ -192,6 +194,23 @@ def prepare_translation(block, glossary):
     plain = re.sub(r"<[^>]*>", lambda match: protect(match.group(0)), inner)
     plain = re.sub(r"\s+", " ", html.unescape(plain)).strip()
     return plain, tokens
+
+
+def prepare_google_request(original, tokens):
+    """Shield technical abbreviations after the v5 cache and review lookup."""
+    request_tokens = dict(tokens)
+
+    def protect(match):
+        token = f"__VT{len(request_tokens):05d}__"
+        request_tokens[token] = match.group(1)
+        return token
+
+    # Adjacent markup markers must not obscure acronym boundaries. Leave URL
+    # paths intact, even when a component looks like a plural (e.g. /GPUs/).
+    pieces = re.split(r"(__VT[0-9]{5}__|(?i:https?://|www\.)(?:(?!__VT[0-9]{5}__)[^\s<>])+)", original)
+    for index in range(0, len(pieces), 2):
+        pieces[index] = ACRONYM_RE.sub(protect, pieces[index])
+    return "".join(pieces), request_tokens
 
 
 def restore_translation(translated: str, tokens: dict[str, str]):
@@ -554,6 +573,11 @@ def sync(args):
             value = restore_translation(reviewed[key], tokens)
         else:
             value = html.escape(seed) if seed else cache.get(key)
+        if value is None:
+            text, request_tokens = prepare_google_request(original, tokens)
+            if text != original and not re.search(r"[A-Za-z]", TOKEN_RE.sub("", text)):
+                # Acronym-only labels need no request, including in navigation.
+                value = cache[key] = restore_translation(text, request_tokens)
         if value is not None:
             if title:
                 page["titleZh"] = BeautifulSoup(value, "html.parser").get_text()
@@ -561,7 +585,7 @@ def sync(args):
                 inject(target, value, reviewed_source=key in reviewed)
             page["translated"] += 1
         else:
-            job = jobs.setdefault(key, {"text": original, "tokens": tokens, "targets": []})
+            job = jobs.setdefault(key, {"source": original, "text": text, "tokens": request_tokens, "targets": []})
             if target is not None: target["data-vt-key"] = key
             job["targets"].append((page, key, title))
         page["total"] += 1
@@ -737,7 +761,7 @@ def sync(args):
                             failures += 1
                             continue
                         job = jobs.pop(key)
-                        database.execute("INSERT OR REPLACE INTO translations VALUES (?,?,?,?)", (key, job["text"], value, utcnow()))
+                        database.execute("INSERT OR REPLACE INTO translations VALUES (?,?,?,?)", (key, job["source"], value, utcnow()))
                         cache[key] = value
                         for page, target_key, title in job["targets"]:
                             if title: page["titleZh"] = BeautifulSoup(value, "html.parser").get_text()

@@ -534,6 +534,75 @@ class ChapterWorkflowTests(unittest.TestCase):
         block.restore("署名")
         self.assertEqual(block.chinese.get_text(), "署名")
 
+    def test_only_the_source_verified_acronym_in_a_proposal_is_accepted(self):
+        english = "The TLAS references all the BLASes for this model."
+        chinese = '这个 TLAS 引用模型中的所有 BLAD，供<span class="vt-term" data-term="ray query">光线查询</span>使用。'
+        self.add_page("ray", english=english, chinese=chinese)
+        chapter = polish.load_chapter(self.data, "ray", {})
+        block = chapter.editable["1"]
+        current = block.chinese.get_text()
+        proposed = current.replace("BLAD", "BLAS")
+        for bad in (proposed.replace("所有", "部分"), proposed.replace("BLAS", "BVH")):
+            self.assertIsNone(block.verified_proposal(bad))
+        with self.assertRaises(ValueError):
+            block.restore(block.draft.replace("⟦1⟧", "⟦1=TLAS⟧"))
+        answer = {**confirmed(chapter.metadata),
+                  "issues": {"1": {"reason": "原文使用 BLASes。", "proposed": proposed}}}
+        entries, rows, _ = polish.review_chapter(chapter, answer, {})
+        self.assertEqual((rows[0]["status"], rows[0]["polished"]), ("edited", proposed))
+        self.assertEqual(polish.apply_cache(self.data, self.pages, entries), (1, 1))
+        self.assertEqual(polish.apply_cache(self.data, self.pages, entries), (0, 0))
+        page = json.loads(self.page_file("ray").read_text(encoding="utf-8"))
+        self.assertIn("BLASes", page["html"])
+        self.assertNotIn("BLAD", page["html"])
+        self.assertIn('data-term="ray query"', page["html"])
+        # A later Chinese wording change must retain the verified spelling on a fresh build.
+        self.add_page("ray", english=english, chinese=chinese)
+        chapter = polish.load_chapter(self.data, "ray", entries)
+        revised = chapter.editable["1"].draft.replace("这个", "该")
+        updated, _, _ = polish.review_chapter(chapter, confirmed(chapter.metadata, {"1": revised}), entries)
+        self.assertEqual(polish.apply_cache(self.data, self.pages, updated), (1, 1))
+        self.assertIn("该 TLAS 引用模型中的所有 BLAS", self.page_file("ray").read_text(encoding="utf-8"))
+
+    def test_recover_exact_old_acronym_issue_without_resubmitting_the_chapter(self):
+        self.add_page("ray", english="Reference the BLASes.", chinese="引用这些 BLAD。")
+        with patch.object(polish, "copilot", side_effect=self.unchanged):
+            self.run_auto()
+        chapter = polish.load_chapter(self.data, "ray", {})
+        block = chapter.editable["1"]
+        state = polish.read_state(self.state)
+        unresolved = {"cache_key": "c" * 64, "reason": "待核对原文。"}
+        state["review_issues"][chapter.key] = [unresolved, {
+            "cache_key": block.key, "reason": "拼写有误。", "status": "needs_review",
+            "english": block.english, "current": "引用这些 BLAD。", "proposed": "引用这些 BLAS。",
+        }]
+        polish.write_json(self.state, state)
+        with patch.object(polish, "copilot") as model:
+            report = self.run_auto()
+            self.assertEqual(len(report["recovered_acronyms"]), 1)
+            self.assertEqual(report["review_issues"], {chapter.key: [unresolved]})
+            self.assertEqual(self.run_auto()["recovered_acronyms"], [])
+            model.assert_not_called()
+        self.assertIn("引用这些 BLAS。", self.page_file("ray").read_text(encoding="utf-8"))
+
+    def test_acronym_upgrade_also_applies_after_a_cached_prose_edit(self):
+        self.add_page("ray", english="After initialization use these BLASes.",
+                      chinese="完成初始化以后再使用这些 BLAD。")
+        block = polish.load_chapter(self.data, "ray", {}).editable["1"]
+        draft = block.draft.replace("初始化以后", "初始化后")
+        self.assertEqual(polish.apply_cache(self.data, self.pages, {block.key: draft}), (1, 1))
+        upgraded = {block.key: draft.replace("⟦0⟧", "⟦0=BLAS⟧")}
+        self.assertEqual(polish.apply_cache(self.data, self.pages, upgraded), (1, 1))
+        self.assertEqual(polish.apply_cache(self.data, self.pages, upgraded), (0, 0))
+        self.assertIn("完成初始化后再使用这些 BLAS。", self.page_file("ray").read_text(encoding="utf-8"))
+
+    def test_cannot_change_other_acronyms_or_code_using_a_source_hint(self):
+        for chinese in ("这个 TLAS。", "这个 <code>BLAD</code>。", '这个 <a href="/BLAD">BLAD</a>。',
+                        "两个 BLAD 和 BLAD。", "两个 BLAD 和 TLAD。"):
+            with self.subTest(chinese=chinese):
+                block = first_paragraph(chinese, english="Use the BLASes.")
+                self.assertIsNone(block.acronym_correction())
+
 
 class CopilotAdapterTests(unittest.TestCase):
     def test_full_long_chapter_goes_through_stdin_not_windows_argv(self):

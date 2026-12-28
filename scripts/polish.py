@@ -22,15 +22,19 @@ from tempfile import TemporaryDirectory
 from bs4 import BeautifulSoup, NavigableString
 
 if __package__:
+    from .acronyms import acronym_mismatches
     from .audit_translation_quality import repeated_term_phrases
     from .term_views import project_term_views
 else:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from acronyms import acronym_mismatches
     from audit_translation_quality import repeated_term_phrases
     from term_views import project_term_views
 
 ROOT = Path(__file__).resolve().parents[1]
 MARKER = re.compile(r"⟦\d+⟧")
+# Only the local reviewer can add an abbreviation to a cache marker.
+CORRECTION = re.compile(r"⟦(0|[1-9][0-9]{0,5})=([A-Z]{3,})⟧")
 PROTECTED = re.compile(
     r"https?://[^\s<>]+|[+\-−]?[0-9０-９]+(?:[.．][0-9０-９]+)+"
     r"|[+\-−]?[A-Za-z0-9_]+(?:[.:+/\-]+[A-Za-z0-9_]+)*|[０-９≤≥≠=×÷%％°±−<>]"
@@ -61,7 +65,8 @@ protected 字段按顺序解释占位符。不要把这些内容再写进译文�
 有术语的块提供 reader.off（默认中文）和 reader.on（保留所有英文术语），对照 English 检查。display_findings 是脚本发现的疑似重复，请结合原意判断；有误时写入 issues，说明哪种显示有问题及具体词组。若只是显示问题，勿为掩盖问题而改正文。
 issue_only=true 的块可以在 issues 中报告但不接受 edits；其余 editable=false 块只提供上下文。代码清单仅给位置标记。
 完整检查本章全部可编辑块。已准确自然的块可以省略。edits 只包含能在上述限制内安全修正的块的完整 Chinese 字符串。
-遇到需要纠正条件、否定、数量、术语或重译整句等无法自动采纳的问题，把篇内短 id 写入 issues，值为 {"reason":"依据英文说明问题，最多 240 字符","proposed":"可供人工复核的完整中文译文"}。proposed 写读者可读的单行纯文本，直接写术语、数字、API 名等，勿用占位符。原文有缺损或依据不足时只给 reason。issues 只供复核，不会自动应用。同一个 id 只能出现在 edits 或 issues 中。没有问题时返回空 issues 对象。
+遇到需要纠正条件、否定、数量、术语或重译整句等无法自动采纳的问题，把篇内短 id 写入 issues，值为 {"reason":"依据英文说明问题，最多 240 字符","proposed":"可供复核的完整中文译文"}。proposed 写读者可读的单行纯文本，直接写术语、数字、API 名等，勿用占位符。原文有缺损或依据不足时只给 reason。同一个 id 只能出现在 edits 或 issues 中。没有问题时返回空 issues 对象。
+若正文缩写明显拼错（例如英文 BLASes、中文 BLAD），用 issues 提供仅将错拼改为原文缩写单数形式的完整译文，保留其余文字和空格。有 reader 时以 reader.off 为准。系统将独立核对缩写；其他建议只供人工复核。
 仅输出一个 JSON 对象：chapter_id 与 chapter_key 原样回显 chapter.id 与 chapter.key，
 reviewed_complete 必须为 true，reviewed_count 必须等于 chapter.editable_count，edits 是篇内短 id 到新 Chinese 字符串的对象。
 未返回的可编辑块表示已经检查且通过。只能对 editable=true 提交 edits；只能为 editable=true 或 issue_only=true 的块提交 issues。
@@ -95,10 +100,58 @@ class Paragraph:
     page_id: str = ""
     english_node: object = None
 
+    def acronym_correction(self):
+        """Resolve exactly one plain-text marker using the paired English source."""
+        if self.english_node is None:
+            return None
+        matches = acronym_mismatches(self.english_node, self.chinese)
+        if not matches:
+            return None
+        actual, expected = matches[0]["actual"], matches[0]["expected"]
+        indices = [i for i, value in enumerate(self.protected)
+                   if type(value) is NavigableString and value == actual]
+        if len(indices) != 1 or self.chinese.get_text().count(actual) != 1:
+            return None
+        return indices[0], actual, expected
+
+    def verified_proposal(self, proposed):
+        """Use the proposal as confirmation only. Never inject model-supplied text."""
+        if not proposed:
+            return None
+        correction = self.acronym_correction()
+        if correction is None:
+            return None
+        index, actual, expected = correction
+        current = project_term_views([self.chinese])[0]["off"]
+        if proposed != current.replace(actual, expected, 1):
+            return None
+        return self.draft.replace(f"⟦{index}⟧", f"⟦{index}={expected}⟧")
+
+    def cached_draft(self, edited):
+        """A previously rendered correction may already be present at this exact marker."""
+        if self.chinese.get("data-polish-key") == self.key:
+            match = CORRECTION.search(edited)
+            if match:
+                index = int(match[1])
+                if index < len(self.protected) and self.protected[index] == match[2]:
+                    return edited.replace(match[0], f"⟦{index}⟧", 1)
+        return edited
+
     def restore(self, edited, *, apply=True):
         """Restore the original inline nodes and identifiers after validating prose."""
         if not isinstance(edited, str):
             raise ValueError("Expected a text string")
+        edited = self.cached_draft(edited)
+        protected = self.protected
+        match = CORRECTION.search(edited)
+        if match:
+            correction = self.acronym_correction()
+            if not correction or (str(correction[0]), correction[2]) != match.groups():
+                raise ValueError("Acronym correction does not match the English source")
+            index, _, expected = correction
+            protected = list(self.protected)
+            protected[index] = NavigableString(expected)
+            edited = edited.replace(match[0], f"⟦{index}⟧", 1)
         if not len(self.draft) / 2 <= len(edited) <= len(self.draft) * 1.6 + 12:
             raise ValueError("Unexpected paragraph length")
         markers = [f"⟦{index}⟧" for index in range(len(self.protected))]
@@ -127,7 +180,7 @@ class Paragraph:
         for index, part in enumerate(parts):
             self.chinese.append(NavigableString(part))
             if index < len(self.protected):
-                self.chinese.append(self.protected[index])
+                self.chinese.append(protected[index])
         if self.english_node is not None:
             self.chinese["data-polish-key"] = self.key
             self.chinese["data-polish-result"] = paragraph_key(self.page_id, self.english_node, self.chinese)
@@ -254,7 +307,7 @@ def apply_cache(data, page_ids, entries, *, strict=True):
         applied = 0
         for paragraph in paragraphs(soup, page_id):
             edited = entries.get(paragraph.key)
-            if edited is None or edited == paragraph.draft:
+            if edited is None or paragraph.cached_draft(edited) == paragraph.draft:
                 continue
             try:
                 paragraph.restore(edited)
@@ -557,18 +610,26 @@ def review_chapter(chapter, answer, entries):
         base = chapter.bases[block.key]
         item = {"id": short_id, "cache_key": block.key, "english": block.english,
                 "google": base.chinese.get_text(), "current": block.chinese.get_text()}
-        if short_id in issues:
-            item.update(status="needs_review", polished=item["current"], **issues[short_id])
-            audit.append(item)
-            continue
         edited = answer["edits"].get(short_id, block.draft)
+        if short_id in issues:
+            edited = block.verified_proposal(issues[short_id].get("proposed"))
+            if edited is None:
+                item.update(status="needs_review", polished=item["current"], **issues[short_id])
+                audit.append(item)
+                continue
         try:
             if edited != block.draft:
-                # Final v1 cache values must also satisfy the original draft's guard, not accumulate drift.
+                if short_id not in issues and isinstance(edited, str) and CORRECTION.search(edited):
+                    raise ValueError("Acronym changes require a separate proposal")
                 block.restore(edited, apply=False)
-                base.restore(edited, apply=False)
+                saved = edited
+                # Later prose edits see the corrected acronym as a normal placeholder.
+                previous = CORRECTION.search(entries.get(block.key, ""))
+                if previous:
+                    saved = saved.replace(f"⟦{previous[1]}⟧", previous[0])
+                base.restore(saved, apply=False)
                 block.restore(edited)
-                updated[block.key] = edited
+                updated[block.key] = saved
             item.update(status="unchanged" if edited == block.draft else "edited", polished=block.chinese.get_text())
         except ValueError as error:
             item.update(status="rejected", reason=str(error), polished=item["current"])
@@ -679,6 +740,39 @@ def read_state(path):
     return state
 
 
+def reconsider_acronyms(data, page_ids, entries, state, navigation):
+    """Replay only source-verifiable one-letter proposals against the exact current paragraph."""
+    issues = state.get("review_issues", {})
+    accepted = []
+    for page_id in page_ids:
+        key = state.get("chapters", {}).get(page_id)
+        candidates = {}
+        for issue in issues.get(key, []):
+            current, proposed = issue.get("current", ""), issue.get("proposed", "")
+            if (current and len(current) == len(proposed)
+                    and sum(a != b for a, b in zip(current, proposed)) == 1):
+                candidates[issue["cache_key"]] = issue
+        if not candidates:
+            continue
+        chapter = load_chapter(data, page_id, entries, navigation)
+        if chapter.key != key:
+            continue
+        for block in chapter.editable.values():
+            issue = candidates.get(block.key)
+            if not issue or block.english != issue["english"]:
+                continue
+            edited = block.verified_proposal(issue["proposed"])
+            if not edited or issue["current"] != project_term_views([block.chinese])[0]["off"]:
+                continue
+            chapter.bases[block.key].restore(edited, apply=False)
+            entries[block.key] = edited
+            issues[key].remove(issue)
+            accepted.append({"page": page_id, **issue, "status": "edited", "polished": issue["proposed"]})
+        if not issues[key]:
+            del issues[key]
+    return accepted
+
+
 def collect_chapters(data, page_ids, entries, navigation=None):
     """Keep small chapter descriptors; no section or paragraph is submitted separately."""
     candidates = []
@@ -708,7 +802,9 @@ def auto_polish(data, page_ids, entries, *, cache_file, state_file, report_file,
     previous = read_state(state_file)
     initialized = state_file.exists() and previous.get("migrated_from") != 1
     navigation = navigation_term_labels(data)
-    candidates, counts = collect_chapters(data, page_ids, entries, navigation)
+    updated = dict(entries)
+    recovered = reconsider_acronyms(data, page_ids, updated, previous, navigation)
+    candidates, counts = collect_chapters(data, page_ids, updated, navigation)
     keys = {item["key"] for item in candidates}
     chapter_keys = {item["page"]: item["key"] for item in candidates}
     completed = set(previous.get("completed", [])) & keys
@@ -722,7 +818,6 @@ def auto_polish(data, page_ids, entries, *, cache_file, state_file, report_file,
     recheck = (display_flags.keys() - display_checked.keys()) | changed_labels
     completed.difference_update(recheck)
     oversized = {item["key"] for item in candidates if item["input_bytes"] > MAX_CHAPTER_INPUT_BYTES}
-    updated = dict(entries)
     failures = {key: value for key, value in previous.get("failures", {}).items() if key in keys and key not in completed}
     review_issues = {key: value for key, value in previous.get("review_issues", {}).items() if key in keys}
     changed_keys = {key for page, key in chapter_keys.items() if previous.get("chapters", {}).get(page) != key} if initialized else set()
@@ -769,6 +864,7 @@ def auto_polish(data, page_ids, entries, *, cache_file, state_file, report_file,
             "deferred_chapters": [item for item in candidates if item["key"] in oversized],
             "stopped_reason": stop, "retry_after": state["retry_after"],
             "chapters": chapter_reviews, "paragraphs": review, "review_issues": state["review_issues"],
+            "recovered_acronyms": recovered,
             "review_issue_blocks": sum(map(len, review_issues.values())),
         }
         write_json(report_file, report, indent=2)
@@ -875,7 +971,8 @@ def auto_polish(data, page_ids, entries, *, cache_file, state_file, report_file,
                   proposed_for_review_this_run=proposed)
     write_json(report_file, report, indent=2)
     print(f"Copilot auto: {len(keys)} eligible chapters, {attempted} chapter calls, "
-          f"{accepted} edits accepted and {proposed} review candidates this run, "
+          f"{accepted} edits accepted, {len(recovered)} saved acronym suggestions verified, "
+          f"{proposed} review candidates this run, "
           f"{applied} cached edits applied across the site, "
           f"{report['pending']} chapters pending, {report['review_issue_blocks']} blocks for manual review; {stop}")
     return report
@@ -912,12 +1009,16 @@ def main():
         parser.error("--model must be a Copilot model ID")
     try:
         entries = read_cache(args.cache)
-        if args.apply and not entries:
-            print("No reviewed Copilot edits to apply")
-            return
         catalog = json.loads((args.data / "catalog.json").read_text(encoding="utf-8"))
         page_ids = [page["id"] for page in catalog["pages"]]
         if args.apply:
+            if args.state.is_file():
+                try:
+                    state = read_state(args.state)
+                except (ValueError, OSError) as error:
+                    print(f"Skipped saved suggestions; could not read polish state: {error}")
+                else:
+                    reconsider_acronyms(args.data, page_ids, entries, state, navigation_term_labels(args.data))
             changed, count = apply_cache(args.data, page_ids, entries, strict=False)
             print(f"Applied {count} reviewed Copilot edits across {changed} pages")
         elif args.auto:
