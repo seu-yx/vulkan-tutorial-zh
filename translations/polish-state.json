@@ -927,6 +927,8 @@
     "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "3973123169e85d3cd046b5378000f6ec4e2893ace03e646d2aaf9a9cd1b32c58",
+    "3a23c8b520883de5cac92857207c300223b12d8b81ba457e658ca26b61d8b178",
+    "3f9d1aa6e7de42d04cdd1649c65a7ff9ab5df2281297195a9b33e4e3a73ddd9a",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "44ccdcadc29e2008dfdfb3aad4b2e4aa0ba0b44b8e963644ee352e283111f85e",
     "46316733c3f31bc8c2c3c20a459e5c52e10e58e2b02ac879f91ad5af6da6d165",
@@ -953,6 +955,7 @@
     "65e3972cf462c5601244971c9dce722b77dfc72e52c2b4904a42286a58b1fb76",
     "6664a9fcadf46a15beb8bc048e02ccfde66a5effe5ff0adb6df8355cab40165b",
     "66fca29cf39fdb562ae123afe54788bf3278ed2fbc319828462633601ea70fca",
+    "685883058611571a1b3a396e8f9e86825efe787271729cc1d2fa36f81b5569be",
     "69f4388d308964c4c879bdd25f58736839731093834df6d2e55943ad37d4ce74",
     "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c",
     "707a228f2f160cc8e78866eee60c6af43fc10f67e669cdb07a48e28e1f4ba57f",
@@ -979,6 +982,7 @@
     "8df56acd3250e897d73e1ab4ac1afd11e7d7b2ef38d027b2f9e205767f349fa7",
     "8f4f3161e9b953a3f167ba8fd0e0af04cc64a47238eabc317ea1aca60fd6c988",
     "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa",
+    "9567dd64c98068e816b06ee3dd4a0b379ffdda66b1fd65061161eb3d56ce2a98",
     "95affc6a6cdbb7c3db350c94437744330eecba94c6ef9d7a8e38af3b45f50c8b",
     "96165c4502fd8859ba464550714d29592fa350fa4f133ef1d72b8f1abdfb6be7",
     "9804d8e487f41b0573390850bcd9afd262b20e5f4dc4471582d7236f21ec09a9",
@@ -1046,6 +1050,7 @@
     "f5a40da79c78a610c784fe11c7cf46d0c4877e1ade44ec79a4709e095129b968",
     "fa89daa5bf90bd716097407d855321b865df022d5c2a962a0663cc89fa7fcf0b",
     "fb234ccedd6f9a7c599645bbde82429c3fb4105808621a599206b2955d90905b",
+    "fbb82e054031c3e861d3eb39ee3e696e2c97b258bbb34e29a72c5bc19b1b7f72",
     "fc2b4de32a40e75a69555857aaf2a97640e548d44c6482f080887606ac8eaf6c",
     "fe12d99760256d7942db815e5424aa14cef004a0ea4af7c74f3995187d1fbaeb",
     "fe6e2abedf027f689f47da48157a7213266d150fbb8f7d59426902a5744fd0c4",
@@ -1118,12 +1123,10 @@
     "38323aa414e49bc4ac7223f4d89f2864f37ff8d96c30a7bd95a59ff984bfdc1b",
     "38c2fa4f1113d5d1bf33302582fd273830c111b11d63e5acd25f2876efbc9792",
     "39f9c3ed4e8a681cb913dfa79da0134faafd261602ec6fe5ef19e21a12d84e7d",
-    "3a23c8b520883de5cac92857207c300223b12d8b81ba457e658ca26b61d8b178",
     "3a28dabca348d216e8ba1954fff923414df30dd7fd692e593841d8a9bc394ff4",
     "3b45666ad6e7e0a3b60152fbcb3084f90e987d4ce7b11a27dfdc19f4658d4b5e",
     "3ed0f85cf8d388bdd97694f8a3aa1789826ee7ddf774e27a62b0774ed1fe333a",
     "3f3dc4a0a90b75fc6233a9b6ac26e8cdd3d766df0d073b1266428bc8f519f647",
-    "3f9d1aa6e7de42d04cdd1649c65a7ff9ab5df2281297195a9b33e4e3a73ddd9a",
     "4065cb9361175723cc309de6985d6e70d7117d34a36d5a755925e83b84744b89",
     "411aecea0044e4f3673cf3bb5b0a350c8a45f081c521629ebe3fee5905f3c4c7",
     "41895c7fb56b661d9e9f4968f29e3eca776cd5ec0b3720c0b88ceb3fa557a76e",
@@ -1174,7 +1177,6 @@
     "672342e30ac010d17692097b9cfec39dbe912218c742730af1eec2cf9d62d0ca",
     "6739d82f44fb7a9db166455b9d8e7d1ffd054504b3e1b412d4741acd9830156c",
     "6844b093be08347c7c454ddb62be6d688f5628bdc002af7ec902e128911ae196",
-    "685883058611571a1b3a396e8f9e86825efe787271729cc1d2fa36f81b5569be",
     "6916c9b8a07d22eb46ee1e892e54c2fe324d628916a4131a23f673e1ac36525c",
     "6968638672655f103e8a1fe91bd757e6e48ba47d894708e801b892a60cad50cd",
     "69b818b86f129ca766323eea98062c3ff808757c575678263b8bd43e25db7750",
@@ -1220,7 +1222,6 @@
     "93a9793b347609696f65c8aa8421dadd0f1d9e285c24ed05fb8268041fd3f556",
     "9519309c1c52b242a5da076a5c948135a8347e5c6f726089213bfade280c58dc",
     "9527b32da6dbd741a4d5467140f0378ac53fdb5399e58f81b61705a271c7022f",
-    "9567dd64c98068e816b06ee3dd4a0b379ffdda66b1fd65061161eb3d56ce2a98",
     "95b6eab6a60f0a08b2687177c5a8257e8bfc460b81fdb3ecfe10be367d37be3b",
     "95be8b8e0e1efa195688c6d609c1dc982a5a373f922bb6eda9042ef2aa775b54",
     "9693303dcea501792abfb0b23dece1ac72601e355549313b78bad8e4f1f22c45",
@@ -1338,7 +1339,6 @@
     "fad4e3bfed57ae2e2185a81243c5846976facfb3627c87171ba41382eb6cefe9",
     "fafe9df54e32e698610492546d12de6ddbb2f72382b47f57e8b67bb945e044bf",
     "fb53540003954ecb4a71f64625c460b19e11666dac9c458f8e4dd86295679808",
-    "fbb82e054031c3e861d3eb39ee3e696e2c97b258bbb34e29a72c5bc19b1b7f72",
     "fda7c5ee9608b2831e75bd8e924028a66ff9f785f25ffb7f630999bb65a0ec69",
     "fe85c1f66f3b64d361188e4b8fde2132eb86f8242fde1b5e323a8e409c44cde3",
     "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b"
@@ -2220,6 +2220,24 @@
         "current": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的缓冲区实际调用 vk::raii::Device::allocateMemory 。同时内存分配的最大数量受到 maxMemoryAllocationCount 物理设备限制的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用我们已经看到的 offset 参数在许多不同的对象之间分割单个分配在许多功能中。",
         "proposed": "应该注意的是，在实际应用程序中，不应为每个缓冲区都调用 vk::raii::Device::allocateMemory。可同时进行的内存分配数量受物理设备限制 maxMemoryAllocationCount 的约束，即使是 NVIDIA GTX 1080 这样的高端硬件，该上限也可能低至 4096。要同时为大量对象分配内存，正确做法是创建自定义分配器，利用我们在许多函数中见过的 offset 参数，将一次内存分配拆分给多个对象。",
         "english_terms": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的 buffer 实际调用 vk::raii::Device::allocateMemory 。同时 memory allocation 的最大数量受到 maxMemoryAllocationCount physical device 限制的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用我们已经看到的 offset 参数在许多不同的对象之间分割单个分配在许多功能中。"
+      }
+    ],
+    "3a23c8b520883de5cac92857207c300223b12d8b81ba457e658ca26b61d8b178": [
+      {
+        "cache_key": "fb7e97e9c152525a7685e1b43ddff75be3e25672110cc313c9203d8f93aca3d2",
+        "reason": "“初始化危险”直译生硬，应表达初始化阶段的隐患。",
+        "status": "needs_review",
+        "english": "Initialization hazards. Did you enable an extension unsupported on the target hardware? The assistant can cross-reference gfxrecon-info output against your vk.xml registry context.",
+        "current": "初始化危险.您是否启用了目标硬件上不支持的扩展？助手可以根据 vk.xml 注册表上下文交叉核对 gfxrecon-info 的输出。",
+        "proposed": "初始化隐患。您是否启用了目标硬件上不支持的扩展？助手可以根据 vk.xml 注册表上下文交叉核对 gfxrecon-info 的输出。"
+      },
+      {
+        "cache_key": "71fac9764fba33322fc92974f10854564045545ceb85f34e08ddada0a7a48693",
+        "reason": "“驾驶员”误指人；此处 driver 是驱动程序。“布局危险”也不自然。",
+        "status": "needs_review",
+        "english": "Example: a layout hazard that only shows up on one driver",
+        "current": "示例：仅出现在一名驾驶员身上的布局危险",
+        "proposed": "示例：仅在一个驱动程序上出现的布局问题"
       }
     ],
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b": [
@@ -3798,6 +3816,24 @@
         "english": "Profile on Target Devices : Always test your optimizations on actual target devices.",
         "current": "目标设备上的配置文件：始终在实际目标设备上测试您的优化。",
         "proposed": "在目标设备上进行性能分析：始终在实际目标设备上测试您的优化。"
+      }
+    ],
+    "9567dd64c98068e816b06ee3dd4a0b379ffdda66b1fd65061161eb3d56ce2a98": [
+      {
+        "cache_key": "827a884ef5bc9ce7e15cba551aac2b7d4ac244d728d339e21623eba29b373052",
+        "reason": "原译“要求其完成逻辑”未表达 work through the logic；改为“推演逻辑”超出该块允许的编辑字符数。",
+        "status": "needs_review",
+        "english": "Step 2: Ask it to work through the logic",
+        "current": "步骤 2：要求其完成逻辑",
+        "proposed": "步骤 2：要求其推演逻辑"
+      },
+      {
+        "cache_key": "f76184b3660f1f08ed0a0ef73171392b65702e708128dbc898ec86cdb45939b0",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "In practice, this kind of prompt can catch a mistake like motion vector scaling using the wrong resolution constant — a small arithmetic error that’s tedious to trace by hand but quick for a model to check once it has the actual values in front of it.",
+        "current": "在实践中，这种提示可能会发现错误，例如使用错误的分辨率常数进行运动矢量缩放——这是一个小的算术错误，用手追踪很繁琐，但一旦模型前面有实际值，就可以快速检查。",
+        "proposed": "在实践中，这种提示可能会发现错误，例如使用错误的分辨率常数进行运动矢量缩放——这是一个小的算术错误，用手追踪很繁琐，但模型只要看到实际值，就可以快速检查。"
       }
     ],
     "95affc6a6cdbb7c3db350c94437744330eecba94c6ef9d7a8e38af3b45f50c8b": [
@@ -5596,9 +5632,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 157,
-  "pending": 288,
-  "priority_pending": 288,
+  "processed": 162,
+  "pending": 283,
+  "priority_pending": 283,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
