@@ -920,6 +920,7 @@
     "2af865abf5a0585a1916506393280472906629cc7292bbda204088c1fc9463af",
     "2ce5e7594252f90a3be650c89c73105729ca1563c4b40374716a0f99ee564021",
     "2cffdc24697f4a76ecc02101534437edb8be8c1b472699756b9436077785cd4d",
+    "2eff033115b456685d98f2136a9e4109ec799ebd335fab8e5993eac4f5807617",
     "30d208d7c03306157aeb58d5d3ddcd871f51f47573599739c9ca61d909f0a5a6",
     "324641bf37939ec9dcd0ae8650f57a3e8d3f010dc8aa5e2173a0efcbc4e38947",
     "3277f5eba87557bc0187315553659f438ac74ed7a3723519780ad36d21ce9b86",
@@ -941,7 +942,9 @@
     "50f56965948d61e48c0644d6cb5f58c96c94ae5356b532fec744a9136ba8262a",
     "5117625a85c61bb2b0c345bbd7241aa098eb2653d13a40b448b991d855fd509b",
     "5237333959a8fd495c060e5b0efaacfc0e99e9022eb820cce6ad9224392caf5d",
+    "523a99c20b5aad7b5932c638ef5da87a8f15698fca3c1a8f8206bb2d158f60e9",
     "52d4f2178c2d73e5c94f200ff372874409c30c751fe8b06d36c4438b26adcda9",
+    "56fb844b7dbbea191193565af8507f5870efc48d26d5abbd9856441b3423fa8c",
     "59268129aa00a97eb02f2fa6d0e1169c56c9b8f58668d53a5aeafc432e53999d",
     "596816c63257d8f8176f53782afeaa3d959f3436726a334edce00a4496270a03",
     "5a8884a2ab951152d6083a0de1b357e15c75c73614afa86edda1cd7880a51293",
@@ -981,6 +984,7 @@
     "8d789ab46e3507db8de2c7ddd1bf3df6e3944ffc6df76f6436b49350c12b8aff",
     "8df56acd3250e897d73e1ab4ac1afd11e7d7b2ef38d027b2f9e205767f349fa7",
     "8f4f3161e9b953a3f167ba8fd0e0af04cc64a47238eabc317ea1aca60fd6c988",
+    "91c8220abed27dc7751e21131e6669ee5f250043e23e5cd98316654ead69e207",
     "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa",
     "9567dd64c98068e816b06ee3dd4a0b379ffdda66b1fd65061161eb3d56ce2a98",
     "95affc6a6cdbb7c3db350c94437744330eecba94c6ef9d7a8e38af3b45f50c8b",
@@ -1112,7 +1116,6 @@
     "2ddd48603c3a73b6651bda50ad9a82e4941ecdb28a0ebfa02991b16f29beba8d",
     "2e5e03d742f0994cb0a0ee3a12333e4b9f5b7110aef6ec2b90c3fa3e97f6b9dd",
     "2e93ae20e0c9250b2da38d82db11fdbe6dff6cbde11a91b943a752c9df4fc2a2",
-    "2eff033115b456685d98f2136a9e4109ec799ebd335fab8e5993eac4f5807617",
     "2f1201e7fdfff1fab463b159fd695d1fb59cbdf66f00b2b08ef39e3b991b31f3",
     "3152dc3b2b7dcbf6ea11325af61905a5e14e6131890d733694828cf1f6f1f341",
     "3275020d49b95f5751f97d887cb7653c9d27cfe0da26de8ba4629782d244eea0",
@@ -1147,13 +1150,11 @@
     "4fea18e07278b0b9576daafb5bc37af19440be4da7de24d804cd393f3b730a50",
     "5092470f304ee0084c4d6d4939137aa8ddcd2900e99aead1df3a680c75b6b49c",
     "5107049df7fa024de2cfe7eb413e0467f1fafa61dc068f21994db0e4e03f22e1",
-    "523a99c20b5aad7b5932c638ef5da87a8f15698fca3c1a8f8206bb2d158f60e9",
     "52a23a655dcc5cd5148cf1f346f311179d5726a58f20931f1210e3e5a4f0895f",
     "52db9d047d007d70c6bedc6147fb491973107268be1bcd0b091e9760a6805a53",
     "537e7bb6792e39a2c1943fc3a4574ca2011ebf6306b61077591cf338a9224c18",
     "5634dc1320e8008f871144590ab972192c082f933a0280d55d39b1caa3367f39",
     "56b7af2650b235394fef8f4f7aee1de680bd3857a90ed5b5cbc4a40d3399e68d",
-    "56fb844b7dbbea191193565af8507f5870efc48d26d5abbd9856441b3423fa8c",
     "57f7b9686ad14e1d41a559bb4cc488224c91a7ce053e3c716b94f7f033a4906f",
     "5872ca94b38425b2cf85fa6529132d2e9a8faf15d843facb3d1823cc1ca54649",
     "5876062435b47848815fd7552bd729b2ae3b19a670a8185e79864b5f4b3ed13c",
@@ -1216,7 +1217,6 @@
     "8dae7be7cb2dd54de110bf268ec5c942b11caef2b4c478dbfb27073fe3d9dc1c",
     "8eb903a7e6ef5a1e097aa99eec4212c51569e7b23f599447ab1a6110b1493457",
     "90c24e85bf9e2f00c42451860a805a8706f2f1c7d2a866a9c7f4a3d169cc750d",
-    "91c8220abed27dc7751e21131e6669ee5f250043e23e5cd98316654ead69e207",
     "91cf199fbe49c77cd042485746c354cb4a69d70f6fedc582f2b5fdf7603e3aaa",
     "92692f0e462e42c16a562a7830158a1c0aafbdb3214cfb22f1d1ca519ec86186",
     "93a9793b347609696f65c8aa8421dadd0f1d9e285c24ed05fb8268041fd3f556",
@@ -1485,7 +1485,13 @@
     "ff27fdb6c123b68e6064f9216b9f4964484a6c9fc297eb9d6fbb12dc70f8343b": "db16a9c8e84e5e0374de79264ca5ca5ffefe6d79fc0964a5435148d08f00bb84",
     "ffab72387c2ebaf96859e3414ae305ae751c650be7ff0ab1b648127f34b43a2a": "c2a42ef6e147152c2a279884109797ebb0cf2ebe72673185568d79f01b9abc00"
   },
-  "failures": {},
+  "failures": {
+    "203a9a338bb37b348f31e0c5f6e2e7d4b707050fc4a67e0e2ac6e71ef3441aaa": {
+      "attempts": 1,
+      "quarantined": false,
+      "retry_after": "2026-12-30T02:24:24+00:00"
+    }
+  },
   "review_issues": {
     "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa": [
       {
@@ -2123,6 +2129,17 @@
         "proposed": "用于精确控制的 3D 变换操纵器"
       }
     ],
+    "2eff033115b456685d98f2136a9e4109ec799ebd335fab8e5993eac4f5807617": [
+      {
+        "cache_key": "b3f457d94651ce0a51ded27ebbb0466d4f523d9d3aff2cadd9b251356e3ece75",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Deployment code is mostly glue: hundreds of lines of JNI or Objective-C++ just to get a window surface and asset loader running on a given platform. That’s tedious to write by hand and easy for an AI assistant to draft correctly once you’ve described your engine’s asset structure and target platform — you still need to review it, since it’s exactly the kind of platform-specific code where a subtle mistake (wrong lifetime, wrong threading assumption) won’t show up until you’re on-device.",
+        "current": "部署代码主要是粘合剂：数百行 JNI 或 Objective-C++ 只是为了让窗口表面和资产加载器在给定平台上运行。手写起来很乏味，但一旦你描述了引擎的资产结构和目标平台，人工智能助手就可以轻松正确地起草——你仍然需要检查它，因为这种特定于平台的代码中微妙的错误（错误的生命周期、错误的线程假设）只有在设备上运行时才会暴露出来。",
+        "proposed": "部署代码主要是胶水代码：数百行 JNI 或 Objective-C++ 只是为了在给定平台上创建窗口表面并运行资产加载器。手写起来很乏味，但一旦你描述了引擎的资产结构和目标平台，人工智能助手就可以轻松正确地起草——你仍然需要检查它，因为这种特定于平台的代码中微妙的错误（错误的生命周期、错误的线程假设）只有在设备上运行时才会暴露出来。",
+        "english_terms": "部署代码主要是粘合剂：数百行 JNI 或 Objective-C++ 只是为了让 window surface 和资产加载器在给定平台上运行。手写起来很乏味，但一旦你描述了引擎的资产结构和目标平台，人工智能助手就可以轻松正确地起草——你仍然需要检查它，因为这种特定于平台的代码中微妙的错误（错误的生命周期、错误的线程假设）只有在设备上运行时才会暴露出来。"
+      }
+    ],
     "328b1bac6d5a413e43ca2d00d20f23303bd02f6b91cc5a8467fb216c9a506480": [
       {
         "cache_key": "927457e72e92c821d48ffa0c88629259c878a38d15250f48cf2b342ba77f53e6",
@@ -2662,6 +2679,17 @@
         "current": "此查找由 any-hit 着色器 执行 - 一个小型可编程着色器，当几何体被标记为经过 alpha 测试时，它会针对每个候选命中触发。至关重要的是，光线并没有停在第一个候选者处。穿过树冠的光线可能会穿过数十个叶子三角形。每一枚都会发射任意命中着色器。每个都需要一个纹理样本。每一个都会延迟遍历。",
         "proposed": "此查找由 any-hit 着色器 执行 - 一个小型可编程 着色器，当几何体被标记为经过 alpha 测试时，它会针对每个候选命中触发。至关重要的是，光线并没有停在第一个候选者处。穿过树冠的光线可能会穿过数十个叶子三角形。每个三角形都会触发任意命中着色器。每个都需要一个 纹理 样本。每一个都会延迟遍历。",
         "english_terms": "此查找由 any-hit shader 执行 - 一个小型可编程 shader，当几何体被标记为经过 alpha 测试时，它会针对每个候选命中触发。至关重要的是，光线并没有停在第一个候选者处。穿过树冠的光线可能会穿过数十个叶子三角形。每一枚都会发射 any-hit shader。每个都需要一个 texture 样本。每一个都会延迟遍历。"
+      }
+    ],
+    "56fb844b7dbbea191193565af8507f5870efc48d26d5abbd9856441b3423fa8c": [
+      {
+        "cache_key": "a596e430ba8a4a4b0ebf09ec93001835299b6ebc66dbedfee753ee57a2cd3876",
+        "reason": "英文明确说移动 GPU 采用基于图块的架构，中文 reader.off 加入“通常”弱化了这一判断；“为了提高性能，可以使用”也弱化了英文建议。",
+        "status": "needs_review",
+        "english": "Unlike desktop GPUs, mobile GPUs (Adreno, Mali, Apple) are tile-based. To get good performance, you generally want to use subpasses to keep G-Buffer data on-chip rather than round-tripping it through VRAM.",
+        "current": "移动 GPU（如 Adreno、Mali 和 Apple GPU）通常采用分块架构，这一点与桌面 GPU 不同。为了提高性能，可以使用子通道把 G 缓冲区数据保留在片上，避免将它们写入显存后再读回。",
+        "proposed": "与桌面 GPU 不同，移动 GPU（Adreno、Mali 和 Apple GPU）采用基于图块的架构。为了获得良好性能，通常应使用子通道将 G 缓冲区数据保留在片上，而不是经由显存来回传输。",
+        "english_terms": "移动 GPU（如 Adreno、Mali 和 Apple GPU）通常采用分块架构，这一点与桌面 GPU 不同。为了提高性能，可以使用 subpass 把 G-buffer 数据保留在片上，避免将它们写入显存后再读回。"
       }
     ],
     "596816c63257d8f8176f53782afeaa3d959f3436726a334edce00a4496270a03": [
@@ -3711,6 +3739,25 @@
         "english": "Always enable when the device supports it for teaching samples and tools. For shipping titles, you can still keep it on; the performance cost is generally negligible on modern drivers, and the safety is worth it.",
         "current": "当设备支持教学示例和工具时始终启用。对于运输标题，您仍然可以保留它；对于现代驾驶员来说，性能成本通常可以忽略不计，而且安全性是值得的。",
         "proposed": "对于教学示例和工具，只要设备支持就始终启用。对于正式发行的游戏，您仍可保持启用；在现代驱动程序上，性能开销通常可以忽略不计，而且这份安全保障值得付出这点代价。"
+      }
+    ],
+    "91c8220abed27dc7751e21131e6669ee5f250043e23e5cd98316654ead69e207": [
+      {
+        "cache_key": "34cc2b8dac626e10a066cbea119f3d60cb9f6e4ccfce22b0c9aa72b0c6cb7009",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Scanning for inefficiencies. It can look across your command buffer recording logic for redundant state changes or synchronization barriers that are broader than they need to be.",
+        "current": "扫描效率低下。 它可以在您的命令缓冲区记录逻辑中查找冗余状态更改或同步比所需更广泛的障碍。",
+        "proposed": "扫描效率低下。 它可以在您的 命令缓冲区 记录逻辑中查找冗余状态更改或 同步 覆盖范围过大的屏障。",
+        "english_terms": "扫描效率低下。 它可以在您的 command buffer 记录逻辑中查找冗余状态更改或 synchronization 比所需更广泛的障碍。"
+      },
+      {
+        "cache_key": "a08fe0f00f6fc92de2ee7dbd8b9e8a599187fc74889d2360ecc51b81050847d4",
+        "reason": "原译把 output_state.txt 处理成问题内容，未表达将该文件提供给 Goose 查看并提出具体问题。",
+        "status": "needs_review",
+        "english": "Point Goose at output_state.txt with a specific question:",
+        "current": "请向 Goose 提出具体问题：output_state.txt：",
+        "proposed": "请让 Goose 查看 output_state.txt，并围绕该文件提出具体问题："
       }
     ],
     "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa": [
@@ -5632,9 +5679,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 162,
-  "pending": 283,
-  "priority_pending": 283,
+  "processed": 166,
+  "pending": 279,
+  "priority_pending": 279,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
