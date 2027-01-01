@@ -895,6 +895,7 @@
     "courses/siggraph2026_vk_tutorial/README": "2363df42a065124a3e5d8b8582ada0e980143a64886978dc86d3159fa965f2cb"
   },
   "completed": [
+    "01bc008ef8b4cf79cd6f88b692cec25a6ee0bab17937938c33b1186cab9a6af4",
     "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa",
     "042c450efcb67b6ed3575672c75813142160b981195b1b0205988991e4f79c8c",
     "04c1b5c94e934a702e506d2489ae32d5d91f4f8eca9c19c34c11d7095fe7586f",
@@ -929,6 +930,7 @@
     "32f32122e2389f81f19eda24c65420fa85c47997a5a8c3c2fa94d081666fe7ae",
     "35e29011cf82bb4276de8e037542107aa23f1697d8ea758b9068f28f643c2068",
     "3973123169e85d3cd046b5378000f6ec4e2893ace03e646d2aaf9a9cd1b32c58",
+    "39f9c3ed4e8a681cb913dfa79da0134faafd261602ec6fe5ef19e21a12d84e7d",
     "3a23c8b520883de5cac92857207c300223b12d8b81ba457e658ca26b61d8b178",
     "3f9d1aa6e7de42d04cdd1649c65a7ff9ab5df2281297195a9b33e4e3a73ddd9a",
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
@@ -962,6 +964,7 @@
     "685883058611571a1b3a396e8f9e86825efe787271729cc1d2fa36f81b5569be",
     "69f4388d308964c4c879bdd25f58736839731093834df6d2e55943ad37d4ce74",
     "6a8fc82d96709cf0bc9ae341bc966f0f7e53bdf3e1529ad9f9948be9e488264c",
+    "6c0609a4c74923db7ef3b36ec24037268b99a457fd3b87aecd8b98b8535244b8",
     "707a228f2f160cc8e78866eee60c6af43fc10f67e669cdb07a48e28e1f4ba57f",
     "707f7d5ef22820c6da863f7fc143b38392e2a70c9f65d2c1df31897268354af7",
     "710dd74ac5d367c61bd02bc617bfbb86a44712c0a3d4a3c220f138096a6cb540",
@@ -1009,6 +1012,7 @@
     "aa3ca6ecdab560e38374558cf2bb076eb9f3f78b6358c60460fb985624b7247d",
     "aac87860514a3fb61879bc6a18e71baed1c17f9be9e42b72cb0feafe716104cf",
     "aba866ff73b737085f1c992307409a6c2f7cb9b9509128cc817b119368219e30",
+    "ac700a23c98329e5451ce974c86f93efaf36159ddbaf80d77e1011d8085efa86",
     "acee64e1f6f96374edd17ed40f0b9a4b70754a18ccb53a458c22ba2a66d057a4",
     "ad6388baa213f236d86282f3a6b5df0c6d76bf30e0c896eff3ce2aedfcc9a00c",
     "b00374256ff12a22a0908f4095c1c0470f942432f2dcaaa0e9ec3910b5c003fb",
@@ -1030,6 +1034,7 @@
     "c2f54153a0b964ff2e326b27055861710c8adee075e87411dd4b3973049aed30",
     "c73d1de941847d2db51719abbc2f35bc4227d3653f3ce9d0cfef076b1366f863",
     "c8232932abcd2c490024613bbcab8faeb9983c1e920ca98cee70b75978c8be47",
+    "c8ceb8a4a82a1b9d57a4dbf6350acc0b57faa9a9c8c9e24cce7245bfd8318ef5",
     "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14",
     "cb7f000f8ccb86d8046e54bdf3b1d75f9e7c86f694c4cc7a9ae7c48d7dd9b0af",
     "cc23e5ce0d16e9a652f3089b0a5797f258c9aea03bac64caf84216f6d2d22aea",
@@ -1070,7 +1075,6 @@
   "priority": [
     "0024a23a59222910182f1c8a9c5a10718f3690733bff9856b7d20545928737f1",
     "008ac2d4aa51f063441590ed835b1c3d2063e671bf7c76f5c0f64c5310bebc0a",
-    "01bc008ef8b4cf79cd6f88b692cec25a6ee0bab17937938c33b1186cab9a6af4",
     "01d3a43b79f7bdd7c6ee3291b8bca73f87a30d9a409d268bb6f24e633e7645bd",
     "01f252e6fd295f05d0bca86d85d59fcbe0a61ccc7856a20ff26d313b0cd8c670",
     "0368993c7fb0a3b57b5156d4415bb5ec4059cd9c67971052a15cb2c57b5a4439",
@@ -1129,7 +1133,6 @@
     "37dccd205ebbbc0f500b5b60c29712a8a03afac1df8155901da6432d6ce41ea2",
     "38323aa414e49bc4ac7223f4d89f2864f37ff8d96c30a7bd95a59ff984bfdc1b",
     "38c2fa4f1113d5d1bf33302582fd273830c111b11d63e5acd25f2876efbc9792",
-    "39f9c3ed4e8a681cb913dfa79da0134faafd261602ec6fe5ef19e21a12d84e7d",
     "3a28dabca348d216e8ba1954fff923414df30dd7fd692e593841d8a9bc394ff4",
     "3b45666ad6e7e0a3b60152fbcb3084f90e987d4ce7b11a27dfdc19f4658d4b5e",
     "3ed0f85cf8d388bdd97694f8a3aa1789826ee7ddf774e27a62b0774ed1fe333a",
@@ -1187,7 +1190,6 @@
     "69b818b86f129ca766323eea98062c3ff808757c575678263b8bd43e25db7750",
     "6a42d5682e3cf19419a9959cdaa1f45b3157abe221098374849d8b3b1bce57cc",
     "6b2c6fbe4b6e5e5d4addb4acab3fa65e63f7813f214c70c3bd573a1424008147",
-    "6c0609a4c74923db7ef3b36ec24037268b99a457fd3b87aecd8b98b8535244b8",
     "6e6902ad63b9aa39b3a74038b368282ba6abd767a1c0d32747e88723a9e9b6c1",
     "6eb62fd78635274965adb9ab71287aa7bbe121a90f148815ac26564649f30fcb",
     "706ce5cbbf0cf1b86d1f9b7d73c3c820a7aa23e62851a0a005cb9cfb91f4403f",
@@ -1246,7 +1248,6 @@
     "a91ff9a87935b4d10b0c248ba06d6f4151f0b7ca25529a9905c36cf8a0b06433",
     "a99297b13df2fd8fbded0aced0d37cc524a3c6daea90369407ad8db21973b7ac",
     "aace81151052b364f80aa822aa5c3b5fc4ac1766826731e9e4615010cb76eef1",
-    "ac700a23c98329e5451ce974c86f93efaf36159ddbaf80d77e1011d8085efa86",
     "ada648c50ff6aa5e33284ed1ba7123a2d9a9a7c4c8e1731afbf04bd212ccacf0",
     "adb6ffce03a52f3cbfed80048b000fe9bbd003cb237b715cecbf633766840e79",
     "adf1619aa2d74c93a12595a4f45aaac62a61236c20411bcec66a455f9a157a1f",
@@ -1272,7 +1273,6 @@
     "c2e865bb6155add16ab76605b12d116b5bd8c7833e73b6eb01ef63e4f12c145b",
     "c4a8739e850ef8dab1196ccf8197e93e6555243562907ddc5863d81fb59a1fbf",
     "c8baf3dc06f0a0af4d35e6958192e6a5b3fcc7a4bb39c3d950936b19d8c3ba55",
-    "c8ceb8a4a82a1b9d57a4dbf6350acc0b57faa9a9c8c9e24cce7245bfd8318ef5",
     "cb9c19f42ed6e081cc992876282d9beef1e38af1894a6921d89934bd8a2d705d",
     "cbd380b3d921b7283b1c65c3a5945f8e2a5479883ad482e01d22c517a4ee8638",
     "cbe707121397e533d8025d10061d8c133e39f2e2cbbb51336dd69ed963e2cb60",
@@ -1487,6 +1487,42 @@
   },
   "failures": {},
   "review_issues": {
+    "01bc008ef8b4cf79cd6f88b692cec25a6ee0bab17937938c33b1186cab9a6af4": [
+      {
+        "cache_key": "16bc82a8152a894a918d3260b1d353f4a7b1acd49395ee2cfc463ef0ec204e41",
+        "reason": "“发生之前”是对 Happens-Before 的生硬直译，未准确表达同步术语“先行发生关系”。",
+        "status": "needs_review",
+        "english": "A \"Happens-Before\" relationship is established when an execution barrier (like vkCmdPipelineBarrier2 ) is used to synchronize two operations. This barrier specifies:",
+        "current": "当使用执行屏障（如 vkCmdPipelineBarrier2）来同步两个操作时，就会建立“发生之前”关系。该屏障规定：",
+        "proposed": "当使用执行屏障（如 vkCmdPipelineBarrier2）来同步两个操作时，就会建立“先行发生（一个操作发生在另一个操作之前）”关系。该屏障规定：",
+        "english_terms": "当使用 execution barrier（如 vkCmdPipelineBarrier2）来同步两个操作时，就会建立“发生之前”关系。该屏障规定："
+      },
+      {
+        "cache_key": "ed46c01c9f83a66ad08cbac32a378cffed35282e26389b18f442922a08980fa2",
+        "reason": "英文说后续多个阶段可以开始，译文“下一个阶段”用了单数，范围不准确。",
+        "status": "needs_review",
+        "english": "srcStageMask/dstStageMask : Which stages of the pipeline must complete before the next stages can begin.",
+        "current": "srcStageMask/dstStageMask：管道的哪些阶段必须完成才能开始下一个阶段。",
+        "proposed": "srcStageMask/dstStageMask：管线中哪些阶段必须完成，后续阶段才能开始。"
+      },
+      {
+        "cache_key": "c94fe2ada8ad4135300e23d9b68e8999b26d2ef293a30fb52419b8be89ce7fc9",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Data Races and Undefined Behavior",
+        "current": "数据争用和未定义的行为",
+        "proposed": "数据竞争和未定义的行为"
+      },
+      {
+        "cache_key": "7e5f28e6db79bb8dd8926f9fca8484223476c74c2726f0c7ef793f52e899be90",
+        "reason": "译文重复了“得到了错误的值”，且把条件错误地扩展到读取旧数据和部分更新数据；英文仅将 GPU 崩溃限定于竞争条件导致越界访问或格式错误指针的情况。",
+        "status": "needs_review",
+        "english": "In Vulkan, data races result in Undefined Behavior . This doesn’t just mean you get the wrong value; it could mean you read old data, partially updated data, or even crash the GPU if the race condition leads to an out-of-bounds access or a malformed pointer.",
+        "current": "在 Vulkan 中，数据争用会导致 未定义行为。这不仅意味着您得到了错误的值；还意味着您得到了错误的值。如果竞争条件导致越界访问或格式错误的指针，这可能意味着您读取旧数据、部分更新的数据，甚至使 GPU 崩溃。",
+        "proposed": "在 Vulkan 中，数据争用会导致未定义行为。这不仅意味着您会得到错误的值；还可能读到旧数据或部分更新的数据；如果竞争条件导致越界访问或格式错误的指针，GPU 甚至可能崩溃。",
+        "english_terms": "在 Vulkan 中，数据争用会导致 未定义行为。这不仅意味着您得到了错误的值；还意味着您得到了错误的值。如果 race condition 导致越界访问或格式错误的指针，这可能意味着您读取旧数据、部分更新的数据，甚至使 GPU 崩溃。"
+      }
+    ],
     "02422449f52f665121d3229835d218b9736807f70622930a017f8bc1231c7faa": [
       {
         "cache_key": "bd9fa9135280d721400c14b09242a7b74d8b9d1cbdcc36ad4faa3b62b560c4b5",
@@ -2242,6 +2278,25 @@
         "current": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的缓冲区实际调用 vk::raii::Device::allocateMemory 。同时内存分配的最大数量受到 maxMemoryAllocationCount 物理设备限制的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用我们已经看到的 offset 参数在许多不同的对象之间分割单个分配在许多功能中。",
         "proposed": "应该注意的是，在实际应用程序中，不应为每个缓冲区都调用 vk::raii::Device::allocateMemory。可同时进行的内存分配数量受物理设备限制 maxMemoryAllocationCount 的约束，即使是 NVIDIA GTX 1080 这样的高端硬件，该上限也可能低至 4096。要同时为大量对象分配内存，正确做法是创建自定义分配器，利用我们在许多函数中见过的 offset 参数，将一次内存分配拆分给多个对象。",
         "english_terms": "应该注意的是，在现实世界的应用程序中，您不应该为每个单独的 buffer 实际调用 vk::raii::Device::allocateMemory 。同时 memory allocation 的最大数量受到 maxMemoryAllocationCount physical device 限制的限制，即使在 NVIDIA GTX 1080 等高端硬件上，该限制也可能低至 4096。同时为大量对象分配内存的正确方法是创建一个自定义分配器，通过使用我们已经看到的 offset 参数在许多不同的对象之间分割单个分配在许多功能中。"
+      }
+    ],
+    "39f9c3ed4e8a681cb913dfa79da0134faafd261602ec6fe5ef19e21a12d84e7d": [
+      {
+        "cache_key": "bdc43b410e2ae12ae2884529505a9b05fada2bb66e47456931ab8c59d7c8329f",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "In a real engine, you don’t just want to guess. Modern Vulkan engines use performance counters (via the VK_KHR_performance_query extension) to monitor hardware utilization in real-time.",
+        "current": "在真正的引擎中，你不只是想猜测。现代 Vulkan 引擎使用性能计数器（通过 VK_KHR_performance_query 扩展）来实时监控硬件利用率。",
+        "proposed": "在实际引擎中，不能只靠猜测。现代 Vulkan 引擎使用性能计数器（通过 VK_KHR_performance_query 扩展）来实时监控硬件利用率。"
+      },
+      {
+        "cache_key": "593ea9f6bd509c55c9c5eb2ece01e200ba059b49062b86fbc5d3ef48a9769f64",
+        "reason": "AMD 性能指标名称通常写作 VALUUtilization；原文中的 ValuUtilization 疑似大小写拼错。",
+        "status": "needs_review",
+        "english": "By tracking metrics like ValuUtilization (AMD) or SM Active (NVIDIA), you can see if your kernels are actually keeping the hardware busy. If you see high memory latency but low occupancy, you know you need to optimize your register usage or shared memory footprint.",
+        "current": "通过跟踪 ValuUtilization (AMD) 或 SM Active (NVIDIA) 等指标，您可以查看内核是否确实使硬件保持忙碌。如果您看到内存延迟较高但占用率较低，则您知道需要优化寄存器使用或共享内存占用量。",
+        "proposed": "通过跟踪 VALUUtilization (AMD) 或 SM Active (NVIDIA) 等指标，您可以查看内核是否确实使硬件保持忙碌。如果您看到内存延迟较高但占用率较低，则您知道需要优化寄存器使用或共享内存占用量。",
+        "english_terms": "通过跟踪 ValuUtilization (AMD) 或 SM Active (NVIDIA) 等指标，您可以查看内核是否确实使硬件保持忙碌。如果您看到内存延迟较高但占用率较低，则您知道需要优化寄存器使用或 shared memory 占用量。"
       }
     ],
     "3a23c8b520883de5cac92857207c300223b12d8b81ba457e658ca26b61d8b178": [
@@ -4954,6 +5009,34 @@
         "english_terms": "转向 texture 表的变量 descriptor 计数（当设备支持对于您的目标来说足够好时）。"
       }
     ],
+    "c8ceb8a4a82a1b9d57a4dbf6350acc0b57faa9a9c8c9e24cce7245bfd8318ef5": [
+      {
+        "cache_key": "d04c6b7a74a69bd401f1b427ee2b0291aff85f4379350b05cadfa749d7712e7f",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Globally, the equivalent is the -fvk-use-scalar-layout flag for slangc , or CompilerOptionName::GLSLForceScalarLayout when compiling through the Slang API. Either way, the RWStructuredBuffer maps to a Vulkan Storage Buffer , and once scalar layout is requested it packs identically to the scalar -qualified GLSL buffer below.",
+        "current": "在全局范围内，等效项是 slangc 的 -fvk-use-scalar-layout 标志，或通过 Slang API 编译时的 CompilerOptionName::GLSLForceScalarLayout。无论哪种方式，RWStructuredBuffer 都会映射到 Vulkan Storage Buffer，并且一旦请求标量布局，它就会以相同的方式打包到下面的 scalar 限定的 GLSL 缓冲区。",
+        "proposed": "在全局范围内，等效项是 slangc 的 -fvk-use-scalar-layout 标志，或通过 Slang API 编译时的 CompilerOptionName::GLSLForceScalarLayout。无论哪种方式，RWStructuredBuffer 都会映射到 Vulkan Storage Buffer，并且一旦请求标量布局，其打包方式就与下方由 scalar 限定的 GLSL 缓冲区 相同。",
+        "english_terms": "在全局范围内，等效项是 slangc 的 -fvk-use-scalar-layout 标志，或通过 Slang API 编译时的 CompilerOptionName::GLSLForceScalarLayout。无论哪种方式，RWStructuredBuffer 都会映射到 Vulkan Storage Buffer，并且一旦请求标量布局，它就会以相同的方式打包到下面的 scalar 限定的 GLSL buffer。"
+      },
+      {
+        "cache_key": "0715868f66a6ac0abe9885204cb5997824b317a96e383e44b5ff685bf8df34cf",
+        "reason": "Edit exceeds the local correction budget",
+        "status": "rejected",
+        "english": "Scalar layout has to be requested explicitly in GLSL too — it’s just spelled differently. Let’s look at how this same structure would be handled in GLSL under the older std430 rules vs. the scalar layout enabled by Vulkan 1.4.",
+        "current": "标量布局也必须在 GLSL 中明确请求——只是写法不同。让我们看看在旧的 std430 规则下，以及由 Vulkan 1.4 启用的标量布局下，scalar 会如何在 GLSL 中处理相同的结构。",
+        "proposed": "标量布局也必须在 GLSL 中明确请求——只是写法不同。让我们看看在旧的 std430 规则下，以及由 Vulkan 1.4 启用的 scalar 布局下，GLSL 会如何处理相同的结构。"
+      },
+      {
+        "cache_key": "7db41cfb5e07ff1a1af4c3e4c5ee59c3f79594551de216cd61bef0d613cf4e5a",
+        "reason": "Technical assertion, condition, or step order changed",
+        "status": "rejected",
+        "english": "Keep the nested-struct caveat from earlier in mind here too: this byte-for-byte match holds for a flat structure like MyData above, but it stops holding automatically once you nest structures inside each other, in either GLSL or Slang’s scalar layout. If you need C/C++-exact layout even with nesting, reach for Slang’s dedicated C layout mode instead of scalar layout.",
+        "current": "这里也请牢记之前的嵌套结构警告：这种逐字节匹配适用于上面的 MyData 这样的平面结构，但一旦您在 GLSL 或 Slang 的标量布局中将结构相互嵌套，它就会自动停止保存。如果即使嵌套也需要 C/C++ 精确布局，请使用 Slang 专用的 C 布局模式而不是标量布局。",
+        "proposed": "这里也请牢记之前的嵌套结构警告：这种逐字节匹配适用于上面的 MyData 这样的平面结构，但一旦您在 GLSL 或 Slang 的标量布局中将结构相互嵌套，这种匹配就不再自动成立。如果即使嵌套也需要 C/C++ 精确布局，请使用 Slang 专用的 C 布局模式而不是标量布局。",
+        "english_terms": "这里也请牢记之前的嵌套结构警告：这种逐字节匹配适用于上面的 MyData 这样的平面结构，但一旦您在 GLSL 或 Slang 的标量布局中将结构相互嵌套，它就会自动停止保存。如果即使嵌套也需要 C/C++ 精确布局，请使用 Slang 专用的 C 布局模式而不是标量布局。"
+      }
+    ],
     "ca973c2199cc5b5e919e58ec5ad3a6d7bc1dda5e3ecdce4112d8afc4f7b8fa14": [
       {
         "cache_key": "66dc460bb0bbdf2b29d43af9df180bedb3f131ca981462983c5811117c2cad6b",
@@ -5776,9 +5859,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 171,
-  "pending": 274,
-  "priority_pending": 274,
+  "processed": 176,
+  "pending": 269,
+  "priority_pending": 269,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
