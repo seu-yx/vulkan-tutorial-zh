@@ -903,6 +903,7 @@
     "098edd16c4bb7e7e4940e70def66aee95f3f3ddeaa2b9d7dd3c1b71b119d6993",
     "0b3de1b23f2f98102d400ee1f755359e62d2bd6ec21dea5a4c78b60dd9c5c2a7",
     "0bad3bc82855e80dd597f4223bc16e50f1d9834721f2ca46f9e8f5169b0fad72",
+    "0ee7e65d4e825831e7392df80c033b2a0f3eb0cc4c28284eb94ef341e3bd6ae9",
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf",
     "17758798f27a1629041894b3961aca890876761e91abb52dbae8e76c65e737e2",
     "193e5abc4bb20141a0bec6a6299ba90a55c4691d506211f661b77f97b6c2b449",
@@ -936,6 +937,7 @@
     "433632ea1b578e49496f35bc2e1c2717661b5c2ba3a5d7f96ae0eb33a441990b",
     "44ccdcadc29e2008dfdfb3aad4b2e4aa0ba0b44b8e963644ee352e283111f85e",
     "46316733c3f31bc8c2c3c20a459e5c52e10e58e2b02ac879f91ad5af6da6d165",
+    "47640d3c575137d74069d15fc83cc661cb1b8a3e1afe2c7904f4c46eaabf629b",
     "49e461167f9a292637de8a004fc37479090d7b48b43528dae8cb2fcc44a11ea9",
     "4a311916afeda792270980e3a705331c81d7ecc8ae6c86c321b54c801235eb3e",
     "4af1efd885de46356fce2284d452f49d46d05aae4b87eae6d7ea3ab0526e49b8",
@@ -991,6 +993,7 @@
     "8f4f3161e9b953a3f167ba8fd0e0af04cc64a47238eabc317ea1aca60fd6c988",
     "91c8220abed27dc7751e21131e6669ee5f250043e23e5cd98316654ead69e207",
     "923caa8b2b846c158c0e5fc7dae4497d93cc0fd2ac530e39e658591c0a95a7fa",
+    "92692f0e462e42c16a562a7830158a1c0aafbdb3214cfb22f1d1ca519ec86186",
     "9567dd64c98068e816b06ee3dd4a0b379ffdda66b1fd65061161eb3d56ce2a98",
     "95affc6a6cdbb7c3db350c94437744330eecba94c6ef9d7a8e38af3b45f50c8b",
     "96165c4502fd8859ba464550714d29592fa350fa4f133ef1d72b8f1abdfb6be7",
@@ -1000,6 +1003,7 @@
     "9f96c120d765b7719c53f4c95343d128a55e9c7d002e45718c2bc5f7a7292bde",
     "a25f3111c44a4d647db6d5aaf4bb80b03fe95c882c83625e11ded42a78aec64e",
     "a2fd3a279ab0b2898cddcbe708b4e46d6af3a56e09a36918ad8ac2b0d9f97af9",
+    "a4685fc8595464d5efbf99805c1e35b215f1a25b7c5a2e757f320614927b10ee",
     "a49b489edbcae271bbae0523a1207bde3831e4a177e95fca6abbabeffc394bb3",
     "a4a5b00df1d5f842bd25dde706fa1d5296e0bcd23a02c4d23bf42f61ca3434b7",
     "a5518a7cc3867107c11bc9990ae4f226595d327db8bab22cd483cfab9864487e",
@@ -1015,6 +1019,7 @@
     "ac700a23c98329e5451ce974c86f93efaf36159ddbaf80d77e1011d8085efa86",
     "acee64e1f6f96374edd17ed40f0b9a4b70754a18ccb53a458c22ba2a66d057a4",
     "ad6388baa213f236d86282f3a6b5df0c6d76bf30e0c896eff3ce2aedfcc9a00c",
+    "adf1619aa2d74c93a12595a4f45aaac62a61236c20411bcec66a455f9a157a1f",
     "b00374256ff12a22a0908f4095c1c0470f942432f2dcaaa0e9ec3910b5c003fb",
     "b07f9db7204162ae3ff7ca9f3b9da5fa7931cd63675ee5faa6cda983439a6b0c",
     "b1ba1e1e74e9d294ec6c2413730a1f27561291be20a6a8f7bcb5f30d9818787a",
@@ -1092,7 +1097,6 @@
     "0d33530a3fa6a319047452ccb9e3cb1d3bf222983958b79882af79c21774ed6b",
     "0d6d6e9ba8428230ac499d48250ba1ba503086799bdedc339360ad6ba2651b2c",
     "0e9470006275aa4d44436603216162cb2b93400c6596bda976514b2dd5e68565",
-    "0ee7e65d4e825831e7392df80c033b2a0f3eb0cc4c28284eb94ef341e3bd6ae9",
     "0ef3c28c05e3c8882bf2d5c275a85c469c31c3a623a8d4aed5b9dbdb32c17383",
     "0f267c82a26cf145d1d4d16605b2db5e877b2f510754e712ae4fa2678be4d182",
     "103e62202a3bccdb8044691c461eaefaed2501353d3c445fb8f24b9a3bc8fd67",
@@ -1147,7 +1151,6 @@
     "44f99e3eb5d718ee7d45d69065a5db5f24e236f1b43f96fd2e092a42e6ef319f",
     "454320d4a21920bc14e30a2434e6875c6653809f04b5cae7d61a7766fde7f857",
     "45d340c990934560c1cef3ce016e55fd79d04fd164e37fa70cecaa0a85a48031",
-    "47640d3c575137d74069d15fc83cc661cb1b8a3e1afe2c7904f4c46eaabf629b",
     "489f39ce5eaffc142488f791b973667fee7edb8c8263f1bc0f8f605ca4e599bd",
     "4b2e3c50e60410af746fcda3aa136173eb7a907a85470bf2fa63753ebf9ac7b4",
     "4d0cb1ad276b4eb999c626f75783dc6cc718ebd60fe8408daf3774fa3c330b77",
@@ -1223,7 +1226,6 @@
     "8eb903a7e6ef5a1e097aa99eec4212c51569e7b23f599447ab1a6110b1493457",
     "90c24e85bf9e2f00c42451860a805a8706f2f1c7d2a866a9c7f4a3d169cc750d",
     "91cf199fbe49c77cd042485746c354cb4a69d70f6fedc582f2b5fdf7603e3aaa",
-    "92692f0e462e42c16a562a7830158a1c0aafbdb3214cfb22f1d1ca519ec86186",
     "93a9793b347609696f65c8aa8421dadd0f1d9e285c24ed05fb8268041fd3f556",
     "9519309c1c52b242a5da076a5c948135a8347e5c6f726089213bfade280c58dc",
     "9527b32da6dbd741a4d5467140f0378ac53fdb5399e58f81b61705a271c7022f",
@@ -1241,7 +1243,6 @@
     "a2ba7b4b7db856512541d59dbeea4e95dac0bdbe75375504cb8c595e13ade410",
     "a41f025bb19cdc9094649a337b011f2c89c617e2870165cd1af4daa68be2c604",
     "a43e35c8c2523e57025d6c74b099cf31b792f4c2d35632eed502e0918fcb228c",
-    "a4685fc8595464d5efbf99805c1e35b215f1a25b7c5a2e757f320614927b10ee",
     "a5cdbc8ad4e6ec89a1411e52202353dbc241d3cd48fb9da35c8a82028424e14d",
     "a7201bff025dc3c03710441f707b23e235ebbaac5c4ec8dab595c451419b464c",
     "a7e54d83ddb5b2315d9d4f4faea95ecaccd66cf4bcdb070352c65ac13b1bc968",
@@ -1250,7 +1251,6 @@
     "aace81151052b364f80aa822aa5c3b5fc4ac1766826731e9e4615010cb76eef1",
     "ada648c50ff6aa5e33284ed1ba7123a2d9a9a7c4c8e1731afbf04bd212ccacf0",
     "adb6ffce03a52f3cbfed80048b000fe9bbd003cb237b715cecbf633766840e79",
-    "adf1619aa2d74c93a12595a4f45aaac62a61236c20411bcec66a455f9a157a1f",
     "ae0ee11ddd15d910b5b0e6069e5790df2d1292301df3e6f911c82bbb6fdf7d0c",
     "afec6b6b0faf53d2981c6cb997e8861e4b88b22d4271d5f71833e57598c842a2",
     "b0416a8d0974a548933fd3466a2bf538940dfdc6490fc774a9da0d32f3ca7632",
@@ -1634,6 +1634,26 @@
         "current": "这就是问题的根源，也直接指向解决的办法。如果 GPU 已经知道并直接在加速结构中编码，每个三角形的哪些子区域是不透明的，哪些是透明的，则它可以在根本不运行任何着色器的情况下做出遍历决策 - 除了真正不确定的边缘区域。任意命中着色器将变得罕见而不是普遍。",
         "proposed": "这就是问题的根源，也直接指向解决方案。如果 GPU 已经知道每个三角形中哪些子区域是不透明的、哪些是透明的，并将这些信息直接编码在加速结构中，它就可以完全不运行任何着色器来作出遍历决策——真正不确定的边缘区域除外。任意命中着色器将变得罕见，而不再普遍。",
         "english_terms": "这就是问题的根源，也直接指向解决的办法。如果 GPU 已经知道并直接在 acceleration structure 中编码，每个三角形的哪些子区域是不透明的，哪些是透明的，则它可以在根本不运行任何 shader 的情况下做出遍历决策 - 除了真正不确定的边缘区域。any-hit shader 将变得罕见而不是普遍。"
+      }
+    ],
+    "0ee7e65d4e825831e7392df80c033b2a0f3eb0cc4c28284eb94ef341e3bd6ae9": [
+      {
+        "cache_key": "d875f0a16ee09d9e8d1ec137074159d8a7c8906c8ed59bcb77f1dda5710e796b",
+        "reason": "占位符固定为“排列、”，与后面的括号解释组合后标点不通顺，无法在不改动占位符的前提下安全修正。",
+        "status": "needs_review",
+        "english": "While a broadcast sends one value to everyone, a Shuffle allows for more complex patterns. You can think of it as a permutation, (a rearrangement) of the registers across the subgroup.",
+        "current": "虽然广播向每个人发送一个值，但 Shuffle 允许更复杂的模式。您可以将其视为子组中寄存器的  排列、 （重新排列）。",
+        "proposed": "虽然广播向每个人发送一个值，但 Shuffle 允许更复杂的模式。您可以将其视为子组中寄存器的一种排列（重新排列）。",
+        "english_terms": "虽然广播向每个人发送一个值，但 Shuffle 允许更复杂的模式。您可以将其视为 subgroup 中寄存器的  排列、 （重新排列）。"
+      },
+      {
+        "cache_key": "98526ce635aa6dab2c750d12cd399d698cf597ab35a3f8eda7281d232594384e",
+        "reason": "受保护的术语“子组 缩减”将 Reduction 译为“缩减”，技术译义不准确，无法直接修改该受保护内容。",
+        "status": "needs_review",
+        "english": "Subgroup Reduction : Combines values from all threads into a single result (e.g., WaveActiveSum , WaveActiveMin , WaveActiveMax ).",
+        "current": "子组缩减：将所有线程的值组合成单个结果（例如，WaveActiveSum、WaveActiveMin、WaveActiveMax）。",
+        "proposed": "子组归约：将所有线程的值组合成单个结果（例如，WaveActiveSum、WaveActiveMin、WaveActiveMax）。",
+        "english_terms": "subgroup 缩减：将所有线程的值组合成单个结果（例如，WaveActiveSum、WaveActiveMin、WaveActiveMax）。"
       }
     ],
     "132176ad7439bfe07c60cf9da7b35d9c464ee9308530bdd42fa880fe84740baf": [
@@ -2417,6 +2437,34 @@
         "current": "帧栅栏：每个在途帧都有一个栅栏，在 CPU 下一次开始处理该帧时等待它。",
         "proposed": "帧栅栏：每个在途帧都有一个栅栏，我们会在下一帧的 CPU 工作开始时等待该栅栏。",
         "english_terms": "帧 fence：每个在途帧都有一个 fence，在 CPU 下一次开始处理该帧时等待它。"
+      }
+    ],
+    "47640d3c575137d74069d15fc83cc661cb1b8a3e1afe2c7904f4c46eaabf629b": [
+      {
+        "cache_key": "7b5cccfe76aba51dc8ff594aa1117d09f779683323b65049d36d6c27174511db",
+        "reason": "“进行scalarize”搭配不自然；此处应译为“标量化”。",
+        "status": "needs_review",
+        "english": "When a subgroup encounters a non-uniform index, the GPU must scalarize (serialize the access for each unique index) the access. It effectively loops through the unique indices present in the subgroup:",
+        "current": "当子组遇到非均匀索引时，GPU必须对访问进行scalarize（串行化每个唯一索引的访问）。它有效地循环子组中存在的唯一索引：",
+        "proposed": "当子组遇到非均匀索引时，GPU必须对访问进行标量化（串行化每个唯一索引的访问）。它会遍历子组中存在的唯一索引：",
+        "english_terms": "当 subgroup 遇到非均匀索引时，GPU必须对访问进行scalarize（串行化每个唯一索引的访问）。它有效地循环 subgroup 中存在的唯一索引："
+      },
+      {
+        "cache_key": "65ac0282f13c6fe1bc5d31d1e536cedfa32ef6b2a8bf1422749289ef804acaf4",
+        "reason": "“执行这些线程的加载”表达生硬，建议调整为“为这些线程执行加载”。",
+        "status": "needs_review",
+        "english": "Perform the load for those threads.",
+        "current": "执行这些线程的加载。",
+        "proposed": "为这些线程执行加载。"
+      },
+      {
+        "cache_key": "0ad21e83d0980a0b9405c9092a3d68b34c096c825969e8d80f83cf39eeb39b9c",
+        "reason": "reader.off 中 Different 未译，显示为“Different纹理”；应表达为“不同的纹理”。",
+        "status": "needs_review",
+        "english": "Minimize Divergence : If all 32 threads in a subgroup access the same texture, the hardware only needs to do one load. If all 32 threads access different textures, the load operation might take up to 32 times longer.",
+        "current": "Minimize Divergence：如果子组中的所有 32 个线程都访问相同的纹理，硬件只需执行一次加载。如果所有 32 个线程都访问 Different纹理，加载操作可能需要多达 32 倍的时间。",
+        "proposed": "最小化分歧：如果子组中的所有32个线程都访问相同的纹理，硬件只需执行一次加载。如果所有32个线程都访问不同的纹理，加载操作可能需要多达32倍的时间。",
+        "english_terms": "Minimize Divergence：如果 subgroup 中的所有 32 个线程都访问相同的 texture，硬件只需执行一次加载。如果所有 32 个线程都访问 Different texture，加载操作可能需要多达 32 倍的时间。"
       }
     ],
     "49e461167f9a292637de8a004fc37479090d7b48b43528dae8cb2fcc44a11ea9": [
@@ -3970,6 +4018,44 @@
         "proposed": "在目标设备上进行性能分析：始终在实际目标设备上测试您的优化。"
       }
     ],
+    "92692f0e462e42c16a562a7830158a1c0aafbdb3214cfb22f1d1ca519ec86186": [
+      {
+        "cache_key": "9942628a6efdd0695cfe5ce9ac7e28c30ae91009534fa0b04f55b4035accd7c3",
+        "reason": "译文把“之后”后又写成“之前”，造成先后关系矛盾。正确修正需删除多余的“之前”，但 assertions 要求该词在“不是”之前出现，无法安全提交 edits。",
+        "status": "needs_review",
+        "english": "A common idiom calls a memoryBarrier*() function immediately before barrier() . Under the Vulkan Memory Model this ordering doesn’t synchronize what it looks like it should: an acquire operation must happen after the control barrier, not before it. barrier() on its own is already exactly the right tool here — for compute shaders it’s defined as a control barrier that also performs a full acquire-release memory barrier over shared memory, so a preceding memoryBarrierShared() call is redundant.",
+        "current": "常见的习惯用法是在 barrier() 之前调用 memoryBarrier*() 函数。在 Vulkan 内存模型下，这种排序并不同步它看起来应该的内容：获取操作必须发生在控制屏障  之后  之前，而不是之前。barrier() 本身已经是完全正确的工具 - 对于计算着色器，它被定义为控制屏障，还可以在共享内存上执行完整的获取-释放内存屏障，因此前面的 memoryBarrierShared() 调用是多余的。",
+        "proposed": "常见的习惯用法是在 barrier() 之前调用 memoryBarrier*() 函数。在 Vulkan 内存模型下，这种排序并不能实现表面上看似应有的同步效果：获取操作必须发生在控制屏障之后，而不是之前。barrier() 本身已经是完全正确的工具——对于计算着色器，它被定义为控制屏障，还会在共享内存上执行完整的获取-释放内存屏障，因此前面的 memoryBarrierShared() 调用是多余的。",
+        "english_terms": "常见的习惯用法是在 barrier() 之前调用 memoryBarrier*() 函数。在 Vulkan memory model 下，这种排序并不同步它看起来应该的内容：获取操作必须发生在控制屏障  之后  之前，而不是之前。barrier() 本身已经是完全正确的工具 - 对于 compute shader，它被定义为控制屏障，还可以在 shared memory 上执行完整的获取-释放 memory barrier，因此前面的 memoryBarrierShared() 调用是多余的。"
+      },
+      {
+        "cache_key": "c1105e3226115fc1db54376ce8b9cd42f22ea8036f585bacb3ce26819ea80564",
+        "reason": "reader.off 中“子组障碍”误译了 Subgroup Barriers；此处应使用“子组屏障”。",
+        "status": "needs_review",
+        "english": "Subgroup Barriers : Synchronizing within a bundle of 32/64 threads (a subgroup ) is significantly faster than synchronizing an entire workgroup because it doesn’t need to involve the GPU’s global scheduler.",
+        "current": "子组障碍：在一组 32/64 线程（子组）内进行同步比同步整个工作组要快得多，因为它不需要涉及 GPU 的全局调度程序。",
+        "proposed": "子组屏障：在一组 32/64 线程（子组）内进行同步比同步整个工作组要快得多，因为它不需要涉及 GPU 的全局调度程序。",
+        "english_terms": "subgroup 障碍：在一组 32/64 线程（subgroup）内进行同步比同步整个 workgroup 要快得多，因为它不需要涉及 GPU 的全局调度程序。"
+      },
+      {
+        "cache_key": "90b641700743453d5e4c489225ccb26e796225ba5c4772fc836fd7f87eca871c",
+        "reason": "reader.off 将 Uniform 域译为“统一”，技术含义不准确，建议保留 Uniform 或译作 Uniform 域。",
+        "status": "needs_review",
+        "english": "Vulkan 1.4 further refines this with Memory Semantics , allowing you to specify exactly which \"domain\" (Uniform, Buffer, Image, or Shared) you are synchronizing, avoiding the \"sync everything\" penalty of a general barrier.",
+        "current": "Vulkan 1.4 通过内存语义进一步完善了这一点，允许您准确指定要同步的“域”（统一、缓冲区、图像或共享），避免一般屏障“同步所有内容”的代价。",
+        "proposed": "Vulkan 1.4 通过内存语义进一步完善了这一点，允许您准确指定要同步的“域”（Uniform、缓冲区、图像或共享），避免一般屏障“同步所有内容”的代价。",
+        "english_terms": "Vulkan 1.4 通过内存语义进一步完善了这一点，允许您准确指定要同步的“域”（统一、buffer、image 或共享），避免一般屏障“同步所有内容”的代价。"
+      },
+      {
+        "cache_key": "d8c392910a142cd1cdc7465faf528db96fd9093f0e1ecd62bc365936b7197bf4",
+        "reason": "reader.off 将 slow memory fetches 译为“缓慢的内存获取”，表达不自然且容易误解，建议改为“缓慢的内存读取”。",
+        "status": "needs_review",
+        "english": "Pipeline Stalls : If some threads finish their work quickly but others are delayed by slow memory fetches, the fast threads sit idle, wasting potential TFLOPS (trillions of floating-point operations per second).",
+        "current": "管线停顿：如果某些线程快速完成其工作，但其他线程因缓慢的内存获取而延迟，则快速线程处于空闲状态，浪费潜在的TFLOPS（每秒数万亿次浮点运算）。",
+        "proposed": "管线停顿：如果某些线程快速完成其工作，但其他线程因缓慢的内存读取而延迟，则快速线程处于空闲状态，浪费潜在的 TFLOPS（每秒数万亿次浮点运算）。",
+        "english_terms": "pipeline stall：如果某些线程快速完成其工作，但其他线程因缓慢的内存获取而延迟，则快速线程处于空闲状态，浪费潜在的TFLOPS（每秒数万亿次浮点运算）。"
+      }
+    ],
     "9567dd64c98068e816b06ee3dd4a0b379ffdda66b1fd65061161eb3d56ce2a98": [
       {
         "cache_key": "827a884ef5bc9ce7e15cba551aac2b7d4ac244d728d339e21623eba29b373052",
@@ -4219,6 +4305,26 @@
         "english": "Since all the structures in our feature chain are already connected (thanks to vk::StructureChain ), Vulkan will be able to see all the features we want to enable by following the chain of pNext pointers.",
         "current": "由于我们的功能链中的所有结构都已连接（这要归功于 vk::StructureChain），Vulkan 将能够通过沿着 pNext 指针链查看我们想要启用的所有功能。",
         "proposed": "由于我们的功能链中的所有结构都已连接（这要归功于 vk::StructureChain），Vulkan 将能够通过沿着 pNext 指针链发现我们想要启用的所有功能。"
+      }
+    ],
+    "a4685fc8595464d5efbf99805c1e35b215f1a25b7c5a2e757f320614927b10ee": [
+      {
+        "cache_key": "4e0a22bc21f86d47294382d01e575c295c3a15ca28c8c60da3ebd725a3d50ba9",
+        "reason": "标题译为“子组操作及其用途”，没有体现 English 中的“The Hidden Power”。",
+        "status": "needs_review",
+        "english": "Subgroup Operations: The Hidden Power",
+        "current": "子组操作及其用途",
+        "proposed": "子组操作：隐藏的力量",
+        "english_terms": "subgroup operation 及其用途"
+      },
+      {
+        "cache_key": "6e0cff2e0f10e37456901f8ef05ec1503a620bbff3e24c08798fe34ea414a064",
+        "reason": "导航标题译为“子组操作及其用途”，没有体现 English 中的“The Hidden Power”。",
+        "status": "needs_review",
+        "english": "Subgroup Operations: The Hidden Power",
+        "current": "子组操作及其用途",
+        "proposed": "子组操作：隐藏的力量",
+        "english_terms": "subgroup operation 及其用途"
       }
     ],
     "a4a5b00df1d5f842bd25dde706fa1d5296e0bcd23a02c4d23bf42f61ca3434b7": [
@@ -5859,9 +5965,9 @@
     ]
   },
   "eligible": 445,
-  "processed": 176,
-  "pending": 269,
-  "priority_pending": 269,
+  "processed": 181,
+  "pending": 264,
+  "priority_pending": 264,
   "backfill_pending": 0,
   "rejected": 0,
   "deferred": 0,
